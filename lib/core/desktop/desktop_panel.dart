@@ -24,6 +24,30 @@ void drawWhileHidden() {
   if (!binding.framesEnabled) binding.scheduleWarmUpFrame();
 }
 
+/// Waits until the display clock is running, before a visible window changes
+/// size. macOS holds the app until Flutter draws the new size, and an idle
+/// Flutter stops its clock, which cannot start again inside that wait: the
+/// resize then freezes Ares for a second. The first frame after a pause does
+/// not need the clock; the ones after it do, so they prove that it runs.
+Future<void> settleDisplayClock() async {
+  if (defaultTargetPlatform != TargetPlatform.macOS) return;
+  final binding = WidgetsBinding.instance;
+  for (var drawn = 0, tries = 0; drawn < 3 && tries < 20; tries++) {
+    if (binding.framesEnabled) {
+      drawn++;
+      await binding.endOfFrame.timeout(
+        const Duration(milliseconds: 100),
+        onTimeout: () {},
+      );
+    } else {
+      // Opening: the box is shown just before the app hears it is visible.
+      await Future<void>.delayed(const Duration(milliseconds: 16));
+    }
+  }
+  // Keeps it running until the resize asks for its own frame.
+  binding.scheduleFrame();
+}
+
 enum DesktopPanelMode {
   /// The ordinary window.
   off,
@@ -41,6 +65,7 @@ class DesktopPanelController extends ChangeNotifier
     required this._prefs,
     this._channel = DesktopOsChannels.shell,
     this.trayGrace = const Duration(seconds: 10),
+    this._settle = settleDisplayClock,
   }) : _mode = _prefs.menuBarMode
            ? DesktopPanelMode.panel
            : DesktopPanelMode.off;
@@ -56,6 +81,7 @@ class DesktopPanelController extends ChangeNotifier
 
   final DesktopOsPrefs _prefs;
   final MethodChannel _channel;
+  final Future<void> Function() _settle;
 
   /// How long the icon may be missing (a tray that starts after Ares) before
   /// the ordinary window comes back.
@@ -70,6 +96,7 @@ class DesktopPanelController extends ChangeNotifier
   final Set<Object> _covers = {};
   bool _composeOnly = false;
   double _composeHeight = _firstComposeHeight;
+  double? _sentHeight;
   bool _started = false;
   bool _disposed = false;
   Timer? _trayTimer;
@@ -259,7 +286,9 @@ class DesktopPanelController extends ChangeNotifier
   /// when it runs, so the last change wins.
   Future<bool> _sync() {
     final result = _queue.then((_) async {
+      if (isPanel && _visible && height != _sentHeight) await _settle();
       if (_disposed) return false;
+      _sentHeight = height;
       return await _invoke<bool>('setPanel', {
             'mode': _mode.name,
             'width': width,

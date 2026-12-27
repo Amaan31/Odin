@@ -1,5 +1,7 @@
 // Menu bar mode's controller: what the runner is asked to do, and when the
 // ordinary window has to come back.
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart'
@@ -26,6 +28,7 @@ void main() {
     Map<String, Object> saved = const {},
     bool supported = true,
     Duration grace = const Duration(seconds: 10),
+    Future<void> Function()? settle,
   }) async {
     SharedPreferences.setMockInitialValues(saved);
     prefs = DesktopOsPrefs(await SharedPreferences.getInstance());
@@ -35,6 +38,7 @@ void main() {
       prefs: prefs,
       channel: FakePanelShell.channel,
       trayGrace: grace,
+      settle: settle ?? () async {},
     );
     addTearDown(panel.dispose);
     // The integration's tray controller owns the channel handler.
@@ -163,6 +167,63 @@ void main() {
     tester.view.physicalSize = const Size(480, 208);
     expect(drawn, const Size(480, 208));
   });
+
+  test('an open box waits for the display clock before each resize', () async {
+    final settling = <Completer<void>>[];
+    final panel = await controller(
+      saved: _on,
+      settle: () {
+        settling.add(Completer<void>());
+        return settling.last.future;
+      },
+    );
+    // Closed: nothing to wait for.
+    panel.layOut(compose: 160);
+    await pumpEventQueue();
+    expect(shell.height, 160);
+    await shell.userOpens();
+    expect(settling, isEmpty);
+
+    panel.layOut(compose: null);
+    await pumpEventQueue();
+    expect(settling, hasLength(1));
+    expect(shell.height, 160);
+    // What it needs by then is what it gets, once.
+    panel.layOut(compose: 208);
+    settling.single.complete();
+    await pumpEventQueue();
+    expect(shell.height, 208);
+    expect(settling, hasLength(1));
+
+    // Not a resize.
+    panel.setPinned(true);
+    await pumpEventQueue();
+    expect(shell.pinned, isTrue);
+    expect(settling, hasLength(1));
+  });
+
+  testWidgets('the display clock counts only once frames are drawn again', (
+    tester,
+  ) async {
+    await tester.pumpWidget(const SizedBox());
+    final binding = tester.binding;
+    binding.handleAppLifecycleStateChanged(AppLifecycleState.inactive);
+    binding.handleAppLifecycleStateChanged(AppLifecycleState.hidden);
+    var settled = false;
+    unawaited(settleDisplayClock().then((_) => settled = true));
+    await tester.pump(const Duration(milliseconds: 50));
+    expect(settled, isFalse);
+
+    binding.handleAppLifecycleStateChanged(AppLifecycleState.inactive);
+    binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+    await tester.pump(const Duration(milliseconds: 16));
+    await tester.pump(const Duration(milliseconds: 16));
+    expect(settled, isFalse);
+    await tester.pump(const Duration(milliseconds: 16));
+    await tester.pump(const Duration(milliseconds: 16));
+    expect(settled, isTrue);
+    await tester.pump(const Duration(seconds: 1));
+  }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
 
   test('keeping it open lasts until it is closed', () async {
     final panel = await controller(saved: _on);
