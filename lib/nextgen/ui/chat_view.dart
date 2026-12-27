@@ -5571,36 +5571,40 @@ class _NgChatViewState extends State<NgChatView>
                   // share and scrolling inside, so the editor stays above the
                   // keyboard. Status lives in the composer menu (no extra row
                   // until an item is on); a narrow pane folds the breakdown.
-                  LayoutBuilder(
-                    builder: (context, box) => ComposerContextStatus(
-                      key: ObjectKey(chat),
-                      layout: _status,
-                      usage: _usageReading,
-                      cacheStatus: chat.promptCacheWarmUntil != null
-                          ? PromptCacheStatus(
-                              until: chat.promptCacheWarmUntil,
-                              turnStartedAt:
-                                  chat.running &&
-                                      !_status.visible('running-timer')
-                                  ? chat.turnStartedAt
-                                  : null,
-                            )
-                          : null,
-                      breakdown: _breakdown,
-                      breakdownLoading: _breakdownLoading,
-                      preferUsageContext:
-                          _usageContextSeq > _breakdownContextSeq,
-                      runningSinceMs: _runningSinceMs,
-                      showMenu: false,
-                      compact: box.maxWidth < 480,
-                      maxHeight: ngAboveComposerMaxHeight(
-                        context,
-                        fraction: 0.25,
-                        withKeyboard: 0.15,
+                  // An empty message box has nothing to report yet.
+                  if (widget.panel == null ||
+                      chat.running ||
+                      chat.transcriptItems.isNotEmpty)
+                    LayoutBuilder(
+                      builder: (context, box) => ComposerContextStatus(
+                        key: ObjectKey(chat),
+                        layout: _status,
+                        usage: _usageReading,
+                        cacheStatus: chat.promptCacheWarmUntil != null
+                            ? PromptCacheStatus(
+                                until: chat.promptCacheWarmUntil,
+                                turnStartedAt:
+                                    chat.running &&
+                                        !_status.visible('running-timer')
+                                    ? chat.turnStartedAt
+                                    : null,
+                              )
+                            : null,
+                        breakdown: _breakdown,
+                        breakdownLoading: _breakdownLoading,
+                        preferUsageContext:
+                            _usageContextSeq > _breakdownContextSeq,
+                        runningSinceMs: _runningSinceMs,
+                        showMenu: false,
+                        compact: box.maxWidth < 480,
+                        maxHeight: ngAboveComposerMaxHeight(
+                          context,
+                          fraction: 0.25,
+                          withKeyboard: 0.15,
+                        ),
+                        onLayout: _setStatus,
                       ),
-                      onLayout: _setStatus,
                     ),
-                  ),
                   ConstrainedBox(
                     // Tall enough for about five rows with the keyboard up.
                     constraints: BoxConstraints(
