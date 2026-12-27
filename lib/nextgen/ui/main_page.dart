@@ -1960,8 +1960,12 @@ class _NgMainPageState extends State<_NgMainContent>
           const SingleActivator(LogicalKeyboardKey.escape): () =>
               unawaited(_panel!.hide()),
         },
-        child: KeyboardInsetGuard(
-          child: Scaffold(key: _scaffold, body: chatView),
+        // Focus stays in here when nothing has it, or Escape would go unheard
+        // after a click into the conversation.
+        child: FocusScope(
+          child: KeyboardInsetGuard(
+            child: Scaffold(key: _scaffold, body: chatView),
+          ),
         ),
       );
     }

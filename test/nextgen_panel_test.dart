@@ -3,6 +3,7 @@ import 'dart:async';
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
+import 'package:flutter/gestures.dart' show PointerDeviceKind;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -284,6 +285,33 @@ void main() {
     await shell.userOpens();
     await _frames(tester);
     expect(typed(tester), 'half a thought');
+    await close(tester);
+  }, variant: _mac);
+
+  testWidgets('Keep open leaves the caret; Escape works without one', (
+    tester,
+  ) async {
+    await pump(tester);
+    await shell.userOpens();
+    await _frames(tester);
+    await tester.tap(
+      find.byKey(const ValueKey('ng-panel-pin')),
+      kind: PointerDeviceKind.mouse,
+    );
+    await _frames(tester);
+    expect(shell.pinned, isTrue);
+    expect(focused(tester), isTrue);
+
+    // As after a click into the conversation.
+    tester.widget<TextField>(find.byKey(_field)).focusNode!.unfocus();
+    await _frames(tester);
+    expect(focused(tester), isFalse);
+    await tester.sendKeyEvent(LogicalKeyboardKey.escape);
+    await _frames(tester);
+    expect(shell.visible, isFalse);
+    await shell.userOpens();
+    await _frames(tester);
+    expect(focused(tester), isTrue);
     await close(tester);
   }, variant: _mac);
 

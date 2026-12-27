@@ -52,44 +52,47 @@ class NgPanelHeader extends StatelessWidget implements PreferredSizeWidget {
       icon: Icon(icon),
       onPressed: onPressed,
     );
-    return Material(
-      key: const ValueKey('ng-panel-header'),
-      color: c.background,
-      child: SizedBox(
-        height: height,
-        child: Padding(
-          padding: const EdgeInsetsDirectional.only(start: 18, end: 10),
-          child: Row(
-            children: [
-              Expanded(
-                child: Text(
-                  title,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: NgType.label.copyWith(color: c.text2),
+    // A click here (Keep open, or beside it) leaves the caret in the message.
+    return TextFieldTapRegion(
+      child: Material(
+        key: const ValueKey('ng-panel-header'),
+        color: c.background,
+        child: SizedBox(
+          height: height,
+          child: Padding(
+            padding: const EdgeInsetsDirectional.only(start: 18, end: 10),
+            child: Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    title,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: NgType.label.copyWith(color: c.text2),
+                  ),
                 ),
-              ),
-              if (onNewChat != null)
+                if (onNewChat != null)
+                  button(
+                    key: const ValueKey('ng-panel-new-chat'),
+                    label: ngL.ng_new_chat,
+                    icon: Icons.edit_square,
+                    onPressed: onNewChat!,
+                  ),
                 button(
-                  key: const ValueKey('ng-panel-new-chat'),
-                  label: ngL.ng_new_chat,
-                  icon: Icons.edit_square,
-                  onPressed: onNewChat!,
+                  key: const ValueKey('ng-panel-pin'),
+                  label: ngL.desktop_panel_keep_open,
+                  icon: panel.pinned ? Icons.push_pin : Icons.push_pin_outlined,
+                  selected: panel.pinned,
+                  onPressed: () => panel.setPinned(!panel.pinned),
                 ),
-              button(
-                key: const ValueKey('ng-panel-pin'),
-                label: ngL.desktop_panel_keep_open,
-                icon: panel.pinned ? Icons.push_pin : Icons.push_pin_outlined,
-                selected: panel.pinned,
-                onPressed: () => panel.setPinned(!panel.pinned),
-              ),
-              button(
-                key: const ValueKey('ng-panel-open-window'),
-                label: ngL.desktop_panel_open_window,
-                icon: Icons.open_in_full,
-                onPressed: panel.openWindow,
-              ),
-            ],
+                button(
+                  key: const ValueKey('ng-panel-open-window'),
+                  label: ngL.desktop_panel_open_window,
+                  icon: Icons.open_in_full,
+                  onPressed: panel.openWindow,
+                ),
+              ],
+            ),
           ),
         ),
       ),
