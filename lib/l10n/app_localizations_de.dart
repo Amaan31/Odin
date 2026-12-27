@@ -7829,6 +7829,27 @@ class AppLocalizationsDe extends AppLocalizations {
   String get desktop_hotkey_reset => 'Standard verwenden';
 
   @override
+  String get desktop_panel_setting_mac => 'Ares über die Menüleiste nutzen';
+
+  @override
+  String get desktop_panel_setting_pc => 'Ares über den Infobereich nutzen';
+
+  @override
+  String get desktop_panel_setting_help =>
+      'Ares wird zu einem kleinen Nachrichtenfeld. Klicke auf das Symbol, um zu schreiben, und öffne das ganze Fenster nur bei Bedarf.';
+
+  @override
+  String desktop_panel_hotkey_help(String shortcut) {
+    return 'Drücke irgendwo $shortcut, um das Nachrichtenfeld zu öffnen.';
+  }
+
+  @override
+  String get desktop_panel_open_window => 'Ganzes Fenster öffnen';
+
+  @override
+  String get desktop_panel_keep_open => 'Geöffnet lassen';
+
+  @override
   String get capture_screen_action => 'Bildschirm aufnehmen';
 
   @override

@@ -13020,6 +13020,42 @@ abstract class AppLocalizations {
   /// **'Use default'**
   String get desktop_hotkey_reset;
 
+  /// No description provided for @desktop_panel_setting_mac.
+  ///
+  /// In en, this message translates to:
+  /// **'Use Ares from the menu bar'**
+  String get desktop_panel_setting_mac;
+
+  /// No description provided for @desktop_panel_setting_pc.
+  ///
+  /// In en, this message translates to:
+  /// **'Use Ares from the system tray'**
+  String get desktop_panel_setting_pc;
+
+  /// No description provided for @desktop_panel_setting_help.
+  ///
+  /// In en, this message translates to:
+  /// **'Ares becomes a small message box. Click its icon to type, and open the full window only when you need it.'**
+  String get desktop_panel_setting_help;
+
+  /// No description provided for @desktop_panel_hotkey_help.
+  ///
+  /// In en, this message translates to:
+  /// **'Press {shortcut} anywhere to open the message box.'**
+  String desktop_panel_hotkey_help(String shortcut);
+
+  /// No description provided for @desktop_panel_open_window.
+  ///
+  /// In en, this message translates to:
+  /// **'Open full window'**
+  String get desktop_panel_open_window;
+
+  /// No description provided for @desktop_panel_keep_open.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep open'**
+  String get desktop_panel_keep_open;
+
   /// No description provided for @capture_screen_action.
   ///
   /// In en, this message translates to:

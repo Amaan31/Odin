@@ -7422,6 +7422,27 @@ class AppLocalizationsZh extends AppLocalizations {
   String get desktop_hotkey_reset => '使用默认值';
 
   @override
+  String get desktop_panel_setting_mac => '从菜单栏使用 Ares';
+
+  @override
+  String get desktop_panel_setting_pc => '从系统托盘使用 Ares';
+
+  @override
+  String get desktop_panel_setting_help =>
+      'Ares 会变成一个小消息框。点击图标即可输入，需要时再打开完整窗口。';
+
+  @override
+  String desktop_panel_hotkey_help(String shortcut) {
+    return '在任意位置按 $shortcut 打开消息框。';
+  }
+
+  @override
+  String get desktop_panel_open_window => '打开完整窗口';
+
+  @override
+  String get desktop_panel_keep_open => '保持打开';
+
+  @override
   String get capture_screen_action => '截取屏幕';
 
   @override
@@ -29678,6 +29699,27 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get desktop_hotkey_reset => '使用默认值';
+
+  @override
+  String get desktop_panel_setting_mac => '从菜单栏使用 Ares';
+
+  @override
+  String get desktop_panel_setting_pc => '从系统托盘使用 Ares';
+
+  @override
+  String get desktop_panel_setting_help =>
+      'Ares 会变成一个小消息框。点击图标即可输入，需要时再打开完整窗口。';
+
+  @override
+  String desktop_panel_hotkey_help(String shortcut) {
+    return '在任意位置按 $shortcut 打开消息框。';
+  }
+
+  @override
+  String get desktop_panel_open_window => '打开完整窗口';
+
+  @override
+  String get desktop_panel_keep_open => '保持打开';
 
   @override
   String get capture_screen_action => '截取屏幕';
@@ -51942,6 +51984,27 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get desktop_hotkey_reset => '使用預設值';
+
+  @override
+  String get desktop_panel_setting_mac => '從選單列使用 Ares';
+
+  @override
+  String get desktop_panel_setting_pc => '從系統匣使用 Ares';
+
+  @override
+  String get desktop_panel_setting_help =>
+      'Ares 會變成一個小訊息框。點一下圖示即可輸入，需要時再開啟完整視窗。';
+
+  @override
+  String desktop_panel_hotkey_help(String shortcut) {
+    return '在任何地方按 $shortcut 即可開啟訊息框。';
+  }
+
+  @override
+  String get desktop_panel_open_window => '開啟完整視窗';
+
+  @override
+  String get desktop_panel_keep_open => '保持開啟';
 
   @override
   String get capture_screen_action => '擷取螢幕';

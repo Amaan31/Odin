@@ -3628,6 +3628,19 @@
   },
   "desktop_hotkey_change": "Change",
   "desktop_hotkey_reset": "Use default",
+  "desktop_panel_setting_mac": "Use Ares from the menu bar",
+  "desktop_panel_setting_pc": "Use Ares from the system tray",
+  "desktop_panel_setting_help": "Ares becomes a small message box. Click its icon to type, and open the full window only when you need it.",
+  "desktop_panel_hotkey_help": "Press {shortcut} anywhere to open the message box.",
+  "@desktop_panel_hotkey_help": {
+    "placeholders": {
+      "shortcut": {
+        "type": "String"
+      }
+    }
+  },
+  "desktop_panel_open_window": "Open full window",
+  "desktop_panel_keep_open": "Keep open",
   "capture_screen_action": "Capture screen",
   "capture_screen_help": "Adds a screenshot to the message as a draft. Nothing is sent until you press Send.",
   "capture_screen_unavailable": "Screen capture isn't available on this desktop.",

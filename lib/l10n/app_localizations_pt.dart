@@ -7824,6 +7824,29 @@ class AppLocalizationsPt extends AppLocalizations {
   String get desktop_hotkey_reset => 'Usar padrão';
 
   @override
+  String get desktop_panel_setting_mac =>
+      'Usar o Ares a partir da barra de menus';
+
+  @override
+  String get desktop_panel_setting_pc =>
+      'Usar o Ares a partir da área de notificação';
+
+  @override
+  String get desktop_panel_setting_help =>
+      'O Ares passa a ser uma pequena caixa de mensagem. Clique no ícone para escrever e abra a janela completa só quando precisar.';
+
+  @override
+  String desktop_panel_hotkey_help(String shortcut) {
+    return 'Prima $shortcut em qualquer lugar para abrir a caixa de mensagem.';
+  }
+
+  @override
+  String get desktop_panel_open_window => 'Abrir janela completa';
+
+  @override
+  String get desktop_panel_keep_open => 'Manter aberta';
+
+  @override
   String get capture_screen_action => 'Capturar tela';
 
   @override
@@ -31577,6 +31600,27 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get desktop_hotkey_reset => 'Usar padrão';
+
+  @override
+  String get desktop_panel_setting_mac => 'Usar o Ares pela barra de menus';
+
+  @override
+  String get desktop_panel_setting_pc => 'Usar o Ares pela bandeja do sistema';
+
+  @override
+  String get desktop_panel_setting_help =>
+      'O Ares vira uma pequena caixa de mensagem. Clique no ícone para escrever e abra a janela completa só quando precisar.';
+
+  @override
+  String desktop_panel_hotkey_help(String shortcut) {
+    return 'Pressione $shortcut em qualquer lugar para abrir a caixa de mensagem.';
+  }
+
+  @override
+  String get desktop_panel_open_window => 'Abrir janela completa';
+
+  @override
+  String get desktop_panel_keep_open => 'Manter aberta';
 
   @override
   String get capture_screen_action => 'Capturar tela';

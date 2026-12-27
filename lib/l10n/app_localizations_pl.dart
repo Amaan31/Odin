@@ -7828,6 +7828,27 @@ class AppLocalizationsPl extends AppLocalizations {
   String get desktop_hotkey_reset => 'Przywróć domyślny';
 
   @override
+  String get desktop_panel_setting_mac => 'Używaj Aresa z paska menu';
+
+  @override
+  String get desktop_panel_setting_pc => 'Używaj Aresa z zasobnika systemowego';
+
+  @override
+  String get desktop_panel_setting_help =>
+      'Ares zmienia się w małe pole wiadomości. Kliknij ikonę, aby pisać, a pełne okno otwieraj tylko w razie potrzeby.';
+
+  @override
+  String desktop_panel_hotkey_help(String shortcut) {
+    return 'Naciśnij $shortcut w dowolnym miejscu, aby otworzyć pole wiadomości.';
+  }
+
+  @override
+  String get desktop_panel_open_window => 'Otwórz pełne okno';
+
+  @override
+  String get desktop_panel_keep_open => 'Nie zamykaj';
+
+  @override
   String get capture_screen_action => 'Przechwyć ekran';
 
   @override

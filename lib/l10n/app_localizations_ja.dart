@@ -7566,6 +7566,27 @@ class AppLocalizationsJa extends AppLocalizations {
   String get desktop_hotkey_reset => '既定値を使用';
 
   @override
+  String get desktop_panel_setting_mac => 'メニューバーからAresを使う';
+
+  @override
+  String get desktop_panel_setting_pc => 'システムトレイからAresを使う';
+
+  @override
+  String get desktop_panel_setting_help =>
+      'Aresが小さなメッセージ欄になります。アイコンをクリックして入力し、必要なときだけ全体のウィンドウを開きます。';
+
+  @override
+  String desktop_panel_hotkey_help(String shortcut) {
+    return 'どこでも$shortcutを押すとメッセージ欄が開きます。';
+  }
+
+  @override
+  String get desktop_panel_open_window => '全体のウィンドウを開く';
+
+  @override
+  String get desktop_panel_keep_open => '開いたままにする';
+
+  @override
   String get capture_screen_action => '画面をキャプチャ';
 
   @override

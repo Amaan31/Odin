@@ -7745,6 +7745,27 @@ class AppLocalizationsAr extends AppLocalizations {
   String get desktop_hotkey_reset => 'استخدام الافتراضي';
 
   @override
+  String get desktop_panel_setting_mac => 'استخدام Ares من شريط القوائم';
+
+  @override
+  String get desktop_panel_setting_pc => 'استخدام Ares من علبة النظام';
+
+  @override
+  String get desktop_panel_setting_help =>
+      'يتحول Ares إلى مربع رسالة صغير. انقر على أيقونته للكتابة، وافتح النافذة الكاملة عند الحاجة فقط.';
+
+  @override
+  String desktop_panel_hotkey_help(String shortcut) {
+    return 'اضغط على $shortcut في أي مكان لفتح مربع الرسالة.';
+  }
+
+  @override
+  String get desktop_panel_open_window => 'فتح النافذة الكاملة';
+
+  @override
+  String get desktop_panel_keep_open => 'إبقاؤه مفتوحًا';
+
+  @override
   String get capture_screen_action => 'التقاط الشاشة';
 
   @override

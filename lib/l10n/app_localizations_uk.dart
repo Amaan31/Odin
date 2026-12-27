@@ -7814,6 +7814,28 @@ class AppLocalizationsUk extends AppLocalizations {
   String get desktop_hotkey_reset => 'За замовчуванням';
 
   @override
+  String get desktop_panel_setting_mac => 'Користуватися Ares із рядка меню';
+
+  @override
+  String get desktop_panel_setting_pc =>
+      'Користуватися Ares з області сповіщень';
+
+  @override
+  String get desktop_panel_setting_help =>
+      'Ares перетворюється на невелике поле повідомлення. Натисніть значок, щоб писати, і відкривайте повне вікно лише за потреби.';
+
+  @override
+  String desktop_panel_hotkey_help(String shortcut) {
+    return 'Натисніть $shortcut будь-де, щоб відкрити поле повідомлення.';
+  }
+
+  @override
+  String get desktop_panel_open_window => 'Відкрити повне вікно';
+
+  @override
+  String get desktop_panel_keep_open => 'Не закривати';
+
+  @override
   String get capture_screen_action => 'Знімок екрана';
 
   @override

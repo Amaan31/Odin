@@ -7577,6 +7577,27 @@ class AppLocalizationsKo extends AppLocalizations {
   String get desktop_hotkey_reset => '기본값 사용';
 
   @override
+  String get desktop_panel_setting_mac => '메뉴 막대에서 Ares 사용';
+
+  @override
+  String get desktop_panel_setting_pc => '시스템 트레이에서 Ares 사용';
+
+  @override
+  String get desktop_panel_setting_help =>
+      'Ares가 작은 메시지 상자로 바뀝니다. 아이콘을 클릭해 입력하고, 필요할 때만 전체 창을 여세요.';
+
+  @override
+  String desktop_panel_hotkey_help(String shortcut) {
+    return '어디서나 $shortcut을(를) 누르면 메시지 상자가 열립니다.';
+  }
+
+  @override
+  String get desktop_panel_open_window => '전체 창 열기';
+
+  @override
+  String get desktop_panel_keep_open => '열어 두기';
+
+  @override
   String get capture_screen_action => '화면 캡처';
 
   @override
