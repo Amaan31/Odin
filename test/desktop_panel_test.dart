@@ -2,7 +2,8 @@
 // ordinary window has to come back.
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter/widgets.dart' show Locale;
+import 'package:flutter/widgets.dart'
+    show AppLifecycleState, LayoutBuilder, Locale, Size, SizedBox;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hermes_android/core/desktop/desktop_integration.dart';
 import 'package:hermes_android/core/desktop/desktop_os.dart';
@@ -131,6 +132,36 @@ void main() {
     panel.layOut(compose: 4000);
     await pumpEventQueue();
     expect(shell.height, DesktopPanelController.chatHeight);
+  });
+
+  testWidgets('a closed box draws the size it was just given', (tester) async {
+    // macOS holds the app until that frame arrives, and a hidden app is asked
+    // for none.
+    addTearDown(tester.view.reset);
+    tester.view.devicePixelRatio = 1;
+    tester.view.physicalSize = const Size(480, 640);
+    final panel = (await tester.runAsync(() => controller(saved: _on)))!;
+    Size? drawn;
+    await tester.pumpWidget(
+      LayoutBuilder(
+        builder: (_, constraints) {
+          drawn = constraints.biggest;
+          return const SizedBox();
+        },
+      ),
+    );
+    final binding = tester.binding;
+    binding.handleAppLifecycleStateChanged(AppLifecycleState.inactive);
+    binding.handleAppLifecycleStateChanged(AppLifecycleState.hidden);
+    addTearDown(() {
+      binding.handleAppLifecycleStateChanged(AppLifecycleState.inactive);
+      binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+    });
+    expect(panel.hidden, isTrue);
+    expect(binding.framesEnabled, isFalse);
+
+    tester.view.physicalSize = const Size(480, 208);
+    expect(drawn, const Size(480, 208));
   });
 
   test('keeping it open lasts until it is closed', () async {

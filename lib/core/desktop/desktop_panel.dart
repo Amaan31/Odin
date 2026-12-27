@@ -10,7 +10,8 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter/widgets.dart' show WidgetsBinding;
+import 'package:flutter/widgets.dart'
+    show WidgetsBinding, WidgetsBindingObserver;
 
 import 'desktop_os.dart';
 
@@ -34,7 +35,8 @@ enum DesktopPanelMode {
   window,
 }
 
-class DesktopPanelController extends ChangeNotifier {
+class DesktopPanelController extends ChangeNotifier
+    with WidgetsBindingObserver {
   DesktopPanelController({
     required this._prefs,
     this._channel = DesktopOsChannels.shell,
@@ -101,6 +103,7 @@ class DesktopPanelController extends ChangeNotifier {
     if (_started || _disposed) return;
     _started = true;
     desktopOsPrefsChanges.addListener(_onPrefs);
+    WidgetsBinding.instance.addObserver(this);
     unawaited(_begin());
   }
 
@@ -110,6 +113,14 @@ class DesktopPanelController extends ChangeNotifier {
     supported.value = answer;
     if (!isOn) return;
     if (!answer || !await _sync()) await _leave();
+  }
+
+  /// The runner sizes the closed box ahead of its next opening, and macOS
+  /// holds the app until a frame of the new size arrives. A hidden app draws
+  /// none by itself, which would otherwise cost a second.
+  @override
+  void didChangeMetrics() {
+    if (!_disposed && hidden) drawWhileHidden();
   }
 
   void _onPrefs() {
@@ -280,7 +291,10 @@ class DesktopPanelController extends ChangeNotifier {
     if (_disposed) return;
     _disposed = true;
     _trayTimer?.cancel();
-    if (_started) desktopOsPrefsChanges.removeListener(_onPrefs);
+    if (_started) {
+      desktopOsPrefsChanges.removeListener(_onPrefs);
+      WidgetsBinding.instance.removeObserver(this);
+    }
     super.dispose();
   }
 }

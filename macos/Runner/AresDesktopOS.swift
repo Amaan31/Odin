@@ -584,7 +584,8 @@ final class AresPanel {
     guard next != previous else {
       if mode == .panel {
         window.isMovable = pinned
-        if visible { place() }
+        // Closed too: opening must not wait for a frame of the new size.
+        place()
       }
       return
     }
