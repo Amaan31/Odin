@@ -206,7 +206,7 @@ enum NgAccent { blue, violet, green, orange, pink, teal }
 class NextGenLook extends ChangeNotifier {
   NextGenLook({
     this.themeMode = ThemeMode.system,
-    this.accent = NgAccent.blue,
+    this.accent = NgAccent.orange,
     this.pureBlack = false,
     this.glow = true,
   });
@@ -334,7 +334,7 @@ abstract final class NextGenPreferences {
     if (rawAccent != null) {
       look.accent = NgAccent.values.firstWhere(
         (a) => a.name == rawAccent,
-        orElse: () => NgAccent.blue,
+        orElse: () => NgAccent.orange,
       );
     } else {
       final classicPalette = prefs.get(ThemePreferenceStore.paletteKey);
@@ -343,7 +343,7 @@ abstract final class NextGenPreferences {
                 .where((p) => p.name == classicPalette)
                 .firstOrNull
           : null;
-      look.accent = match != null ? mapClassicPalette(match) : NgAccent.blue;
+      look.accent = match != null ? mapClassicPalette(match) : NgAccent.orange;
     }
     look.pureBlack = prefs.getBool(pureBlackKey) ?? false;
     look.glow = prefs.getBool(glowKey) ?? true;
@@ -399,10 +399,10 @@ abstract final class NextGenPreferences {
   /// Stored in [accentKey]; builds without "Match system" read it as blue.
   static const systemAccentValue = 'system';
 
-  /// Follows the platform accent; blue (the default) where there is none.
+  /// Follows the platform accent; orange (the Odin default) where there is none.
   static Future<void> setMatchSystem(SharedPreferences prefs) async {
     NextGenLook.instance._apply(() {
-      NextGenLook.instance.accent = NgAccent.blue;
+      NextGenLook.instance.accent = NgAccent.orange;
       NextGenLook.instance.matchSystem = true;
     });
     await prefs.setString(accentKey, systemAccentValue);

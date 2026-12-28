@@ -234,7 +234,7 @@ void main() {
           final header = tester.widget<Container>(
             find
                 .ancestor(
-                  of: find.text('ARES'),
+                  of: find.text('ODIN'),
                   matching: find.byType(Container),
                 )
                 .first,
@@ -242,7 +242,7 @@ void main() {
           final decoration = header.decoration! as BoxDecoration;
           expect(decoration.color, tokens.surface);
           expect((decoration.border! as Border).bottom.color, tokens.accent);
-          final title = tester.widget<Text>(find.text('ARES'));
+          final title = tester.widget<Text>(find.text('ODIN'));
           expect(title.style!.color, tokens.accent);
           expect(title.style!.fontFamily, 'Cinzel');
           expect(title.style!.letterSpacing, 6);

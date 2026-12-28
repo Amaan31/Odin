@@ -120,6 +120,7 @@ flutter:
     - assets/
     - assets/providers/
     - assets/local_models/
+    - assets/icon/icon.png
     - assets/icon/ares_mark_black.png
     - assets/icon/ares_mark_white.png
     - LICENSE

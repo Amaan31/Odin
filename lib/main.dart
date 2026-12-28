@@ -1332,7 +1332,7 @@ class HermesHeader extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         children: [
           Text(
-            'ARES',
+            'ODIN',
             style: TextStyle(
               fontFamily: 'Cinzel',
               fontSize: 28,

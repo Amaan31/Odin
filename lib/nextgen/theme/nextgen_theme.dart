@@ -82,9 +82,9 @@ _AccentColors _accentColors(
       const Color(0xFF3FB950),
     ),
     NgAccent.orange => (
-      const Color(0xFFB04700),
-      const Color(0xFFA44200),
-      const Color(0xFFF0883E),
+      const Color(0xFFE4572E),
+      const Color(0xFFB23A17),
+      const Color(0xFFE4572E),
     ),
     NgAccent.pink => (
       const Color(0xFFB0327E),
@@ -217,19 +217,19 @@ class NgColors extends ThemeExtension<NgColors> {
       const warning = Color(0xFF8B5300);
       final line = const Color(0xFF0A0A1E);
       return NgColors(
-        background: const Color(0xFFF7F7F9),
+        background: const Color(0xFFEEEADE),
         surface: Colors.white,
-        surface2: const Color(0xFFF1F1F5),
-        surface3: const Color(0xFFE9E9EF),
-        well: const Color(0xFFF3F3F7),
+        surface2: const Color(0xFFE7E1D2),
+        surface3: const Color(0xFFDDD4BE),
+        well: const Color(0xFFEAE4D3),
         thumb: Colors.white,
         sheet: Colors.white,
         input: Colors.white,
         sidebar: Colors.white,
         userBubble: a.accent,
         onUserBubble: a.onAccent,
-        text: const Color(0xFF0A0A0C),
-        text2: const Color(0xFF27272A),
+        text: const Color(0xFF14110C),
+        text2: const Color(0xFF3A3428),
         text3: const Color(0xFF5F5F68),
         textMuted: const Color(0xFF686870),
         accent: a.accent,

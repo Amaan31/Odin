@@ -9,10 +9,10 @@ import '../theme/nextgen_theme.dart';
 import 'sessions_sidebar.dart';
 import 'widgets.dart';
 
-/// The black-on-white Odin mark (transparent background, black art).
-const ngBrandMarkAsset = 'assets/icon/ares_mark_black.png';
+/// The full Odin logo (profile, orange eye patch, raven on the shoulder).
+const ngBrandMarkAsset = 'assets/icon/icon.png';
 
-/// Classic's ARES: Cinzel w700, letter spacing 6 at 22 px (0.27 em).
+/// Classic's ODIN: Cinzel w700, letter spacing 6 at 22 px (0.27 em).
 const double ngBrandTracking = 6 / 22;
 
 /// Silver-white on dark themes; graphite-silver on light ones (silver-white
@@ -23,12 +23,12 @@ const ngBrandGraphite = [Color(0xFF3A3D44), Color(0xFF7D828C)];
 bool _dark(BuildContext context) =>
     Theme.of(context).brightness == Brightness.dark;
 
-/// The logo on its own white rounded tile. Dark themes get a silver hairline
+/// The full logo on its own cream rounded tile. Dark themes get a silver hairline
 /// ring a few pixels outside the tile; light themes a hairline border.
 class NgBrandLogo extends StatelessWidget {
   const NgBrandLogo({super.key, required this.size});
 
-  /// The white tile's side, in logical pixels.
+  /// The tile's side, in logical pixels.
   final double size;
 
   @override
@@ -38,9 +38,9 @@ class NgBrandLogo extends StatelessWidget {
     final tile = Container(
       width: size,
       height: size,
-      padding: EdgeInsets.all(size * 0.07),
+      padding: EdgeInsets.zero,
       decoration: BoxDecoration(
-        color: Colors.white,
+        color: const Color(0xFFFAEDDD),
         borderRadius: BorderRadius.circular(radius),
         border: dark
             ? null
@@ -59,11 +59,14 @@ class NgBrandLogo extends StatelessWidget {
             ),
         ],
       ),
-      child: Image.asset(
-        ngBrandMarkAsset,
-        fit: BoxFit.contain,
-        filterQuality: FilterQuality.medium,
-        semanticLabel: 'Odin',
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(radius),
+        child: Image.asset(
+          ngBrandMarkAsset,
+          fit: BoxFit.cover,
+          filterQuality: FilterQuality.medium,
+          semanticLabel: 'Odin',
+        ),
       ),
     );
     if (!dark) return tile;
@@ -82,7 +85,7 @@ class NgBrandLogo extends StatelessWidget {
   }
 }
 
-/// ARES in Classic's Cinzel, filled with a vertical silver gradient.
+/// ODIN in Classic's Cinzel, filled with a vertical silver gradient.
 class NgBrandWordmark extends StatelessWidget {
   const NgBrandWordmark({super.key, required this.size});
 
@@ -109,7 +112,7 @@ class NgBrandWordmark extends StatelessWidget {
         ).createShader(rect),
         child: ExcludeSemantics(
           child: Text(
-            'ARES',
+            'ODIN',
             textScaler: TextScaler.noScaling,
             textAlign: TextAlign.center,
             style: TextStyle(
@@ -168,7 +171,7 @@ class NgBrandMark extends StatelessWidget {
 }
 
 /// The large Odin brand at the top of first-run setup, in either interface:
-/// logo above ARES, larger on tablets and desktops. Short windows (small or
+/// logo above ODIN, larger on tablets and desktops. Short windows (small or
 /// landscape phones, short desktop windows) get the one-line lockup so the
 /// setup form stays near the fold. Scaled down rather than overflowing a
 /// narrow window. The wordmark is a logo, so it ignores text scaling; the
@@ -203,7 +206,7 @@ class NgSetupBrandHeader extends StatelessWidget {
 }
 
 /// The brand above a new chat's greeting, sized to the room it has: the
-/// stacked brand (logo 72, ARES 28) when there is space, a one-line lockup
+/// stacked brand (logo 72, ODIN 28) when there is space, a one-line lockup
 /// when the keyboard is up, nothing when even that would push the greeting
 /// out of view. Never taller than the pane, so the composer stays put.
 Widget? ngNewChatBrand(double height, {double textScale = 1}) {
