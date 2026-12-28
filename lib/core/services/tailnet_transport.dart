@@ -119,7 +119,7 @@ final class TailnetDialer {
     }
   }
 
-  /// Installs this dialer on a client using the platform TLS context. Ares'
+  /// Installs this dialer on a client using the platform TLS context. Odin'
   /// [TlsClientFactory] normally uses [connectionFactoryWithContext] instead.
   HttpClient configureHttpClient(HttpClient client) {
     client.findProxy = (_) => 'DIRECT';

@@ -5,7 +5,7 @@ import '../services/background_work_prefs.dart';
 import '../settings/settings_browser.dart';
 
 /// Where this device enrols for server push, which (unlike the keep-alive
-/// switch) notifies after Ares is closed.
+/// switch) notifies after Odin is closed.
 enum BackgroundPushSettings {
   /// NextGen: Notifications → Server push (Hermes Mobile connector).
   connector('ng.notifications.server_push'),
@@ -101,7 +101,7 @@ class _BackgroundWorkSettingsState extends State<BackgroundWorkSettings> {
         ),
         if (widget.pushSettings case final push?) ...[
           const Divider(height: 1),
-          // The keep-alive switch is turn-scoped; notifications after Ares is
+          // The keep-alive switch is turn-scoped; notifications after Odin is
           // closed need server push, which lives under Notifications (#543).
           ListTile(
             key: const ValueKey('background-work-push-shortcut'),

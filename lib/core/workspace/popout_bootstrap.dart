@@ -384,7 +384,7 @@ class _PopoutChatAppState extends State<PopoutChatApp> {
     final look = NextGenLook.instance;
     final app = MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Ares — Chat',
+      title: 'Odin — Chat',
       scaffoldMessengerKey: _messenger,
       navigatorKey: _navigator,
       supportedLocales: preferredSupportedLocales(),

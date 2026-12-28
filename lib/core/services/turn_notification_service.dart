@@ -225,7 +225,7 @@ String _choiceLabel(AppLocalizations strings, String suffix) =>
     };
 
 /// iOS/macOS options for a notification's Approve/Deny buttons. `foreground`
-/// launches Ares into its live root (the same handler as a body tap) instead
+/// launches Odin into its live root (the same handler as a body tap) instead
 /// of a background isolate that cannot reach the gateway owner.
 const Set<DarwinNotificationActionOption> approvalActionOptions = {
   DarwinNotificationActionOption.foreground,
@@ -300,8 +300,8 @@ class PluginTurnNotificationSink
       requestSoundPermission: false,
       // Approve/Deny action buttons on iOS and macOS notifications. The
       // category id matches the channel used for attention notifications.
-      // Both actions must bring Ares forward: without the foreground option
-      // iOS delivers them to a background isolate handler, which Ares does
+      // Both actions must bring Odin forward: without the foreground option
+      // iOS delivers them to a background isolate handler, which Odin does
       // not register, so the button press was silently dropped. Foreground
       // actions also require an unlocked device before anything is sent.
       notificationCategories: [
@@ -515,7 +515,7 @@ class PluginTurnNotificationSink
 /// One app-wide sink owns terminal/attention channels and optional ongoing
 /// per-chat status entries. Initialization is headless-safe; only foreground
 /// callers explicitly opt in to requesting notification permission.
-/// One notification Ares tried to post, kept for Settings' "Recent
+/// One notification Odin tried to post, kept for Settings' "Recent
 /// notifications" so a missing one can be explained on the device itself.
 @immutable
 class NotificationAttempt {
@@ -548,7 +548,7 @@ class NotificationAttempt {
   /// [TurnNotificationService.errorClass]), never its message text.
   final String? error;
 
-  /// Posted, or a Windows click that reached Ares.
+  /// Posted, or a Windows click that reached Odin.
   bool get succeeded => const {'posted', 'opened', 'focused'}.contains(outcome);
 
   /// `#id · error class`, empty when neither is known.
@@ -814,7 +814,7 @@ class TurnNotificationService {
       'Windows did not report its notification setting' =>
         strings.rel_svc_push_diag_windows_setting_unknown,
       'notifications are off' => strings.rel_svc_notifications_off,
-      'Ares was on screen' => strings.ng_release_notification_foreground,
+      'Odin was on screen' => strings.ng_release_notification_foreground,
       'the turn was stopped' => strings.ng_release_notification_stopped,
       _ => detail,
     };

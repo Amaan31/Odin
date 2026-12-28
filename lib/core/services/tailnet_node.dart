@@ -54,7 +54,7 @@ final class TailnetNodeService {
   /// tsnet keeps the node identity in this file under the owner directory.
   static const String nodeStateFile = 'tailscaled.state';
 
-  /// Ares' own marker beside a registered identity: the control server it
+  /// Odin' own marker beside a registered identity: the control server it
   /// belongs to. Written only after a successful registration.
   static const String identityMarkerFile = 'ares-node.json';
 
@@ -346,7 +346,7 @@ final class TailnetNodeService {
     }
   }
 
-  /// The node keeps running while Ares is in the background, so a reply that
+  /// The node keeps running while Odin is in the background, so a reply that
   /// is still streaming (and the keep-alive service protecting it) keeps its
   /// connection. Android may still freeze or kill the process; on return this
   /// restarts the node only when it is no longer running.

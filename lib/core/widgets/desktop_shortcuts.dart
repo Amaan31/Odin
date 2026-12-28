@@ -1,4 +1,4 @@
-/// macOS/desktop keyboard shortcuts for Ares.
+/// macOS/desktop keyboard shortcuts for Odin.
 ///
 /// Actions are broadcast on a tiny stream so the active shell (Classic or
 /// NextGen) can own the concrete implementation without the app root needing

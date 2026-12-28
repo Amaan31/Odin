@@ -23,7 +23,7 @@ class MobilePushSettings extends StatefulWidget {
 
 class _MobilePushSettingsState extends State<MobilePushSettings> {
   static const _serverSetupGuide =
-      'https://github.com/rusty4444/hermes-android/blob/main/docs/mobile-push-server.md'
+      'https://github.com/Amaan31/Odin/blob/main/docs/mobile-push-server.md'
       '#operator-installation-not-performed-by-this-implementation';
   late final MobilePushService service =
       widget.service ?? MobilePushService.shared;

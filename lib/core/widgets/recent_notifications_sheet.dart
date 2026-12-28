@@ -6,7 +6,7 @@ import '../l10n/l10n.dart';
 import '../services/notification_prefs.dart';
 import '../services/turn_notification_service.dart';
 
-/// Classic Settings' notification diagnostics: what Ares tried to post lately
+/// Classic Settings' notification diagnostics: what Odin tried to post lately
 /// and what came of it, including earlier runs' stored entries (kind, id,
 /// outcome and error class only), so a notification that never showed or
 /// never opened its chat can be explained on the device.
