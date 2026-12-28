@@ -138,7 +138,7 @@ void main() {
     expect(sink.shown, isEmpty);
     expect(
       TurnNotificationService.recentAttempts.value.take(2).map((a) => a.detail),
-      ['the turn was stopped', 'Ares was on screen'],
+      ['the turn was stopped', 'Odin was on screen'],
     );
     await unmount(tester);
   });

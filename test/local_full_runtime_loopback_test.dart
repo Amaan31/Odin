@@ -363,7 +363,7 @@ void main() {
       ]);
       expect(dashboard.unauthorized, isEmpty);
       expect(find.text('Saved'), findsOneWidget);
-      // Ares keeps no copy: neither preferences nor any visible field.
+      // Odin keeps no copy: neither preferences nor any visible field.
       final prefs = await SharedPreferences.getInstance();
       for (final key in prefs.getKeys()) {
         expect('${prefs.get(key)}', isNot(contains(secret)));

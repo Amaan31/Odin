@@ -24,7 +24,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 SavedConnection _connection() => SavedConnection(
   id: 'docked',
-  label: 'Ares',
+  label: 'Odin',
   host: 'gateway.example',
   port: 443,
   apiKey: '',

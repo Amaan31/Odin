@@ -380,7 +380,7 @@ void main() {
       parseListings('{"address":"12 River Road"}').single.address,
       '12 River Road',
     );
-    // Provider links are ordinary prose: Ares embeds no third-party player.
+    // Provider links are ordinary prose: Odin embeds no third-party player.
     expect(
       splitRichProse('https://www.youtube.com/watch?v=abc123').single,
       isA<ProsePiece>(),

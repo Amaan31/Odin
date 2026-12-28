@@ -54,7 +54,7 @@ void main() {
             brightness == Brightness.dark ? ThemeMode.dark : ThemeMode.light,
           );
           await tester.pumpAndSettle();
-          final element = tester.element(find.text('Welcome to Ares'));
+          final element = tester.element(find.text('Welcome to Odin'));
           final tokens = HermesTokens.of(element);
           final style = SystemChrome.latestStyle!;
           final expectedIcons = brightness == Brightness.dark

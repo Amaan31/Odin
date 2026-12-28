@@ -14,7 +14,7 @@ namespace flutter {
 class FlutterEngine;
 }
 
-// Windows half of Ares's platform channels.
+// Windows half of Odin's platform channels.
 //
 // Registered channels:
 //   com.hermesagent.hermes_android/attachment_save  (saveFile)

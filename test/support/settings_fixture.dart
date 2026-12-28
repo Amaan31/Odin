@@ -48,7 +48,7 @@ class SettingsFixture {
 
   static void platforms() {
     PackageInfo.setMockInitialValues(
-      appName: 'Ares',
+      appName: 'Odin',
       packageName: 'demo.ares',
       version: '5.0.0-demo',
       buildNumber: '5000',

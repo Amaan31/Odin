@@ -1,4 +1,4 @@
-// A question or approval answered on ANOTHER device (Ares on Windows, the
+// A question or approval answered on ANOTHER device (Odin on Windows, the
 // Desktop app, the TUI) must leave this device alone: no "Hermes has a
 // question" notification on every trip to the background, no yellow
 // needs-you highlight that keeps coming back.

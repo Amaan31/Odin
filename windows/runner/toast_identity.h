@@ -19,7 +19,7 @@ inline const std::wstring& Family() {
   return family;
 }
 inline const std::wstring& WindowClass() {
-  static const auto name = L"Ares.Notification.Window." +
+  static const auto name = L"Odin.Notification.Window." +
       (Family().empty() ? std::wstring(kDirectId) : Family());
   return name;
 }

@@ -74,7 +74,7 @@ void main() {
   setUp(() {
     notificationPrefs.value = NotificationPrefs.defaults;
     PackageInfo.setMockInitialValues(
-      appName: 'Ares',
+      appName: 'Odin',
       packageName: 'com.hermesagent.hermes_android',
       version: '5.0.0',
       buildNumber: '5000',

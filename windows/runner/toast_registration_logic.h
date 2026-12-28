@@ -9,7 +9,7 @@
 namespace ares::toast {
 
 // The executable named by a shell `open` command such as
-// `"C:\Apps\Ares\ares.exe" "%1"` or `C:\Apps\ares.exe %1`.
+// `"C:\Apps\Odin\ares.exe" "%1"` or `C:\Apps\ares.exe %1`.
 inline std::wstring CommandExecutable(std::wstring_view command) {
   size_t start = 0;
   while (start < command.size() && std::iswspace(command[start])) ++start;

@@ -197,7 +197,7 @@ void main() {
       RoomMember(
         memberId: 'm-default',
         profile: 'default',
-        displayName: 'Ares',
+        displayName: 'Odin',
       ),
       RoomMember(memberId: 'm-ops', profile: 'ops', displayName: 'Artemis'),
     ];
@@ -247,7 +247,7 @@ void main() {
             {
               'member_id': 'm-default',
               'profile': 'default',
-              'display_name': 'Ares',
+              'display_name': 'Odin',
             },
             {'member_id': 'm-ops', 'profile': 'ops', 'display_name': 'Artemis'},
           ],
@@ -418,7 +418,7 @@ void main() {
           find.byKey(const Key('room-working-agent-m-ops')),
           findsOneWidget,
         );
-        expect(find.text('Ares'), findsWidgets);
+        expect(find.text('Odin'), findsWidgets);
         expect(find.text('Artemis'), findsWidgets);
         expect(
           find.byKey(const ValueKey('room-agent-avatar-m-default')),

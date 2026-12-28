@@ -142,7 +142,7 @@ void main() {
 
   group('sender attribution wire cases', () {
     const members = [
-      RoomMember(memberId: 'ares', profile: 'ares', displayName: 'Ares'),
+      RoomMember(memberId: 'ares', profile: 'ares', displayName: 'Odin'),
       RoomMember(memberId: 'hera', profile: 'hera', displayName: 'Hera'),
     ];
 
@@ -200,7 +200,7 @@ void main() {
             'kind': 'message.user',
             'actor': {'id': 'desktop', 'kind': 'user'},
             'payload': {
-              'text': 'Hera — Enyo Android delivery: [Ares] pasted agent output',
+              'text': 'Hera — Enyo Android delivery: [Odin] pasted agent output',
             },
           }),
           // 4. Verified local roster member (sanitized seq 984 actor).
@@ -298,7 +298,7 @@ void main() {
           expect(senderText(981), 'Hera — Enyo Android delivery');
           expect(senderText(982), 'Automated update');
           expect(senderText(983), 'you');
-          expect(senderText(984), 'Ares');
+          expect(senderText(984), 'Odin');
           expect(senderText(985), 'Unknown sender');
           expect(senderText(986), 'Sam (Web)');
           expect(senderText(987), 'Unknown sender');
@@ -315,7 +315,7 @@ void main() {
             find.byKey(const ValueKey('room-sender-avatar-automated-981')),
             findsOneWidget,
           );
-          // Seq 984 DOES render verified local member Ares's avatar.
+          // Seq 984 DOES render verified local member Odin's avatar.
           expect(
             find.byKey(const ValueKey('room-agent-avatar-ares')),
             findsOneWidget,
@@ -349,7 +349,7 @@ void main() {
           'room_id': 'room-the-pantheon',
           'name': 'The Pantheon',
           'members': [
-            {'member_id': 'ares', 'profile': 'ares', 'display_name': 'Ares'},
+            {'member_id': 'ares', 'profile': 'ares', 'display_name': 'Odin'},
             {'member_id': 'hera', 'profile': 'hera', 'display_name': 'Hera'},
             {
               'member_id': 'peer-athena',
@@ -563,7 +563,7 @@ void main() {
         expect(find.textContaining('MEDIA:/peer-host/private.apk'), findsNothing);
 
         // Capture dark-phone attribution + APK card normal state (scrolled so
-        // seq 981 Hera header + Kanban card AND seq 984 Ares APK card are visible).
+        // seq 981 Hera header + Kanban card AND seq 984 Odin APK card are visible).
         await tester.ensureVisible(find.text('Hera — Enyo Android delivery'));
         await tester.pump();
         await _captureBoundary(
@@ -726,7 +726,7 @@ void main() {
           'room_id': 'room-rtl',
           'name': 'The Pantheon',
           'members': [
-            {'member_id': 'ares', 'profile': 'ares', 'display_name': 'Ares'},
+            {'member_id': 'ares', 'profile': 'ares', 'display_name': 'Odin'},
           ],
         };
         gateway.rooms['room-rtl'] = room;

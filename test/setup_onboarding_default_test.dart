@@ -1,4 +1,4 @@
-// First-run setup opens NextGen setup with the large Ares brand.
+// First-run setup opens NextGen setup with the large Odin brand.
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
@@ -52,7 +52,7 @@ void main() {
     messenger.setMockMethodCallHandler(launchChannel, null);
   });
 
-  testWidgets('fresh install opens NextGen setup with the Ares brand header', (
+  testWidgets('fresh install opens NextGen setup with the Odin brand header', (
     tester,
   ) async {
     await _launch(tester, {});
@@ -76,7 +76,7 @@ void main() {
     // The brand sits above the welcome title.
     final brandBottom = tester.getBottomLeft(find.byKey(_brand)).dy;
     expect(
-      tester.getTopLeft(find.text('Welcome to Ares')).dy,
+      tester.getTopLeft(find.text('Welcome to Odin')).dy,
       greaterThan(brandBottom),
     );
     expect(

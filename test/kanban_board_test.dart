@@ -663,7 +663,7 @@ class _KanbanFixtureApi {
           {
             'id': 'proj_1',
             'slug': 'ares',
-            'name': 'Ares Client',
+            'name': 'Odin Client',
             'primary_path': '/srv/projects/ares',
           },
         ],

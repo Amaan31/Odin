@@ -1,5 +1,5 @@
 // Foreground/Retry recovery of the on-device Local Hermes runtime after
-// Android stopped or froze it while Ares was in the background.
+// Android stopped or froze it while Odin was in the background.
 //
 // The native runtime lifecycle is faked at the MethodChannel platform
 // boundary (`LocalRuntimePlatform`); everything above it (controller,
@@ -77,7 +77,7 @@ class _FakeRuntimePlatform implements LocalRuntimePlatform {
     statusEvents.add(next);
   }
 
-  /// Android trimmed/froze `:local_hermes` while Ares was backgrounded.
+  /// Android trimmed/froze `:local_hermes` while Odin was backgrounded.
   void androidStoppedWorker() {
     healthy.clear();
     emitStatus(
@@ -324,7 +324,7 @@ void main() {
       await tester.pump();
       h.fake.androidStoppedWorker();
       await _settle(tester);
-      // Foreground-only: nothing restarts while Ares is in the background.
+      // Foreground-only: nothing restarts while Odin is in the background.
       expect(h.fake.startRuntimeCalls, 1);
 
       tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);

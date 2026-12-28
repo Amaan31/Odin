@@ -43,7 +43,7 @@ Delivery Show(int id, const std::string& token, const std::string& body,
   auto notifier = Notifier();
   if (!AllowsSubmission(notifier)) throw hresult_access_denied();
   XmlDocument doc;
-  doc.LoadXml(L"<toast activationType='protocol'><visual><binding template='ToastGeneric'><text>Ares</text><text/></binding></visual><audio/></toast>");
+  doc.LoadXml(L"<toast activationType='protocol'><visual><binding template='ToastGeneric'><text>Odin</text><text/></binding></visual><audio/></toast>");
   auto root = doc.DocumentElement();
   const bool packaged = !Family().empty();
   root.SetAttribute(L"launch", to_hstring((packaged ? kPackageScheme : kDirectScheme) + token));

@@ -4,17 +4,17 @@
 int main() {
   using namespace ares::toast;
   // Shell open commands as Inno and the runner write them, and unquoted forms.
-  assert(CommandExecutable(L"\"C:\\Apps\\Ares\\ares.exe\" \"%1\"") ==
-         L"C:\\Apps\\Ares\\ares.exe");
-  assert(CommandExecutable(L"  \"C:\\Program Files\\Ares\\ares.exe\" \"%1\"") ==
-         L"C:\\Program Files\\Ares\\ares.exe");
+  assert(CommandExecutable(L"\"C:\\Apps\\Odin\\ares.exe\" \"%1\"") ==
+         L"C:\\Apps\\Odin\\ares.exe");
+  assert(CommandExecutable(L"  \"C:\\Program Files\\Odin\\ares.exe\" \"%1\"") ==
+         L"C:\\Program Files\\Odin\\ares.exe");
   assert(CommandExecutable(L"C:\\Apps\\ares.exe %1") == L"C:\\Apps\\ares.exe");
   assert(CommandExecutable(L"C:\\Apps\\ares.exe") == L"C:\\Apps\\ares.exe");
   assert(CommandExecutable(L"").empty());
   assert(CommandExecutable(L"   ").empty());
   assert(CommandExecutable(L"\"C:\\unterminated").empty());
   // The runner's own registration round-trips.
-  const std::wstring exe = L"C:\\Users\\Sam Russell\\Downloads\\Ares\\ares.exe";
+  const std::wstring exe = L"C:\\Users\\Sam Russell\\Downloads\\Odin\\ares.exe";
   assert(HandlerCommand(exe) == L"\"" + exe + L"\" \"%1\"");
   assert(CommandExecutable(HandlerCommand(exe)) == exe);
   // Missing or broken handlers are (re)registered; a live one is kept.

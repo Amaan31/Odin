@@ -93,7 +93,7 @@ void main() {
         findsOneWidget,
       );
       expect(
-        find.textContaining('not shared with third parties by Ares'),
+        find.textContaining('not shared with third parties by Odin'),
         findsOneWidget,
       );
       expect(phone.opened, isEmpty);

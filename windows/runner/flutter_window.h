@@ -38,7 +38,7 @@ class FlutterWindow : public Win32Window {
   // The Flutter instance hosted by this window.
   std::unique_ptr<flutter::FlutterViewController> flutter_controller_;
 
-  // Ares platform channels (attachment save dialog).
+  // Odin platform channels (attachment save dialog).
   std::unique_ptr<AresPlatform> platform_;
   std::string initial_toast_;
   const bool accepts_toasts_;

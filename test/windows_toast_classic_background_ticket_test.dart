@@ -22,7 +22,7 @@ import 'package:shared_preferences_platform_interface/types.dart';
 import 'helpers/windows_receipt_credentials.dart';
 
 // Windows release gate (555789a1, 3/3 MSIX and direct): in Classic, chat B's
-// turn settles while Ares is in the background, Windows shows "Response
+// turn settles while Odin is in the background, Windows shows "Response
 // complete", and clicking it does nothing because its ticket is not in
 // `windows_toast_tickets_v1`. These cases drive the real root, owner and
 // WindowsToastSink against a recording 'ares/windows_toast' runner.
@@ -353,7 +353,7 @@ void main() {
         );
         await _pumps(tester);
 
-        // Chat B's turn runs while chat A is shown; then Ares is inactive
+        // Chat B's turn runs while chat A is shown; then Odin is inactive
         // and the root posts B's ongoing "Active chats" entry.
         final turn = bravo.submitPrepared(
           reservation: bravo.reserve()!,

@@ -1,5 +1,5 @@
 // Gap 16 of the review of v5/bots @ d74ba224: `/kanban` and `/bots` open an
-// Ares screen, so slash command controllers offer them whether or not the
+// Odin screen, so slash command controllers offer them whether or not the
 // gateway's command list has them.
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hermes_android/core/controllers/slash_command_controller.dart';

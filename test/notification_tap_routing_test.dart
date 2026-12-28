@@ -148,7 +148,7 @@ void main() {
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
     for (final platform in [TargetPlatform.iOS, TargetPlatform.macOS]) {
       test(
-        '${platform.name} Approve/Deny launch Ares in the foreground',
+        '${platform.name} Approve/Deny launch Odin in the foreground',
         () async {
           debugDefaultTargetPlatformOverride = platform;
           addTearDown(() {
@@ -176,7 +176,7 @@ void main() {
           expect(actions.map((a) => a['identifier']), ['approve', 'reject']);
           for (final action in actions) {
             // Without `foreground` iOS hands the press to a background isolate
-            // that Ares never registers, and nothing is answered. The plugin
+            // that Odin never registers, and nothing is answered. The plugin
             // sends UNNotificationActionOptions bits (foreground == 1 << 2).
             expect(action['options'], [
               1 << DarwinNotificationActionOption.foreground.index,

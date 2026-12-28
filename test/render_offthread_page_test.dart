@@ -279,7 +279,7 @@ void main() {
     await tester.pumpWidget(const SizedBox());
   });
 
-  testWidgets('Contributions names only the slot Ares draws', (tester) async {
+  testWidgets('Contributions names only the slot Odin draws', (tester) async {
     await tester.pumpWidget(
       MaterialApp(home: ContributionsPage(scope: 'c1\u0000')),
     );

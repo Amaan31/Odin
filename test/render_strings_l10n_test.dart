@@ -285,7 +285,7 @@ void main() {
       expect(find.text('Beiträge'), findsOneWidget);
       expect(
         find.text(
-          'Nur in Ares eingebaute Beiträge können eine Antwort ergänzen. '
+          'Nur in Odin eingebaute Beiträge können eine Antwort ergänzen. '
           'Chattext kann keinen registrieren, und eine Freigabe gilt nur für '
           'diese Verbindung.',
         ),

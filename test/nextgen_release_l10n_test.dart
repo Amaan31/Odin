@@ -245,7 +245,7 @@ void main() {
           kind: 'reply',
           title: '',
           outcome: 'skipped',
-          detail: 'Ares was on screen',
+          detail: 'Odin was on screen',
         ),
         NotificationAttempt(
           at: DateTime.utc(2026, 1, 1),
@@ -270,7 +270,7 @@ void main() {
           findsOneWidget,
         );
         if (id != 'en') {
-          expect(find.text('Ares was on screen'), findsNothing);
+          expect(find.text('Odin was on screen'), findsNothing);
           expect(find.text('the turn was stopped'), findsNothing);
         }
       }

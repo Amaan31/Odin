@@ -496,7 +496,7 @@ void main() {
       expect(toggle(tester).value, isFalse);
       expect(
         find.text(
-          'Allow notifications for Ares to keep working in the background.',
+          'Allow notifications for Odin to keep working in the background.',
         ),
         findsOneWidget,
       );

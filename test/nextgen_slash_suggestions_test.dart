@@ -1,5 +1,5 @@
 // NextGen composer: typing `/` shows a box of suggested commands above the
-// composer, like Hermes Desktop, Kyllene and Ares Classic. Matches come from
+// composer, like Hermes Desktop, Kyllene and Odin Classic. Matches come from
 // the gateway's `complete.slash` (debounced, newest typing wins), else from
 // the scoped `commands.catalog`, plus NextGen's own `/new` `/reset` `/stop`
 // `/model`. Picking a row fills the composer; it never sends. Uses only

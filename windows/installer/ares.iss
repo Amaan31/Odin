@@ -1,9 +1,9 @@
-; Ares for Windows: Inno Setup installer for testing and direct distribution.
+; Odin for Windows: Inno Setup installer for testing and direct distribution.
 ; The Microsoft Store route uses the MSIX package instead (see README.md).
 ;
 ; Build on Windows after `flutter build windows --release`:
 ;   ISCC.exe windows\installer\ares.iss
-; Output: build\windows\installer\Ares-<version>-windows-x64-setup.exe
+; Output: build\windows\installer\Odin-<version>-windows-x64-setup.exe
 ;
 ; The app needs the Visual C++ runtime DLLs beside ares.exe. `msix:build` adds
 ; them to the Store package but removes them from Release afterwards, so to
@@ -13,13 +13,13 @@
 ;
 ; Installs for the current user only; no administrator rights needed.
 
-#define MyAppName "Ares"
+#define MyAppName "Odin"
 ; Keep in step with pubspec.yaml, or pass /DMyAppVersion=x.y.z to ISCC.
 #ifndef MyAppVersion
   #define MyAppVersion "5.5.9"
 #endif
 #define MyAppPublisher "Sam Russell"
-#define MyAppURL "https://github.com/rusty4444/ares"
+#define MyAppURL "https://github.com/Amaan31/Odin"
 #define MyAppExeName "ares.exe"
 #ifndef SourceDir
   #define SourceDir "..\..\build\windows\x64\runner\Release"
@@ -38,14 +38,14 @@ DefaultDirName={localappdata}\Programs\{#MyAppName}
 DefaultGroupName={#MyAppName}
 PrivilegesRequired=lowest
 ; Setup (Inno Setup 6.7+) switches Windows' RedirectionGuard on for itself, and
-; with PrivilegesRequired=lowest the copy of Ares started from the last page
+; with PrivilegesRequired=lowest the copy of Odin started from the last page
 ; inherits it. Under it Windows refuses folder links made by an ordinary user,
-; so the Hermes installer that Ares runs failed on uv's Python link with
+; so the Hermes installer that Odin runs failed on uv's Python link with
 ; "untrusted mount point" (os error 448). Setup here never runs elevated, so
 ; the guard protects nothing.
 RedirectionGuard=no
 OutputDir=..\..\build\windows\installer
-OutputBaseFilename=Ares-{#MyAppVersion}-windows-x64-setup
+OutputBaseFilename=Odin-{#MyAppVersion}-windows-x64-setup
 SetupIconFile=..\runner\resources\app_icon.ico
 UninstallDisplayIcon={app}\{#MyAppExeName}
 UninstallDisplayName={#MyAppName}
@@ -74,7 +74,7 @@ Name: "english"; MessagesFile: "compiler:Default.isl"
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
 ; hermes:// is also the Hermes Desktop app's scheme, so taking it over is a
 ; visible choice (on by default).
-Name: "hermeslinks"; Description: "Open hermes:// links with Ares"; GroupDescription: "Links:"
+Name: "hermeslinks"; Description: "Open hermes:// links with Odin"; GroupDescription: "Links:"
 
 [Files]
 ; The whole app folder: engine, Dart AOT, plugin DLLs, PDFium, the FFmpeg
@@ -84,7 +84,7 @@ Source: "{#SourceDir}\*"; DestDir: "{app}"; Excludes: "AppxManifest.xml,AppxBloc
 [Registry]
 ; Only a fixed opaque toast ticket is accepted by the runner. The shell never
 ; evaluates or expands it. A distinct scheme is used by the MSIX manifest.
-Root: HKCU; Subkey: "Software\Classes\ares-notification"; ValueType: string; ValueData: "URL:Ares notification"; Flags: uninsdeletekey
+Root: HKCU; Subkey: "Software\Classes\ares-notification"; ValueType: string; ValueData: "URL:Odin notification"; Flags: uninsdeletekey
 Root: HKCU; Subkey: "Software\Classes\ares-notification"; ValueName: "URL Protocol"; ValueType: string; ValueData: ""
 Root: HKCU; Subkey: "Software\Classes\ares-notification\shell\open\command"; ValueType: string; ValueData: """{app}\{#MyAppExeName}"" ""%1"""
 ; Toast sender identity without depending on the Start menu shortcut (the
@@ -109,7 +109,7 @@ Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Tasks: de
 [Run]
 Filename: "{app}\{#MyAppExeName}"; Description: "{cm:LaunchProgram,{#StringChange(MyAppName, '&', '&&')}}"; Flags: nowait postinstall skipifsilent
 
-; Uninstalling keeps %APPDATA%\Sam Russell\Ares (saved connections and
+; Uninstalling keeps %APPDATA%\Sam Russell\Odin (saved connections and
 ; settings) and the secure-storage entries.
 
 [Code]

@@ -8,7 +8,7 @@
 // Windows Graphics Capture for the composer's "Capture screen" action.
 //
 // The system GraphicsCapturePicker is the consent: the user chooses a window
-// or a display (Ares' own windows can be skipped). One frame of the chosen
+// or a display (Odin' own windows can be skipped). One frame of the chosen
 // item is copied off the GPU and written as a PNG in the folder Dart gave.
 // Results come back as window messages so they are handled on the UI
 // (platform) thread, where Flutter method results must be completed.

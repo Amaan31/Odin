@@ -205,7 +205,7 @@ void main() {
     final args = Map<Object?, Object?>.from(launch.arguments as Map);
     expect(
       args['url'],
-      'https://github.com/rusty4444/ares/blob/main/docs/phone-use-remote-setup.md',
+      'https://github.com/Amaan31/Odin/blob/main/docs/phone-use-remote-setup.md',
     );
     expect(args['useWebView'], isFalse, reason: 'opened externally');
   });
@@ -401,7 +401,7 @@ void main() {
       expect(find.byKey(const ValueKey('phone-use-play-note')), findsOneWidget);
       expect(
         find.text(
-          'The Google Play version of Ares does not include reading or '
+          'The Google Play version of Odin does not include reading or '
           'controlling the screen.',
         ),
         findsOneWidget,

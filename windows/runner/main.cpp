@@ -56,7 +56,7 @@ int APIENTRY wWinMain(_In_ HINSTANCE instance, _In_opt_ HINSTANCE prev,
   std::string link = role == ares::LaunchRole::deep_link
       ? ares::deep_link::Parse(args.front()) : std::string();
 
-  // One Ares instance per user: a second launch focuses the running window
+  // One Odin instance per user: a second launch focuses the running window
   // and exits instead of opening a second chat session.
   HANDLE single_instance = pet_child ? nullptr :
       ::CreateMutexW(nullptr, TRUE, (ares::toast::WindowClass() + L".mutex").c_str());
@@ -119,11 +119,11 @@ int APIENTRY wWinMain(_In_ HINSTANCE instance, _In_opt_ HINSTANCE prev,
   }
   FlutterWindow window(project, std::move(token), !pet_child, std::move(link));
   Win32Window::Point origin(10, 10);
-  const wchar_t* title = chat_child      ? L"Ares - Chat"
-                         : quick_entry   ? L"Ares - Quick entry"
-                         : agent_bubbles ? L"Ares - Agent bubbles"
-                         : pet_child     ? L"Ares - Companion"
-                                         : L"Ares";
+  const wchar_t* title = chat_child      ? L"Odin - Chat"
+                         : quick_entry   ? L"Odin - Quick entry"
+                         : agent_bubbles ? L"Odin - Agent bubbles"
+                         : pet_child     ? L"Odin - Companion"
+                                         : L"Odin";
   Win32Window::Size size = quick_entry     ? Win32Window::Size(640, 220)
                            : agent_bubbles ? Win32Window::Size(420, 500)
                            : pet_child && !chat_child

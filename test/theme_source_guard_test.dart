@@ -57,7 +57,7 @@ void main() {
       },
       'lib/core/agent_browser/agent_browser_script.dart': {
         // JavaScript run inside the visited web page: the pin and hold marks
-        // Hermes draws over third-party sites. Not an Ares surface, so no
+        // Hermes draws over third-party sites. Not an Odin surface, so no
         // app theme reaches it.
         "'color': '#FFFFFF',",
         "var m = buildMarkBox(el, label || '', '#3B82F6', false);",

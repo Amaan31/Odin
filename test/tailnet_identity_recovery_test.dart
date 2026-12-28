@@ -1,5 +1,5 @@
 // 5.5.1: an embedded Tailscale node must not lose its identity because the
-// gateway behind it failed, and must not drop while Ares is in the background.
+// gateway behind it failed, and must not drop while Odin is in the background.
 import 'dart:io';
 
 import 'package:flutter/widgets.dart';

@@ -17,7 +17,7 @@ void main() {
 
   setUp(() {
     PackageInfo.setMockInitialValues(
-      appName: 'Ares',
+      appName: 'Odin',
       packageName: 'com.hermesagent.hermes_android',
       version: '5.0.0-test',
       buildNumber: '5000',

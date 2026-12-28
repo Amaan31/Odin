@@ -41,7 +41,7 @@ class _PresenceGateway extends ParallelFixtureGateway {
   WsClient? get socket => presence;
 }
 
-/// Sharing on (presence needs it), Mail as the cue, Ares in front.
+/// Sharing on (presence needs it), Mail as the cue, Odin in front.
 Future<void> _setUp(WidgetTester tester) async {
   await NotificationPrefsStore.setShareWindowActivity(true);
   notificationPrefs.value = notificationPrefs.value.copyWith(

@@ -55,7 +55,7 @@ bool WriteUserString(const wchar_t* subkey, const wchar_t* name,
 
 void RegisterHandler(const std::wstring& exe) {
   const bool written =
-      WriteUserString(kProtocolKey, nullptr, L"URL:Ares notification") &&
+      WriteUserString(kProtocolKey, nullptr, L"URL:Odin notification") &&
       WriteUserString(kProtocolKey, L"URL Protocol", L"") &&
       WriteUserString(kCommandKey, nullptr, HandlerCommand(exe));
   if (written) ::SHChangeNotify(SHCNE_ASSOCCHANGED, SHCNF_IDLIST, nullptr, nullptr);
@@ -65,7 +65,7 @@ void RegisterAppUserModelId(const std::wstring& exe) {
   const std::wstring key =
       std::wstring(L"Software\\Classes\\AppUserModelId\\") + kDirectId;
   if (ReadUserString(key.c_str(), L"DisplayName").empty()) {
-    WriteUserString(key.c_str(), L"DisplayName", L"Ares");
+    WriteUserString(key.c_str(), L"DisplayName", L"Odin");
   }
   // Another installed copy's icon is kept while it exists.
   if (!FileExists(ReadUserString(key.c_str(), L"IconUri"))) {

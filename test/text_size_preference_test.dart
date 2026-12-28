@@ -157,7 +157,7 @@ void main() {
 
     expect(
       MediaQuery.textScalerOf(
-        tester.element(find.text('Welcome to Ares')),
+        tester.element(find.text('Welcome to Odin')),
       ).scale(10),
       16,
     );
@@ -169,7 +169,7 @@ void main() {
 
     expect(
       MediaQuery.textScalerOf(
-        tester.element(find.text('Welcome to Ares')),
+        tester.element(find.text('Welcome to Odin')),
       ).scale(10),
       20.8,
     );

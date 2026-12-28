@@ -472,8 +472,8 @@ void main() {
         of: find.byKey(mode),
         matching: find.text(
           debugDefaultTargetPlatformOverride == TargetPlatform.macOS
-              ? 'Use Ares from the menu bar'
-              : 'Use Ares from the system tray',
+              ? 'Use Odin from the menu bar'
+              : 'Use Odin from the system tray',
         ),
       ),
       findsOneWidget,

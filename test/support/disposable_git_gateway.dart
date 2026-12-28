@@ -317,7 +317,7 @@ class DisposableGitGateway {
         if (!await _hasStaged()) await _ok(['add', '-A']);
         await _ok([
           '-c',
-          'user.name=Ares Fixture',
+          'user.name=Odin Fixture',
           '-c',
           'user.email=ares@localhost',
           'commit',
@@ -798,9 +798,9 @@ class DisposableGitGateway {
         'GIT_CONFIG_GLOBAL': _emptyConfig.path,
         'GIT_CONFIG_NOSYSTEM': '1',
         'GIT_TERMINAL_PROMPT': '0',
-        'GIT_AUTHOR_NAME': 'Ares Fixture',
+        'GIT_AUTHOR_NAME': 'Odin Fixture',
         'GIT_AUTHOR_EMAIL': 'ares@localhost',
-        'GIT_COMMITTER_NAME': 'Ares Fixture',
+        'GIT_COMMITTER_NAME': 'Odin Fixture',
         'GIT_COMMITTER_EMAIL': 'ares@localhost',
       },
     );

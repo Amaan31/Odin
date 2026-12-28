@@ -37,7 +37,7 @@ class _IosPhone extends PhoneUsePlatform {
       }, fallbackCategories: supportedCategories);
 }
 
-/// Real loopback WebSocket peer + real WsClient: what does Ares put on the wire?
+/// Real loopback WebSocket peer + real WsClient: what does Odin put on the wire?
 Future<List<Map<String, dynamic>>> _capabilityCalls({
   required bool backendSupports,
   required bool phoneOn,

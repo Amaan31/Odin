@@ -788,7 +788,7 @@ void main() {
       expect(
         dialogBody().data,
         'Delete the memory memory file on the gateway default? '
-        'This cannot be undone from Ares.',
+        'This cannot be undone from Odin.',
       );
       await tester.tap(find.text('Cancel'));
       await tester.pumpAndSettle();

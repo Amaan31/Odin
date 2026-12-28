@@ -90,7 +90,7 @@ void main() {
         'conversation; permission denied',
         'failures are off',
         'Windows did not report its notification setting',
-        'Ares was on screen',
+        'Odin was on screen',
         'the turn was stopped',
         'conversation: SERVER_42',
         'unknown_future_reason',

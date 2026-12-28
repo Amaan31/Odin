@@ -69,13 +69,13 @@ void main() {
       final prefs = await SharedPreferences.getInstance();
       final key = GlobalKey<HermesAppState>();
       await _pumpRoot(tester, prefs, key);
-      expect(find.text('Ласкаво просимо до Ares'), findsOneWidget);
+      expect(find.text('Ласкаво просимо до Odin'), findsOneWidget);
       await key.currentState!.setLocale(const Locale('en'));
       await tester.pumpAndSettle();
-      expect(find.text('Welcome to Ares'), findsOneWidget);
+      expect(find.text('Welcome to Odin'), findsOneWidget);
       await tester.pumpWidget(const SizedBox.shrink());
       await _pumpRoot(tester, prefs, GlobalKey<HermesAppState>());
-      expect(find.text('Welcome to Ares'), findsOneWidget);
+      expect(find.text('Welcome to Odin'), findsOneWidget);
       expect(LocalePreference.read(prefs), const Locale('en'));
       for (final locale in preferredSupportedLocales()) {
         await LocalePreference.save(prefs, locale);
@@ -93,7 +93,7 @@ void main() {
       );
       await tester.pumpWidget(const SizedBox.shrink());
       await _pumpRoot(tester, prefs, GlobalKey<HermesAppState>());
-      expect(find.text('Ласкаво просимо до Ares'), findsOneWidget);
+      expect(find.text('Ласкаво просимо до Odin'), findsOneWidget);
     },
   );
 

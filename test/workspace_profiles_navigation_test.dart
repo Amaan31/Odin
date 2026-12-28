@@ -275,7 +275,7 @@ void main() {
       await waitForText('Disposable cloud destination');
       await tester.tap(find.text('Disposable cloud destination'));
       await waitForText(
-        'Sign in to exactly one saved Ares connection for https://fixture-only.agents.nousresearch.com, then return here.',
+        'Sign in to exactly one saved Odin connection for https://fixture-only.agents.nousresearch.com, then return here.',
       );
       await tester.pageBack();
       await tester.pumpAndSettle();

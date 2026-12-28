@@ -188,7 +188,7 @@ inline std::optional<size_t> TrayIndexForCommand(unsigned command,
   return index;
 }
 
-// Explorer may not be ready when Ares starts at sign-in, so a failed
+// Explorer may not be ready when Odin starts at sign-in, so a failed
 // NIM_ADD is retried: on TaskbarCreated, and on a short backoff timer.
 // Returns the wait before retry |attempt| (0-based) in milliseconds, or 0
 // when the timer gives up (TaskbarCreated still re-adds the icon later).

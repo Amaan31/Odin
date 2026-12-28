@@ -24,7 +24,7 @@ using ares::desktop::PanelMode;
 
 constexpr UINT kCheckBlur = WM_APP + 0x45;
 constexpr UINT_PTR kStartupTimer = 0xA7E7;
-constexpr wchar_t kSettings[] = L"Software\\Ares";
+constexpr wchar_t kSettings[] = L"Software\\Odin";
 // DWMWA_WINDOW_CORNER_PREFERENCE on SDKs predating Windows 11.
 constexpr DWORD kCornerPreference = 33;
 
@@ -240,7 +240,7 @@ void DesktopOs::HandleShell(
   items_ = std::move(items);
   tooltip_ = ares::desktop::MenuTextFromUtf8(StringField(*args, "tooltip"),
                                              ares::desktop::kTrayTipUnits);
-  if (tooltip_.empty()) tooltip_ = u"Ares";
+  if (tooltip_.empty()) tooltip_ = u"Odin";
   tray_wanted_ = true;
   // Applies only while the icon is installed (WM_CLOSE checks both), so a
   // retry that installs it later also brings close-to-tray back.
