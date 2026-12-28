@@ -4031,7 +4031,7 @@ class NgChatController extends ChangeNotifier
         }
         final validated = AgentBrowserUrl.validate(rawUrl);
         if (validated.uri == null) {
-          final msg = validated.error ?? 'Ares can only open web pages.';
+          final msg = validated.error ?? 'Odin can only open web pages.';
           _addNotice(msg);
           break;
         }

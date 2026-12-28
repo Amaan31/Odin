@@ -56,7 +56,7 @@ class NgModelCapability {
   /// [NgToolAvailability.available].
   final List<String> toolsetLabels;
 
-  /// Only answers while Ares is in the foreground.
+  /// Only answers while Odin is in the foreground.
   final bool foregroundOnly;
 }
 

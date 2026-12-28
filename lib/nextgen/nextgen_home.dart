@@ -308,9 +308,9 @@ class _NextGenHomeState extends State<NextGenHome> with WidgetsBindingObserver {
   }
 
   // Foreground-return / Retry recovery of the on-device runtime. Android may
-  // stop (trim) or freeze `:local_hermes` while Ares is backgrounded; the
+  // stop (trim) or freeze `:local_hermes` while Odin is backgrounded; the
   // chat's socket can then only redial a dead loopback port. Runtime policy
-  // stays foreground-only: nothing here runs while Ares is in the background.
+  // stays foreground-only: nothing here runs while Odin is in the background.
   int _localRecoveryGeneration = 0;
   NextGenGateway? _localRecoveryGateway;
   Future<void>? _localRecoveryFlight;

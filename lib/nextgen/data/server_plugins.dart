@@ -1,8 +1,8 @@
-// The Hermes server plugins Ares features rely on, and how the connected
+// The Hermes server plugins Odin features rely on, and how the connected
 // Hermes is asked to install them (its own `plugins.manage` installer).
 import 'nextgen_gateway.dart';
 
-/// Commit of this repository the Ares-owned plugins are installed from. A
+/// Commit of this repository the Odin-owned plugins are installed from. A
 /// moving branch is never installed; `test/server_plugins_test.dart` ties each
 /// pin to the plugin files this build ships.
 const aresServerPluginsRef = '67ba711d74cc08d93ac94e5f6ab7d8feb1beb1f3';
@@ -39,7 +39,7 @@ final class ServerPluginSpec {
   /// and the reviewed commit itself.
   final String? catalogName;
 
-  /// `owner/repo#folder` for a plugin kept in the Ares repository, installed
+  /// `owner/repo#folder` for a plugin kept in the Odin repository, installed
   /// at [ref] (a full commit id).
   final String? identifier;
   final String? ref;

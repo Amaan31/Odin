@@ -1,4 +1,4 @@
-// Device preferences for Ares (NextGen).
+// Device preferences for Odin (NextGen).
 //
 // Stores look/accent preferences, active connection/session tracking,
 // notification routing signals, and idempotent one-time Classic preference

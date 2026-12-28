@@ -117,7 +117,7 @@ class _InlineBotTurns {
           (_scopeKey() == _key && identical(_leases[_key], _lease)));
 
   String _scopeKey() {
-    // Reuse Ares's existing credential/configuration recovery fingerprint;
+    // Reuse Odin's existing credential/configuration recovery fingerprint;
     // never store a token or allow another account at the same host to adopt it.
     final scope = [
       owner.gateway.draftPresentation.recoveryScope,
@@ -270,7 +270,7 @@ class _InlineBotTurns {
           );
         }
       }
-      return '$prompt\n\n[Ares inline bot turns: the user requested independent server-owned turns for ${profiles.map((p) => p['name']).join(', ')}. Their attributed public history and eligible attachments are shared separately after this source admission. Answer independently with this chat’s selected model; do not contact, delegate to or speak for these agents. Their replies are separate and are not inserted into your context.]';
+      return '$prompt\n\n[Odin inline bot turns: the user requested independent server-owned turns for ${profiles.map((p) => p['name']).join(', ')}. Their attributed public history and eligible attachments are shared separately after this source admission. Answer independently with this chat’s selected model; do not contact, delegate to or speak for these agents. Their replies are separate and are not inserted into your context.]';
     }
     final existing = entries
         .where((e) => !e.sharedMode && e.submission == submission)
@@ -297,7 +297,7 @@ class _InlineBotTurns {
         .map((e) => e.profile['name'])
         .join(', ');
     if (targets.isEmpty) return prompt;
-    return '$prompt\n\n[Ares inline bot turns: the user explicitly requested separate turns for agent profiles $targets. Ares dispatches those turns after this prompt is accepted. Do not contact these agents with message_agent, delegation tools or shell commands, and do not claim to speak for them. Answer independently using this chat’s selected model. Their replies appear separately in this chat.]';
+    return '$prompt\n\n[Odin inline bot turns: the user explicitly requested separate turns for agent profiles $targets. Odin dispatches those turns after this prompt is accepted. Do not contact these agents with message_agent, delegation tools or shell commands, and do not claim to speak for them. Answer independently using this chat’s selected model. Their replies appear separately in this chat.]';
   }
 
   Future<void> launch(String submission) async {
@@ -367,7 +367,7 @@ class _InlineBotTurns {
           await _save();
           if (!owns()) return;
           final accepted = await entry.chat!.send(
-            '${entry.prompt}\n\n[Ares inline bot turn: answer the user directly as agent profile ${entry.profile['name']}. Other tagged agents have their own separate turns; do not contact or delegate to them. This turn receives the user’s text only, not the original chat’s attachments or earlier history.]',
+            '${entry.prompt}\n\n[Odin inline bot turn: answer the user directly as agent profile ${entry.profile['name']}. Other tagged agents have their own separate turns; do not contact or delegate to them. This turn receives the user’s text only, not the original chat’s attachments or earlier history.]',
             submissionId: entry.id,
             display: entry.prompt,
           );
@@ -421,7 +421,7 @@ class _InlineBotTurns {
     final child = NgChatController(
       gateway,
       sessionId: entry.session,
-      title: 'Ares inline ${entry.id}',
+      title: 'Odin inline ${entry.id}',
       inlineBotChild: true,
       sendOwnerIdentity: entry.sharedMode ? () => shared.focusIdentity : null,
       receiveOwner: () => current,

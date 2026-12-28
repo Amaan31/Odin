@@ -22,7 +22,7 @@ typedef OnAddAgentBrowserAnnotations =
 ///
 /// On narrow screens, collapsing the sheet parks the WebView inside an
 /// [Offstage] layer so the live page stays mounted while Hermes continues
-/// driving it (as long as the chat remains mounted and Ares stays foreground).
+/// driving it (as long as the chat remains mounted and Odin stays foreground).
 class AgentBrowserLayout extends StatelessWidget {
   const AgentBrowserLayout({
     super.key,

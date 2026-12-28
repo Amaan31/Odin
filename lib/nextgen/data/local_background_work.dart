@@ -60,14 +60,14 @@ List<LocalBackgroundWorkItem> localCloudWorkItems(
           'chat:${account.connectionId}:${chat.storedId ?? chat.draftKey}';
       if (!seen.add(id)) continue;
       // Keep conversation titles and tool descriptions out of lock-screen
-      // notifications; details remain inside Ares.
+      // notifications; details remain inside Odin.
       items.add(LocalBackgroundWorkItem(id, 'Hermes is working'));
     }
   }
   return items;
 }
 
-/// Reads the authenticated Ares-owned runtime endpoint. The response contains
+/// Reads the authenticated Odin-owned runtime endpoint. The response contains
 /// stable job IDs only, never prompts, task descriptions or credentials.
 Future<List<LocalBackgroundWorkItem>> readLocalHermesBackgroundWork(
   NextGenGateway gateway,

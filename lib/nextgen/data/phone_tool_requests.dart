@@ -57,7 +57,7 @@ class PhoneToolRequestBroker with WidgetsBindingObserver {
     final p = req.params;
     final wire = p['tool']?.toString() ?? '';
     if (p['toolset']?.toString() != toolset || !PhoneTools.isKnown(wire)) {
-      req.raw.fail(-32601, 'Ares does not execute this client tool');
+      req.raw.fail(-32601, 'Odin does not execute this client tool');
       owner.settled(req.id);
       return;
     }
@@ -103,13 +103,13 @@ class PhoneToolRequestBroker with WidgetsBindingObserver {
     pending.timer = Timer(approvalTimeout, () {
       if (_pending.remove(req.id) != pending) return;
       pending.owner.withdraw(req.id);
-      _answer(req, pending.owner, _refusal('approval_timeout', 'Nobody approved the phone action in Ares in time.'));
+      _answer(req, pending.owner, _refusal('approval_timeout', 'Nobody approved the phone action in Odin in time.'));
     });
     _startObserving();
     if (!owner.present(call)) {
       // The owner could not show it (view gone): deny now, never leave it waiting.
       _drop(req.id);
-      _answer(req, owner, _refusal('user_denied', 'Ares could not show the approval for this phone action.'));
+      _answer(req, owner, _refusal('user_denied', 'Odin could not show the approval for this phone action.'));
     }
   }
 
@@ -124,7 +124,7 @@ class PhoneToolRequestBroker with WidgetsBindingObserver {
     }
     _drop(requestId);
     if (!allow) {
-      _answer(pending.req, pending.owner, _refusal('user_denied', 'The user denied this phone action in Ares.'));
+      _answer(pending.req, pending.owner, _refusal('user_denied', 'The user denied this phone action in Odin.'));
       return true;
     }
     await _execute(pending.req, pending.owner, pending.call);
@@ -146,7 +146,7 @@ class PhoneToolRequestBroker with WidgetsBindingObserver {
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.paused || state == AppLifecycleState.hidden || state == AppLifecycleState.detached) {
-      denyAllPending('Ares went to the background before the phone action was approved.');
+      denyAllPending('Odin went to the background before the phone action was approved.');
     }
   }
 
@@ -174,10 +174,10 @@ class PhoneToolRequestBroker with WidgetsBindingObserver {
 
   Map<String, Object?>? _precheck(PhoneUseStatus status, String wire) {
     if (!status.supported) {
-      return _refusal('phone_use_unsupported', 'Phone use is not available on this device or Ares build.');
+      return _refusal('phone_use_unsupported', 'Phone use is not available on this device or Odin build.');
     }
     if (!status.settings.masterEnabled) {
-      return _refusal('phone_use_disabled', 'Phone use is turned off in Ares → Settings → Phone use.');
+      return _refusal('phone_use_disabled', 'Phone use is turned off in Odin → Settings → Phone use.');
     }
     final category = PhoneTools.categoryOf[wire];
     if (category != null && !status.supportedCategories.contains(category)) {
@@ -187,7 +187,7 @@ class PhoneToolRequestBroker with WidgetsBindingObserver {
       );
     }
     if (category != null && !status.settings.enabled.contains(category)) {
-      return _refusal('category_disabled', "The '$category' phone-use category is turned off in Ares settings.");
+      return _refusal('category_disabled', "The '$category' phone-use category is turned off in Odin settings.");
     }
     return null;
   }

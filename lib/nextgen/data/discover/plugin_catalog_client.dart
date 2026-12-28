@@ -48,7 +48,7 @@ const pluginCatalogMaxBytes = 16 * 1024 * 1024;
 const pluginCatalogFreshness = Duration(hours: 6);
 const pluginCatalogMaxRedirects = 5;
 const pluginCatalogTimeout = Duration(seconds: 20);
-const discoverUserAgent = 'Ares';
+const discoverUserAgent = 'Odin';
 
 /// Error thrown when a directory request violates safety bounds or fails.
 class DiscoverDirectoryException implements Exception {

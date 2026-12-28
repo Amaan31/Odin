@@ -1,4 +1,4 @@
-// Ares branding for NextGen's launch and empty new-chat screens.
+// Odin branding for NextGen's launch and empty new-chat screens.
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -9,7 +9,7 @@ import '../theme/nextgen_theme.dart';
 import 'sessions_sidebar.dart';
 import 'widgets.dart';
 
-/// The black-on-white Ares mark (transparent background, black art).
+/// The black-on-white Odin mark (transparent background, black art).
 const ngBrandMarkAsset = 'assets/icon/ares_mark_black.png';
 
 /// Classic's ARES: Cinzel w700, letter spacing 6 at 22 px (0.27 em).
@@ -63,7 +63,7 @@ class NgBrandLogo extends StatelessWidget {
         ngBrandMarkAsset,
         fit: BoxFit.contain,
         filterQuality: FilterQuality.medium,
-        semanticLabel: 'Ares',
+        semanticLabel: 'Odin',
       ),
     );
     if (!dark) return tile;
@@ -167,7 +167,7 @@ class NgBrandMark extends StatelessWidget {
   }
 }
 
-/// The large Ares brand at the top of first-run setup, in either interface:
+/// The large Odin brand at the top of first-run setup, in either interface:
 /// logo above ARES, larger on tablets and desktops. Short windows (small or
 /// landscape phones, short desktop windows) get the one-line lockup so the
 /// setup form stays near the fold. Scaled down rather than overflowing a

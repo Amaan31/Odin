@@ -7,7 +7,7 @@ import '../../core/desktop/desktop_panel.dart';
 import '../nextgen_l10n.dart';
 import '../theme/nextgen_theme.dart';
 
-/// Replaces the chat's app bar while Ares is the message box. The full
+/// Replaces the chat's app bar while Odin is the message box. The full
 /// window is always one press away, so the mode can never be a dead end.
 class NgPanelHeader extends StatelessWidget implements PreferredSizeWidget {
   const NgPanelHeader({

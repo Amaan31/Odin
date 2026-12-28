@@ -31,7 +31,7 @@ const Set<String> kNgLocalSlashCommands = {
   'rewind',
 };
 
-/// Commands that open an Ares screen when typed bare: `/kanban` the board,
+/// Commands that open an Odin screen when typed bare: `/kanban` the board,
 /// `/bots` the bots screen. Always highlighted, listed by the gateway or not;
 /// with an argument they go to the gateway like any other command.
 Map<String, String> get kNgScreenSlashCommands => {

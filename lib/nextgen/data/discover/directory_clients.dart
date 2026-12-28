@@ -16,7 +16,7 @@ const _clawHubMaxBytes = 2 * 1024 * 1024;
 const _browseShMaxBytes = 4 * 1024 * 1024;
 const _defaultTimeout = Duration(seconds: 12);
 
-/// Performs an HTTPS-only bounded GET sending only `User-Agent: Ares` and
+/// Performs an HTTPS-only bounded GET sending only `User-Agent: Odin` and
 /// `Accept: application/json`. Never attaches cookies or auth headers.
 Future<Object?> _fetchBoundedJson(
   http.Client client,
