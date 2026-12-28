@@ -487,7 +487,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get setup_interface_classic_description =>
-      'The original Ares workspace, with full connection controls and every Classic setting.';
+      'The original Odin workspace, with full connection controls and every Classic setting.';
 
   @override
   String get setup_interface_nextgen_description =>
@@ -1789,10 +1789,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get go_to_end => 'Go to end';
 
   @override
-  String get hermes_agent => 'Ares - formerly Hermes Android';
+  String get hermes_agent => 'Odin';
 
   @override
-  String get hermes_agent_for_android => 'Ares - formerly Hermes Android';
+  String get hermes_agent_for_android => 'Odin';
 
   @override
   String get hermes_could_not_accept_the_answer_please_try_again =>
@@ -1814,7 +1814,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get hermes_keeps_android_accessibility_text_scaling_active =>
-      'Ares keeps Android accessibility text scaling active.';
+      'Odin keeps Android accessibility text scaling active.';
 
   @override
   String get hermes_needs_your_input => 'Hermes needs your input';
@@ -2220,11 +2220,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get windows_notifications_blocked =>
-      'Notifications are unavailable. Use the installed Ares app and check Settings → System → Notifications in Windows.';
+      'Notifications are unavailable. Use the installed Odin app and check Settings → System → Notifications in Windows.';
 
   @override
   String get windows_notification_diagnostics =>
-      'What Ares submitted to Windows';
+      'What Odin submitted to Windows';
 
   @override
   String get chat_activity_share => 'Share chat activity';
@@ -2264,7 +2264,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get app_sounds_mute_hint =>
-      'Stops the completion sound Ares plays while it is open. Notifications keep their own sound.';
+      'Stops the completion sound Odin plays while it is open. Notifications keep their own sound.';
 
   @override
   String get notifications_permission_denied =>
@@ -3654,7 +3654,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get tailnet_forget_body =>
-      'Ares will log the node out, close its proxy, disable this connection’s opt-in, and erase the saved auth key. Reusable node state cannot be restored after a successful logout.';
+      'Odin will log the node out, close its proxy, disable this connection’s opt-in, and erase the saved auth key. Reusable node state cannot be restored after a successful logout.';
 
   @override
   String get tailnet_forget_confirm => 'Forget node';
@@ -4087,7 +4087,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String provider_oauth_browser_instruction(String provider) {
-    return 'Authorize $provider in the browser. If Ares does not reopen automatically, copy the full redirect URL or authorization code and paste it below.';
+    return 'Authorize $provider in the browser. If Odin does not reopen automatically, copy the full redirect URL or authorization code and paste it below.';
   }
 
   @override
@@ -4834,7 +4834,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_misc_tailnet_not_running =>
-      'Embedded Tailscale isn\'t running for this connection, so Ares didn\'t try the normal network. Start it again from Settings → Connections.';
+      'Embedded Tailscale isn\'t running for this connection, so Odin didn\'t try the normal network. Start it again from Settings → Connections.';
 
   @override
   String get ng_not_checked_yet => 'Not checked yet.';
@@ -5454,7 +5454,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Too many attempts. Wait a moment and try again.';
 
   @override
-  String get ng_welcome_to_hermes => 'Welcome to Ares';
+  String get ng_welcome_to_hermes => 'Welcome to Odin';
 
   @override
   String get ng_add_a_gateway => 'Add a gateway';
@@ -5841,7 +5841,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_bubbles_subtitle =>
-      'Show floating bubbles for pinned agents when Ares is minimised. Tap a bubble to open a quick chat over other apps.';
+      'Show floating bubbles for pinned agents when Odin is minimised. Tap a bubble to open a quick chat over other apps.';
 
   @override
   String get ng_bubbles_none_pinned =>
@@ -5854,7 +5854,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_bubbles_android_allowed =>
-      'Android Bubbles are allowed for Ares.';
+      'Android Bubbles are allowed for Odin.';
 
   @override
   String get ng_bubbles_android_allow =>
@@ -5870,7 +5870,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get ng_bubbles_working => 'Working…';
 
   @override
-  String get ng_bubbles_open_in_ares => 'Open in Ares';
+  String get ng_bubbles_open_in_ares => 'Open in Odin';
 
   @override
   String get ng_bubbles_collapse => 'Collapse';
@@ -6728,7 +6728,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_notifications_hint =>
-      'Replies and requests while Ares is in the background';
+      'Replies and requests while Odin is in the background';
 
   @override
   String get ng_notify_replies => 'Replies';
@@ -6752,24 +6752,24 @@ class AppLocalizationsEn extends AppLocalizations {
       'Keeps the connection open in the background until the reply finishes, with a quiet notification';
 
   @override
-  String get ng_misc_push_shortcut_title => 'Notifications when Ares is closed';
+  String get ng_misc_push_shortcut_title => 'Notifications when Odin is closed';
 
   @override
   String get ng_misc_push_shortcut_hint =>
-      'The switch above only keeps a reply you started running. To be notified after Ares is closed, set up server push under Notifications.';
+      'The switch above only keeps a reply you started running. To be notified after Odin is closed, set up server push under Notifications.';
 
   @override
   String get ng_battery_settings => 'Battery optimisation';
 
   @override
   String get ng_battery_settings_hint =>
-      'Let Ares run in the background so notifications arrive on time';
+      'Let Odin run in the background so notifications arrive on time';
 
   @override
   String get ng_send_test_notification => 'Send a test notification';
 
   @override
-  String get ng_test_notification_title => 'Ares notifications work';
+  String get ng_test_notification_title => 'Odin notifications work';
 
   @override
   String get ng_test_notification_body =>
@@ -6784,7 +6784,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_notifications_off_hint =>
-      'Notifications are off, so nothing is posted while Ares is in the background.';
+      'Notifications are off, so nothing is posted while Odin is in the background.';
 
   @override
   String get ng_insights_building =>
@@ -6853,7 +6853,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_recent_notifications_hint =>
-      'What Ares tried to post and whether Android showed it';
+      'What Odin tried to post and whether Android showed it';
 
   @override
   String get ng_recent_notifications_empty =>
@@ -7355,7 +7355,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get appearance_tour_fonts_body =>
-      'Chat prose and terminal code use separate faces shipped with Ares.';
+      'Chat prose and terminal code use separate faces shipped with Odin.';
 
   @override
   String get appearance_tour_direction_title => 'Transcript direction';
@@ -7613,7 +7613,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get render_contributions_intro =>
-      'Only contributions compiled into Ares can add to a reply. Chat text cannot register one, and a grant applies to this connection only.';
+      'Only contributions compiled into Odin can add to a reply. Chat text cannot register one, and a grant applies to this connection only.';
 
   @override
   String render_grant_plugin(String name) {
@@ -7663,7 +7663,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get custom_headers_hint => 'e.g. X-Custom-Header: value';
 
   @override
-  String get desktop_tray_open => 'Open Ares';
+  String get desktop_tray_open => 'Open Odin';
 
   @override
   String get desktop_tray_new_chat => 'New chat';
@@ -7675,17 +7675,17 @@ class AppLocalizationsEn extends AppLocalizations {
   String get desktop_tray_pause_notifications => 'Pause notifications';
 
   @override
-  String get desktop_tray_quit => 'Quit Ares';
+  String get desktop_tray_quit => 'Quit Odin';
 
   @override
   String get desktop_integration_title => 'Desktop integration';
 
   @override
-  String get desktop_tray_setting => 'Show Ares in the tray or menu bar';
+  String get desktop_tray_setting => 'Show Odin in the tray or menu bar';
 
   @override
   String get desktop_tray_setting_help =>
-      'Open Ares, start a chat, open quick entry, pause notifications or quit from the icon.';
+      'Open Odin, start a chat, open quick entry, pause notifications or quit from the icon.';
 
   @override
   String get desktop_close_to_tray_setting =>
@@ -7693,13 +7693,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get desktop_tray_unsupported =>
-      'This desktop has no system tray Ares can use.';
+      'This desktop has no system tray Odin can use.';
 
   @override
   String get quick_entry_title => 'Quick entry';
 
   @override
-  String get quick_entry_hint => 'Type a prompt for Ares…';
+  String get quick_entry_hint => 'Type a prompt for Odin…';
 
   @override
   String get quick_entry_submit => 'Put in composer';
@@ -7742,7 +7742,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String desktop_hotkey_in_app(String action) {
-    return 'Ares already uses this shortcut for $action.';
+    return 'Odin already uses this shortcut for $action.';
   }
 
   @override
@@ -7752,14 +7752,14 @@ class AppLocalizationsEn extends AppLocalizations {
   String get desktop_hotkey_reset => 'Use default';
 
   @override
-  String get desktop_panel_setting_mac => 'Use Ares from the menu bar';
+  String get desktop_panel_setting_mac => 'Use Odin from the menu bar';
 
   @override
-  String get desktop_panel_setting_pc => 'Use Ares from the system tray';
+  String get desktop_panel_setting_pc => 'Use Odin from the system tray';
 
   @override
   String get desktop_panel_setting_help =>
-      'Ares becomes a small message box. Click its icon to type, and open the full window only when you need it.';
+      'Odin becomes a small message box. Click its icon to type, and open the full window only when you need it.';
 
   @override
   String desktop_panel_hotkey_help(String shortcut) {
@@ -7792,7 +7792,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get capture_permission_body =>
-      'To capture a window, Ares needs the Screen Recording permission. Turn on Ares in System Settings > Privacy & Security > Screen Recording, then try again.';
+      'To capture a window, Odin needs the Screen Recording permission. Turn on Odin in System Settings > Privacy & Security > Screen Recording, then try again.';
 
   @override
   String get capture_open_settings => 'Open System Settings';
@@ -7821,7 +7821,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get keep_awake_always_help =>
-      'Prevent idle sleep while Ares is open on this device.';
+      'Prevent idle sleep while Odin is open on this device.';
 
   @override
   String get keep_awake_off_help_mobile =>
@@ -7829,11 +7829,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get keep_awake_while_working_help_mobile =>
-      'Keep the screen on while an agent turn is running and Ares is open.';
+      'Keep the screen on while an agent turn is running and Odin is open.';
 
   @override
   String get keep_awake_always_help_mobile =>
-      'Keep the screen on while Ares is open.';
+      'Keep the screen on while Odin is open.';
 
   @override
   String get ng_token_gateway_has_no_sign_in =>
@@ -8762,7 +8762,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get ng_bots_stop_refused => 'Stop refused';
 
   @override
-  String get ng_bots_take_over_reason => 'Take over from Ares';
+  String get ng_bots_take_over_reason => 'Take over from Odin';
 
   @override
   String ng_bots_take_over_failed(String error) {
@@ -11294,7 +11294,7 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String
   get release_core_fleet_screen_primary_for_ares_does_not_change_the_last =>
-      'Primary for Ares; does not change the last-used gateway.';
+      'Primary for Odin; does not change the last-used gateway.';
 
   @override
   String get release_core_fleet_screen_reconnect_in_fleet_on_launch =>
@@ -11333,7 +11333,7 @@ class AppLocalizationsEn extends AppLocalizations {
   release_core_fleet_updates_screen_this_can_restart_the_backend_and_interrupt_other(
     String gateways,
   ) {
-    return 'This can restart the backend and interrupt other users. It will not update Ares.\n\n$gateways';
+    return 'This can restart the backend and interrupt other users. It will not update Odin.\n\n$gateways';
   }
 
   @override
@@ -12367,7 +12367,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get ng_release_notification_foreground => 'Ares was on screen';
+  String get ng_release_notification_foreground => 'Odin was on screen';
 
   @override
   String get ng_release_notification_stopped => 'the turn was stopped';
@@ -13335,7 +13335,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get rel_admin_this_plan_change_is_not_confirmed_from_ares =>
-      'This plan change is not confirmed from Ares.';
+      'This plan change is not confirmed from Odin.';
 
   @override
   String get rel_admin_this_change_is_scheduled_confirm_to_apply_it =>
@@ -13865,7 +13865,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String rel_admin_backup_warning(String gateway) {
-    return 'This is not an Ares settings backup. Save all profiles, sessions and credentials on $gateway. The archive is sensitive.';
+    return 'This is not an Odin settings backup. Save all profiles, sessions and credentials on $gateway. The archive is sensitive.';
   }
 
   @override
@@ -14169,7 +14169,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String rel_admin_transfer_sign_in(String origin) {
-    return 'Sign in to exactly one saved Ares connection for $origin, then return here.';
+    return 'Sign in to exactly one saved Odin connection for $origin, then return here.';
   }
 
   @override
@@ -14991,7 +14991,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String rel_ops_term_open_device_body(String connection) {
-    return 'This is the Ares device, not $connection. The shell uses your app permissions and starts in app storage.';
+    return 'This is the Odin device, not $connection. The shell uses your app permissions and starts in app storage.';
   }
 
   @override
@@ -15072,7 +15072,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get rel_ops_term_ssh_fingerprint_auto_helper =>
-      'Leave blank: Ares confirms the server with your gateway, or asks you once.';
+      'Leave blank: Odin confirms the server with your gateway, or asks you once.';
 
   @override
   String get rel_ops_term_ssh_password => 'SSH password (not saved)';
@@ -15268,7 +15268,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String rel_ops_host_update_confirmation(String profile) {
-    return 'This starts an in-place update on the gateway host for $profile. It does not update Ares on this device. Success is the matching update receipt, not the host staying reachable.';
+    return 'This starts an in-place update on the gateway host for $profile. It does not update Odin on this device. Success is the matching update receipt, not the host staying reachable.';
   }
 
   @override
@@ -15348,7 +15348,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String rel_ops_host_reset_confirmation(String targetName, String profile) {
-    return 'Delete the $targetName memory file on $profile? This cannot be undone from Ares.';
+    return 'Delete the $targetName memory file on $profile? This cannot be undone from Odin.';
   }
 
   @override
@@ -15362,7 +15362,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String rel_ops_host_scope(String connection, String profile) {
-    return 'These controls operate the remote gateway $connection for $profile, not this device and not the Ares client update.';
+    return 'These controls operate the remote gateway $connection for $profile, not this device and not the Odin client update.';
   }
 
   @override
@@ -15702,28 +15702,28 @@ class AppLocalizationsEn extends AppLocalizations {
       'No available transport detected. Built-in delivery needs Google Play Services; without it, install and configure a UnifiedPush distributor, then refresh.';
 
   @override
-  String get rel_svc_push_channel_turns_name => 'Ares Turns';
+  String get rel_svc_push_channel_turns_name => 'Odin Turns';
 
   @override
   String get rel_svc_push_channel_turns_description =>
       'Notifications for completed background turns';
 
   @override
-  String get rel_svc_push_channel_attention_name => 'Ares Attention';
+  String get rel_svc_push_channel_attention_name => 'Odin Attention';
 
   @override
   String get rel_svc_push_channel_attention_description =>
       'Approvals and input requests that need you';
 
   @override
-  String get rel_svc_push_channel_background_name => 'Ares Background';
+  String get rel_svc_push_channel_background_name => 'Odin Background';
 
   @override
   String get rel_svc_push_channel_background_description =>
       'Background task completions';
 
   @override
-  String get rel_svc_push_channel_notices_name => 'Ares Notices';
+  String get rel_svc_push_channel_notices_name => 'Odin Notices';
 
   @override
   String get rel_svc_push_channel_notices_description =>
@@ -15905,7 +15905,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String rel_svc_backup_search_redirected(int statusCode) {
-    return 'The dashboard redirected session search (HTTP $statusCode). Ares does not follow redirects with saved credentials; check the connection address.';
+    return 'The dashboard redirected session search (HTTP $statusCode). Odin does not follow redirects with saved credentials; check the connection address.';
   }
 
   @override
@@ -16279,18 +16279,18 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get fleet_managed_ssh_intro =>
-      'Manage SSH hosts already saved on this gateway, from any device. Hermes must already be installed on the remote host. This starts or attaches an owned remote service, not an Ares chat connection. Managed updates and recovery are available only in native Desktop.';
+      'Manage SSH hosts already saved on this gateway, from any device. Hermes must already be installed on the remote host. This starts or attaches an owned remote service, not an Odin chat connection. Managed updates and recovery are available only in native Desktop.';
 
   @override
   String get fleet_managed_ssh_read => 'Read saved SSH hosts';
 
   @override
   String get fleet_managed_ssh_trust =>
-      'On this first connection, the gateway will trust and remember this host’s SSH key. A later key change will be flagged and blocked. The gateway does not report the key fingerprint, so Ares cannot display or store it. Only continue if you trust this first connection.';
+      'On this first connection, the gateway will trust and remember this host’s SSH key. A later key change will be flagged and blocked. The gateway does not report the key fingerprint, so Odin cannot display or store it. Only continue if you trust this first connection.';
 
   @override
   String get fleet_managed_ssh_changed =>
-      'This host’s SSH key changed. Connection blocked. Someone with access to the gateway host must independently verify the new key fingerprint and remove the old trusted key there. Retry only after that verification and repair. Ares does not replace the trusted key.';
+      'This host’s SSH key changed. Connection blocked. Someone with access to the gateway host must independently verify the new key fingerprint and remove the old trusted key there. Retry only after that verification and repair. Odin does not replace the trusted key.';
 
   @override
   String get fleet_managed_ssh_disconnect_warning =>
@@ -16394,7 +16394,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get release_chat_queued_prompt_delivery_uncertain =>
-      'The connection dropped while a queued prompt was being sent. Ares is checking whether Hermes received it and will not send it again until that is known.';
+      'The connection dropped while a queued prompt was being sent. Odin is checking whether Hermes received it and will not send it again until that is known.';
 
   @override
   String get release_core_client_held_queue_bar_delivery_uncertain =>
@@ -16511,7 +16511,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'This notification belongs to a connection that is no longer saved on this device.';
 
   @override
-  String get whats_new_title => 'What\'s new in Ares';
+  String get whats_new_title => 'What\'s new in Odin';
 
   @override
   String get whats_new_dismiss => 'Got it';
@@ -16522,7 +16522,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get whats_new_501_popup =>
-      'After each update, Ares now shows you what changed.';
+      'After each update, Odin now shows you what changed.';
 
   @override
   String get whats_new_520_picker =>
@@ -16542,7 +16542,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get whats_new_520_local_hermes =>
-      'Ares can now install and run Hermes on this computer, with local models. Find it under Run Hermes on this computer when you add a connection, or in Settings.';
+      'Odin can now install and run Hermes on this computer, with local models. Find it under Run Hermes on this computer when you add a connection, or in Settings.';
 
   @override
   String get whats_new_520_install_game =>
@@ -16566,7 +16566,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get whats_new_521_bubbles =>
-      'Agent bubbles: turn them on in Settings and pinned agents stay on screen as chat bubbles while Ares is minimised. Tap one for a quick chat over whatever you are doing.';
+      'Agent bubbles: turn them on in Settings and pinned agents stay on screen as chat bubbles while Odin is minimised. Tap one for a quick chat over whatever you are doing.';
 
   @override
   String get whats_new_521_local_models =>
@@ -16602,7 +16602,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get whats_new_524_questions =>
-      'Questions from an agent no longer disappear when you come back to Ares, and long answer options now wrap so you can read every word.';
+      'Questions from an agent no longer disappear when you come back to Odin, and long answer options now wrap so you can read every word.';
 
   @override
   String get whats_new_512_slider =>
@@ -16610,11 +16610,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get whats_new_511_links =>
-      'File links in replies now open inside Ares instead of asking for another app. Email and phone links open too.';
+      'File links in replies now open inside Odin instead of asking for another app. Email and phone links open too.';
 
   @override
   String get whats_new_510_nextgen =>
-      'Ares now uses the NextGen interface everywhere. Classic mode has been removed.';
+      'Odin now uses the NextGen interface everywhere. Classic mode has been removed.';
 
   @override
   String get whats_new_510_picker =>
@@ -16755,7 +16755,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_local_experimental_notice =>
-      'Experimental text-only local chat without agent tools or thinking mode. Runs only while Ares is in the foreground and never falls back to cloud or remote models.';
+      'Experimental text-only local chat without agent tools or thinking mode. Runs only while Odin is in the foreground and never falls back to cloud or remote models.';
 
   @override
   String get ng_local_single_model_notice =>
@@ -16821,7 +16821,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String ng_connector_relay_missing_hint(String command) {
-    return 'The Ares push relay is not running on the server. Install it with $command';
+    return 'The Odin push relay is not running on the server. Install it with $command';
   }
 
   @override
@@ -16853,7 +16853,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_connector_not_paired_hint =>
-      'Pair this phone to get notifications from the server, even when Ares is closed.';
+      'Pair this phone to get notifications from the server, even when Odin is closed.';
 
   @override
   String get ng_connector_missing => 'Not installed';
@@ -17043,7 +17043,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_local_full_notice =>
-      'Hermes runs on this device with its tools. The on-device model is text only and works only while Ares is open; cloud models can use tools and keep working in the background.';
+      'Hermes runs on this device with its tools. The on-device model is text only and works only while Odin is open; cloud models can use tools and keep working in the background.';
 
   @override
   String get ng_local_greeting_checking => 'Hermes is running on this device.';
@@ -17054,7 +17054,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_local_greeting_on_device =>
-      'This chat uses the on-device model: text only, no tools, and it works only while Ares is open. Pick a cloud model to use tools.';
+      'This chat uses the on-device model: text only, no tools, and it works only while Odin is open. Pick a cloud model to use tools.';
 
   @override
   String ng_local_greeting_tools(String model, String toolsets) {
@@ -17092,7 +17092,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_cloud_providers_intro =>
-      'Add a key or sign in so Hermes on this device can use cloud models. What you type goes straight to Hermes on this device; Ares doesn\'t keep a copy.';
+      'Add a key or sign in so Hermes on this device can use cloud models. What you type goes straight to Hermes on this device; Odin doesn\'t keep a copy.';
 
   @override
   String get ng_cloud_api_keys => 'API keys';
@@ -17171,11 +17171,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_local_background_subtitle =>
-      'Cloud-model chats keep running with a notification after you leave Ares. The on-device model only runs while Ares is open.';
+      'Cloud-model chats keep running with a notification after you leave Odin. The on-device model only runs while Odin is open.';
 
   @override
   String get ng_local_background_permission_denied =>
-      'Allow notifications for Ares to keep working in the background.';
+      'Allow notifications for Odin to keep working in the background.';
 
   @override
   String get ng_local_background_unavailable =>
@@ -17198,7 +17198,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_phone_use_unavailable =>
-      'Phone use is not available on this device or in this Ares build.';
+      'Phone use is not available on this device or in this Odin build.';
 
   @override
   String get ng_phone_use_save_failed => 'Could not save phone use settings.';
@@ -17208,7 +17208,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_phone_use_intro_body =>
-      'Hermes can read the screen, tap and type for you, and use your calendar, contacts, SMS/call drafts, alarms, location, notifications and clipboard: only while this is on, only for the categories you allow, and it asks before changing anything. It never reads or types passwords and never acts inside Ares.';
+      'Hermes can read the screen, tap and type for you, and use your calendar, contacts, SMS/call drafts, alarms, location, notifications and clipboard: only while this is on, only for the categories you allow, and it asks before changing anything. It never reads or types passwords and never acts inside Odin.';
 
   @override
   String get ng_phone_use_intro_body_ios =>
@@ -17216,7 +17216,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_phone_use_play_note =>
-      'The Google Play version of Ares does not include reading or controlling the screen.';
+      'The Google Play version of Odin does not include reading or controlling the screen.';
 
   @override
   String get ng_phone_use_intro_servers =>
@@ -17275,7 +17275,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_phone_use_access_a11y_fix =>
-      'Needed to read and control the screen. Turn on \"Ares phone use\".';
+      'Needed to read and control the screen. Turn on \"Odin phone use\".';
 
   @override
   String get ng_phone_use_access_notifications_title => 'Notification access';
@@ -17394,7 +17394,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_phone_use_disclosure_accessibility_body =>
-      'When you ask Hermes to read or control your screen, Ares uses Android Accessibility to read on-screen text, interactive elements, the foreground app name, and (if requested) screenshots, and to perform taps, typing, swipes, scrolls, and navigation on your behalf. Password fields and Ares\'s own screens are always blocked.';
+      'When you ask Hermes to read or control your screen, Odin uses Android Accessibility to read on-screen text, interactive elements, the foreground app name, and (if requested) screenshots, and to perform taps, typing, swipes, scrolls, and navigation on your behalf. Password fields and Odin\'s own screens are always blocked.';
 
   @override
   String get ng_phone_use_disclosure_notifications_title =>
@@ -17402,7 +17402,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_phone_use_disclosure_notifications_body =>
-      'When you ask Hermes to check your notifications, Ares reads your currently active notifications. Notifications are never buffered or collected in the background.';
+      'When you ask Hermes to check your notifications, Odin reads your currently active notifications. Notifications are never buffered or collected in the background.';
 
   @override
   String get ng_phone_use_disclosure_calendar_title =>
@@ -17410,7 +17410,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_phone_use_disclosure_calendar_body =>
-      'When you ask Hermes to check your schedule, Ares reads events from your device calendar (read-only; creating an event opens your calendar app for you to save).';
+      'When you ask Hermes to check your schedule, Odin reads events from your device calendar (read-only; creating an event opens your calendar app for you to save).';
 
   @override
   String get ng_phone_use_disclosure_contacts_title =>
@@ -17418,7 +17418,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_phone_use_disclosure_contacts_body =>
-      'When you ask Hermes to find a contact, Ares searches contact names, phone numbers, and email addresses on your device.';
+      'When you ask Hermes to find a contact, Odin searches contact names, phone numbers, and email addresses on your device.';
 
   @override
   String get ng_phone_use_disclosure_location_title =>
@@ -17426,15 +17426,15 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_phone_use_disclosure_location_body =>
-      'When you ask Hermes for your location, Ares reads your device\'s last known location (without turning on continuous GPS tracking).';
+      'When you ask Hermes for your location, Odin reads your device\'s last known location (without turning on continuous GPS tracking).';
 
   @override
   String get ng_phone_use_disclosure_location_body_ios =>
-      'When you ask Hermes for your location, Ares requests a one-shot location fix while the app is in use (without continuous or background tracking).';
+      'When you ask Hermes for your location, Odin requests a one-shot location fix while the app is in use (without continuous or background tracking).';
 
   @override
   String get ng_phone_use_disclosure_usage_note =>
-      'How this data is used: it is accessed only while Phone use and its category are switched on, and only when needed to carry out your request. It is sent only to the Hermes server you connected (or processed on-device by your local Hermes) and is not shared with third parties by Ares.';
+      'How this data is used: it is accessed only while Phone use and its category are switched on, and only when needed to carry out your request. It is sent only to the Hermes server you connected (or processed on-device by your local Hermes) and is not shared with third parties by Odin.';
 
   @override
   String get ng_phone_use_disclosure_not_now => 'Not now';
@@ -17631,7 +17631,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_desktop_local_notice =>
-      'Ares manages a private Hermes installation in its own folder, separate from any existing Hermes setup on this computer.';
+      'Odin manages a private Hermes installation in its own folder, separate from any existing Hermes setup on this computer.';
 
   @override
   String get ng_desktop_local_checking => 'Checking local Hermes installation…';
@@ -17641,7 +17641,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_desktop_local_not_installed_body =>
-      'Download and install the latest official Hermes release into Ares’s private folder.';
+      'Download and install the latest official Hermes release into Odin’s private folder.';
 
   @override
   String get ng_desktop_local_install => 'Install Hermes';
@@ -18098,7 +18098,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_agent_browser_settings_subtitle =>
-      'Let Hermes open and drive web pages inside Ares while you watch';
+      'Let Hermes open and drive web pages inside Odin while you watch';
 
   @override
   String get ng_agent_browser_search_terms =>
@@ -18110,7 +18110,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_auto_notifications_hint =>
-      'While Android Auto is connected, replies are sent to the car to be read aloud, with voice reply, even when Ares is open on this phone.';
+      'While Android Auto is connected, replies are sent to the car to be read aloud, with voice reply, even when Odin is open on this phone.';
 
   @override
   String get ng_auto_notifications_search_terms =>
@@ -18118,7 +18118,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_agent_browser_settings_desc =>
-      'Hermes can open web pages inside Ares, read them and click or type in them while you watch. Pages run in Ares’s own browser storage on this device. Hermes never sees passwords or card fields, and you can take over at any time.';
+      'Hermes can open web pages inside Odin, read them and click or type in them while you watch. Pages run in Odin’s own browser storage on this device. Hermes never sees passwords or card fields, and you can take over at any time.';
 
   @override
   String get ng_agent_browser_not_available_linux => 'Not available on Linux';
@@ -18195,7 +18195,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_agent_browser_consent_title =>
-      'Hermes wants to open a page in Ares';
+      'Hermes wants to open a page in Odin';
 
   @override
   String get ng_agent_browser_consent_body =>
@@ -18276,7 +18276,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_host_browser_install_confirm_body =>
-      'Ares will ask this Hermes server to download the ares_browser_view plugin from github.com/rusty4444/ares and switch it on. The plugin adds the pages Ares reads the browser picture from, behind the dashboard\'s own sign-in. It adds no tools and changes nothing for the model.';
+      'Odin will ask this Hermes server to download the ares_browser_view plugin from github.com/Amaan31/Odin and switch it on. The plugin adds the pages Odin reads the browser picture from, behind the dashboard\'s own sign-in. It adds no tools and changes nothing for the model.';
 
   @override
   String get ng_host_browser_installing => 'Installing…';
@@ -18317,11 +18317,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_server_plugins_more_subtitle =>
-      'Install what Ares features need on your Hermes';
+      'Install what Odin features need on your Hermes';
 
   @override
   String get ng_server_plugins_intro =>
-      'These plugins run on your Hermes server. Ares asks Hermes to download one and switch it on; nothing is installed until you confirm.';
+      'These plugins run on your Hermes server. Odin asks Hermes to download one and switch it on; nothing is installed until you confirm.';
 
   @override
   String get ng_server_plugins_restart_note =>
@@ -18346,7 +18346,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String ng_server_plugins_confirm_body(String name, String source) {
-    return 'Ares will ask this Hermes server to download $name from $source and switch it on.';
+    return 'Odin will ask this Hermes server to download $name from $source and switch it on.';
   }
 
   @override
@@ -18356,7 +18356,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_server_plugins_unavailable =>
-      'This Hermes cannot list or install plugins from Ares.';
+      'This Hermes cannot list or install plugins from Odin.';
 
   @override
   String get ng_server_plugins_also_needed => 'Also needed';
@@ -18387,15 +18387,15 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_server_plugins_connector_note =>
-      'A push relay the connector can reach, such as the Ares push relay.';
+      'A push relay the connector can reach, such as the Odin push relay.';
 
   @override
   String get ng_server_plugins_relay_for =>
-      'Delivers the connector\'s notifications to Ares.';
+      'Delivers the connector\'s notifications to Odin.';
 
   @override
   String get ng_server_plugins_relay_note =>
-      'The relay service itself, started on the server with install.sh from the Ares repository.';
+      'The relay service itself, started on the server with install.sh from the Odin repository.';
 
   @override
   String get ng_server_plugins_phone_for =>
@@ -18552,7 +18552,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_room_no_server_settings =>
-      'This Hermes server does not support changing room settings from Ares.';
+      'This Hermes server does not support changing room settings from Odin.';
 
   @override
   String get ng_h1se_inbox_title => 'Inbox';
@@ -21326,7 +21326,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_free_models_consent_body =>
-      'Ares sends unauthenticated GET requests only to public provider model catalogs. No chat messages, queries, API keys, gateway tokens, or cookies are sent.';
+      'Odin sends unauthenticated GET requests only to public provider model catalogs. No chat messages, queries, API keys, gateway tokens, or cookies are sent.';
 
   @override
   String get ng_free_models_consent_accept => 'Continue & load catalogs';
@@ -21430,7 +21430,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get ng_free_models_reasoning => 'Reasoning';
 
   @override
-  String get ng_free_models_allocations_heading => 'Ares allocations';
+  String get ng_free_models_allocations_heading => 'Odin allocations';
 
   @override
   String ng_free_models_coverage_partial(String reasons) {
@@ -21595,11 +21595,11 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get managed_server_title => 'Separate Ares-managed server';
+  String get managed_server_title => 'Separate Odin-managed server';
 
   @override
   String get managed_server_existing_core =>
-      'The existing host updater follows its installed origin. It cannot install the Ares shared-context core. You can opt in to a separate managed server instead; the original connection is kept.';
+      'The existing host updater follows its installed origin. It cannot install the Odin shared-context core. You can opt in to a separate managed server instead; the original connection is kept.';
 
   @override
   String get managed_server_body =>
@@ -21625,7 +21625,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get managed_server_start_consent =>
-      'Start only the staged, verified Ares-managed server on authenticated loopback. This does not restart the original server, expose a public/LAN listener, configure a provider, enable sharing or add a connection. A new session is not the original chat. After a lost response, read the action receipt; do not start another copy.';
+      'Start only the staged, verified Odin-managed server on authenticated loopback. This does not restart the original server, expose a public/LAN listener, configure a provider, enable sharing or add a connection. A new session is not the original chat. After a lost response, read the action receipt; do not start another copy.';
 
   @override
   String get managed_server_progress =>
@@ -21653,7 +21653,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get whats_new_531_managed_server =>
-      'Optional separate Ares-managed shared-context server installation over verified SSH. Existing servers, providers and history stay untouched. Installation and loopback activation require separate consent; no automatic migration or public listener.';
+      'Optional separate Odin-managed shared-context server installation over verified SSH. Existing servers, providers and history stay untouched. Installation and loopback activation require separate consent; no automatic migration or public listener.';
 
   @override
   String get ng_host_browser_trackpad => 'Trackpad';
@@ -21797,14 +21797,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get maintenance_activate_consent =>
-      'Restart the same owned services with the verified files? Ares checks the actual running processes and authenticated Core feature. Model, providers, settings and rooms are unchanged.';
+      'Restart the same owned services with the verified files? Odin checks the actual running processes and authenticated Core feature. Model, providers, settings and rooms are unchanged.';
 
   @override
   String get maintenance_restart_old => 'Approve restart of restored Core';
 
   @override
   String get maintenance_restart_old_consent =>
-      'Restart the same owned services with the exact restored old files? Ares verifies the old hashes and running process. This is a rollback, not confirmation that the new Core feature is ready.';
+      'Restart the same owned services with the exact restored old files? Odin verifies the old hashes and running process. This is a rollback, not confirmation that the new Core feature is ready.';
 
   @override
   String get maintenance_rolled_back_running =>
@@ -21881,7 +21881,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get maintenance_restore_voice_consent =>
-      'Start only the verified standalone Voice service after confirming Core files and the running server? Ares verifies the new Voice process and freshness. No automatic retries.';
+      'Start only the verified standalone Voice service after confirming Core files and the running server? Odin verifies the new Voice process and freshness. No automatic retries.';
 
   @override
   String get maintenance_cancel_restore_voice =>
@@ -21980,7 +21980,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get maintenance_ux_how_it_works =>
-      'How it works: Ares signs in to your server over SSH and runs each step only after you approve it. Checking changes nothing. Your settings, models, chats and rooms are kept, and you can restore the previous version if anything goes wrong.';
+      'How it works: Odin signs in to your server over SSH and runs each step only after you approve it. Checking changes nothing. Your settings, models, chats and rooms are kept, and you can restore the previous version if anything goes wrong.';
 
   @override
   String get maintenance_ux_step_check_desc =>
@@ -22008,23 +22008,23 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String maintenance_ux_trust_body(String host) {
-    return 'This is the first time Ares has connected to $host over SSH, and your gateway could not confirm which machine it is. This is the server\'s SSH key fingerprint:';
+    return 'This is the first time Odin has connected to $host over SSH, and your gateway could not confirm which machine it is. This is the server\'s SSH key fingerprint:';
   }
 
   @override
   String get maintenance_ux_trust_note =>
-      'To check it, run ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub on the server. Ares remembers your answer and stops if this server\'s key ever changes.';
+      'To check it, run ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub on the server. Odin remembers your answer and stops if this server\'s key ever changes.';
 
   @override
   String get maintenance_ux_trust_accept => 'Trust and continue';
 
   @override
   String get maintenance_ux_err_host_key_gateway_body =>
-      'The server at this address is not the machine your gateway runs on: its SSH key does not match the keys your gateway reports. Ares stopped before signing in. If you reach the server through another address or a container, enter its fingerprint in the SSH dialog.';
+      'The server at this address is not the machine your gateway runs on: its SSH key does not match the keys your gateway reports. Odin stopped before signing in. If you reach the server through another address or a container, enter its fingerprint in the SSH dialog.';
 
   @override
   String get maintenance_ux_err_host_key_changed_body =>
-      'This server\'s SSH key is different from the one you approved before. That can happen after reinstalling the server, but it can also mean someone is intercepting the connection. Ares stopped before signing in. If you expected the change, enter the new fingerprint in the SSH dialog.';
+      'This server\'s SSH key is different from the one you approved before. That can happen after reinstalling the server, but it can also mean someone is intercepting the connection. Odin stopped before signing in. If you expected the change, enter the new fingerprint in the SSH dialog.';
 
   @override
   String get maintenance_ux_phase_preparing =>
@@ -22164,7 +22164,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String maintenance_ux_ssh_body(String host) {
-    return 'Sign in to $host with the username and password you use for SSH on that machine. Ares uses the password once and never saves it.';
+    return 'Sign in to $host with the username and password you use for SSH on that machine. Odin uses the password once and never saves it.';
   }
 
   @override
@@ -22475,7 +22475,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get whats_new_535_gateway_html_preview =>
-      'HTML files your agent creates on your Hermes server now open in Ares\'s sandboxed preview, instead of showing an error.';
+      'HTML files your agent creates on your Hermes server now open in Odin\'s sandboxed preview, instead of showing an error.';
 
   @override
   String get whats_new_535_status_bar_collapse =>
@@ -22487,7 +22487,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get whats_new_536_context_meter_default =>
-      'The context meter shows again by default. You can still hide it from Status in the + menu, and Ares remembers your choice.';
+      'The context meter shows again by default. You can still hide it from Status in the + menu, and Odin remembers your choice.';
 
   @override
   String get whats_new_536_status_chips_keyboard =>
@@ -22495,7 +22495,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get whats_new_536_server_update_ssh =>
-      'Updating your server no longer needs an SSH fingerprint: Ares confirms the server with your gateway, or asks you once. Each step now says what it does, and progress uses the same bar as the context meter.';
+      'Updating your server no longer needs an SSH fingerprint: Odin confirms the server with your gateway, or asks you once. Each step now says what it does, and progress uses the same bar as the context meter.';
 
   @override
   String get whats_new_537_enter_sends =>
@@ -22681,7 +22681,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_boosterhost_unmanaged =>
-      'A copy that Ares didn\'t install is there. Installing replaces it and keeps the old copy on the server.';
+      'A copy that Odin didn\'t install is there. Installing replaces it and keeps the old copy on the server.';
 
   @override
   String ng_boosterhost_schedule(String state) {
@@ -22800,7 +22800,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get maint_queue_confirm_body =>
-      'Ares will check every 5 minutes and install the update once nothing is running (your gateway will restart briefly). If the update fails its check, it rolls back automatically. The queue expires after 7 days and removes itself afterwards.';
+      'Odin will check every 5 minutes and install the update once nothing is running (your gateway will restart briefly). If the update fails its check, it rolls back automatically. The queue expires after 7 days and removes itself afterwards.';
 
   @override
   String get maint_queue_confirm_cancel_title => 'Cancel queued update?';
@@ -22977,11 +22977,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get whats_new_540_car =>
-      'While your car is connected, replies reach it to be read aloud even when Ares is open on your phone (Settings › Notifications).';
+      'While your car is connected, replies reach it to be read aloud even when Odin is open on your phone (Settings › Notifications).';
 
   @override
   String get whats_new_541_server_update_retry =>
-      'Server update: if your server gets busy just as an update is about to install, Ares now waits and tries again instead of stopping with an error.';
+      'Server update: if your server gets busy just as an update is about to install, Odin now waits and tries again instead of stopping with an error.';
 
   @override
   String get room_tasks_open => 'Group tasks';
@@ -23090,15 +23090,15 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get whats_new_551_tailscale =>
-      'Built-in Tailscale: if the first check of your server fails, Ares keeps this device\'s place in your tailnet, so trying again no longer needs a new auth key. The connection also stays up while Ares is in the background, and a refused auth key now says so.';
+      'Built-in Tailscale: if the first check of your server fails, Odin keeps this device\'s place in your tailnet, so trying again no longer needs a new auth key. The connection also stays up while Odin is in the background, and a refused auth key now says so.';
 
   @override
   String get whats_new_559_menu_bar =>
-      'Write from the menu bar or system tray: turn it on in Settings → Desktop integration, then click the Ares icon and type. The small box grows to show the reply, and one button opens the full window.';
+      'Write from the menu bar or system tray: turn it on in Settings → Desktop integration, then click the Odin icon and type. The small box grows to show the reply, and one button opens the full window.';
 
   @override
   String get whats_new_559_connections =>
-      'Connection updates: SSH connections and live voice now run on newer versions of the components Ares uses for them.';
+      'Connection updates: SSH connections and live voice now run on newer versions of the components Odin uses for them.';
 
   @override
   String get whats_new_558_task_refresh =>
@@ -23110,7 +23110,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get whats_new_557_assistant_launch =>
-      'Digital assistant shortcut: you can set Ares as your device\'s default digital assistant app so the system assistant gesture opens Ares. It opens the app only and does not auto-listen or read your screen.';
+      'Digital assistant shortcut: you can set Odin as your device\'s default digital assistant app so the system assistant gesture opens Odin. It opens the app only and does not auto-listen or read your screen.';
 
   @override
   String get whats_new_556_groups_models =>
@@ -23130,11 +23130,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get whats_new_552_existing =>
-      'Safe setup: if Hermes is already installed, Ares leaves it alone — no reinstall, password change or restart. Your agent\'s existing SOUL is preserved too.';
+      'Safe setup: if Hermes is already installed, Odin leaves it alone — no reinstall, password change or restart. Your agent\'s existing SOUL is preserved too.';
 
   @override
   String get whats_new_552_nous =>
-      'Nous sign-in now refreshes when you return from the browser, without restarting Ares. Desktop setup uses the system browser and Copy instead of a phone share sheet.';
+      'Nous sign-in now refreshes when you return from the browser, without restarting Odin. Desktop setup uses the system browser and Copy instead of a phone share sheet.';
 
   @override
   String get whats_new_552_delete_tasks =>
@@ -23174,14 +23174,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_fr_welcome_footnote =>
-      'Ares is an independent app for Hermes Agent by Nous Research.';
+      'Odin is an independent app for Hermes Agent by Nous Research.';
 
   @override
   String get ng_fr_where_title => 'Where should Hermes run?';
 
   @override
   String get ng_fr_where_body =>
-      'Hermes is the agent and Ares is how you talk to it. You can add more places later.';
+      'Hermes is the agent and Odin is how you talk to it. You can add more places later.';
 
   @override
   String get ng_fr_where_phone => 'On this phone';
@@ -23195,7 +23195,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_fr_where_computer_body =>
-      'Install Hermes on your Mac, Linux or Windows computer. Ares can do it for you over SSH.';
+      'Install Hermes on your Mac, Linux or Windows computer. Odin can do it for you over SSH.';
 
   @override
   String get ng_fr_where_server => 'It\'s already running';
@@ -23218,7 +23218,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_fr_ssh_body =>
-      'Ares signs in to your Mac or Linux computer over SSH, runs the official Hermes installer and sets up sign-in for this phone. It takes about five minutes.';
+      'Odin signs in to your Mac or Linux computer over SSH, runs the official Hermes installer and sets up sign-in for this phone. It takes about five minutes.';
 
   @override
   String get ng_fr_ssh_mac =>
@@ -23233,7 +23233,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_fr_ssh_dialog_body =>
-      'Sign in with the username and password you use on that computer. Ares uses the password once and never saves it.';
+      'Sign in with the username and password you use on that computer. Odin uses the password once and never saves it.';
 
   @override
   String get ng_fr_ssh_host_helper =>
@@ -23268,7 +23268,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_fr_err_unsupported_os =>
-      'Ares can install over SSH on a Mac or Linux. On Windows, use the command instead.';
+      'Odin can install over SSH on a Mac or Linux. On Windows, use the command instead.';
 
   @override
   String get ng_fr_err_no_git =>
@@ -23309,7 +23309,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_fr_cmd_step3 =>
-      '3. Keep this screen open. Ares looks for Hermes on your Wi-Fi.';
+      '3. Keep this screen open. Odin looks for Hermes on your Wi-Fi.';
 
   @override
   String get ng_fr_cmd_share => 'Send to my computer';
@@ -23420,7 +23420,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ng_fr_nous_on_computer =>
-      'This computer is reached over your network without HTTPS, so Ares can\'t run the Nous sign-in from here. Run this on that computer, then check again:';
+      'This computer is reached over your network without HTTPS, so Odin can\'t run the Nous sign-in from here. Run this on that computer, then check again:';
 
   @override
   String get ng_fr_nous_check_again => 'Check again';
@@ -23439,12 +23439,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String ng_fr_ssh_existing(String host) {
-    return 'Hermes is already on $host. Ares left it as it is: sign in with the details that computer already uses.';
+    return 'Hermes is already on $host. Odin left it as it is: sign in with the details that computer already uses.';
   }
 
   @override
   String get ng_fr_err_existing_unreachable =>
-      'Hermes is already on that computer, but this phone can\'t reach it. Ares won\'t change an existing Hermes: run hermes webapp --host 0.0.0.0 on it yourself, or use the Command tab.';
+      'Hermes is already on that computer, but this phone can\'t reach it. Odin won\'t change an existing Hermes: run hermes webapp --host 0.0.0.0 on it yourself, or use the Command tab.';
 
   @override
   String get ng_no_project => 'No project';
