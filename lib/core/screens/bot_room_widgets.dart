@@ -80,7 +80,7 @@ String sniffRoomAttachmentMime(String name, Uint8List bytes) {
   };
 }
 
-/// Default file picker using Ares's existing `file_picker` pipeline.
+/// Default file picker using Odin's existing `file_picker` pipeline.
 Future<PickedRoomAttachment?> pickRoomAttachmentFile() async {
   final picked = await FilePicker.pickFiles(withData: true);
   if (picked == null || picked.files.isEmpty) return null;

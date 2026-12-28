@@ -1,7 +1,7 @@
-// Ares-owned locations and command lines for the desktop Hermes install.
+// Odin-owned locations and command lines for the desktop Hermes install.
 //
 // Everything lives under `<application support>/local-hermes`: the agent
-// checkout (`agent`), its HERMES_HOME (`home`) and Ares's own non-secret
+// checkout (`agent`), its HERMES_HOME (`home`) and Odin's own non-secret
 // bookkeeping. A user's own Hermes (`~/.hermes`, `%LOCALAPPDATA%\hermes`) is
 // never read or written.
 //
@@ -21,15 +21,15 @@ const String hermesInstallPs1Url =
 const String hermesLatestReleaseApiUrl =
     'https://api.github.com/repos/NousResearch/hermes-agent/releases/latest';
 
-/// The release channel Ares installs: the latest published release.
+/// The release channel Odin installs: the latest published release.
 const String hermesInstallChannel = 'stable';
 
-/// Seeded into the Ares-owned HERMES_HOME before the first install so the
-/// installer's launcher publication never adds an Ares-managed `hermes`
+/// Seeded into the Odin-owned HERMES_HOME before the first install so the
+/// installer's launcher publication never adds an Odin-managed `hermes`
 /// command to the user's PATH (`cli.expose_on_path`, read by Hermes's
 /// `_launchers.expose_cli`). Existing config is never overwritten.
 const String hermesSeedConfigYaml =
-    '# Managed by Ares (Local Hermes on this computer).\n'
+    '# Managed by Odin (Local Hermes on this computer).\n'
     '# Keeps this private install off the user\'s PATH.\n'
     'cli:\n'
     '  expose_on_path: false\n';
@@ -67,7 +67,7 @@ class DesktopHermesPaths {
   /// Non-secret install record (version, binary path, timestamps).
   String get recordFile => join(root, 'ares-install.json');
 
-  /// PID of the `hermes serve` Ares last started (stale-process cleanup).
+  /// PID of the `hermes serve` Odin last started (stale-process cleanup).
   String get pidFile => join(root, 'ares-serve.pid');
 
   /// Latest installer transcript (no secrets: the installer never sees one).
@@ -110,7 +110,7 @@ class DesktopHermesPaths {
   ///
   /// Non-interactive (which skips both setup and gateway service stages in
   /// install.sh / install.ps1), latest stable release, no browser /
-  /// computer-use extras, explicit Ares-owned directories.
+  /// computer-use extras, explicit Odin-owned directories.
   HermesCommand installCommand(String scriptPath) {
     if (os == HermesHostOs.windows) {
       return HermesCommand('powershell.exe', [
@@ -132,7 +132,7 @@ class DesktopHermesPaths {
         agentDir,
         '-HermesHome',
         homeDir,
-        // Hermes 1.0 installers can register a login service; Ares starts
+        // Hermes 1.0 installers can register a login service; Odin starts
         // and stops this private copy itself, so the opt-out is saved.
         '-NoGatewayService',
       ]);
@@ -156,8 +156,8 @@ class DesktopHermesPaths {
   /// update): it stages the new release and its dependencies while the
   /// running `hermes serve` keeps answering, then swaps at one commit point
   /// and rolls back if anything fails before it. Non-interactive; local
-  /// edits (Ares's catalogue patch) stay parked instead of riding along;
-  /// Ares restarts its own server, so Hermes restarts nothing.
+  /// edits (Odin's catalogue patch) stay parked instead of riding along;
+  /// Odin restarts its own server, so Hermes restarts nothing.
   List<String> get updateArguments => const [
     'update',
     '--yes',
@@ -179,7 +179,7 @@ class DesktopHermesPaths {
   }
 
   /// Environment overrides for installer and runtime children: the private
-  /// HERMES_HOME and HERMES_INSTALL_DIR always win over anything Ares itself
+  /// HERMES_HOME and HERMES_INSTALL_DIR always win over anything Odin itself
   /// inherited.
   Map<String, String> baseEnvironment() => {
     'HERMES_HOME': homeDir,

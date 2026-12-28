@@ -89,7 +89,7 @@ class QuickEntryApp extends StatelessWidget {
     final textSize = TextSizePreference.fromStorage(appearance.textSize);
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Ares',
+      title: 'Odin',
       themeMode: look.themeMode,
       theme: nextGenTheme(Brightness.light, look),
       darkTheme: nextGenTheme(Brightness.dark, look),

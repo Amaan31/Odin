@@ -1,5 +1,5 @@
 // Cross-machine group rooms (RoomLink `groups.peer.*`) and cross-gateway Bot
-// DM relay (`bot_relay.*` / `bot_delivery.list`) built on Ares's existing
+// DM relay (`bot_relay.*` / `bot_delivery.list`) built on Odin's existing
 // saved-connection and scoped-client abstractions.
 //
 // Each peer gateway call opens an isolated short-lived `DesktopGatewayClient`

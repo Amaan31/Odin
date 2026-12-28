@@ -1,5 +1,5 @@
 /// Phone browser/PKCE completion. Codes and callback URLs live only in this route's
-/// memory and the authenticated Hermes request; tokens never enter Ares storage.
+/// memory and the authenticated Hermes request; tokens never enter Odin storage.
 library;
 
 import 'dart:async';
@@ -29,7 +29,7 @@ enum _BrowserNotice {
   codeRequired,
 }
 
-/// Custom Tabs keep the Android/iOS return in Ares's task. Desktop runners
+/// Custom Tabs keep the Android/iOS return in Odin's task. Desktop runners
 /// use their default browser; url_launcher has no in-app browser view there.
 LaunchMode providerOAuthBrowserLaunchMode() =>
     isDesktopOs ? LaunchMode.externalApplication : LaunchMode.inAppBrowserView;

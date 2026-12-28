@@ -52,7 +52,7 @@ enum CloudMachineStatusKind {
 
 /// Validates a Cloud machine dashboard URL.
 ///
-/// Mirrors `cloud-agent-auth.ts::cloudDashboardUrlAllowed` and Ares's strict
+/// Mirrors `cloud-agent-auth.ts::cloudDashboardUrlAllowed` and Odin's strict
 /// URL hygiene: `https://` everywhere, `http://` only on loopback (for local
 /// development and tests), and never userinfo, query, fragment or path
 /// traversal.

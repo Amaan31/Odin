@@ -253,7 +253,7 @@ Future<bool> captureScreenIntoDraft(
 }
 
 /// Explains the macOS Screen Recording permission with a way to the
-/// setting. The OS owns the grant; Ares never changes it.
+/// setting. The OS owns the grant; Odin never changes it.
 Future<void> showCapturePermissionDialog(
   BuildContext context,
   ScreenCaptureController capture,

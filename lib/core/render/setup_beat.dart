@@ -8,7 +8,7 @@
 /// backend reads as a card closed without its own answer and records what
 /// this machine already has. Beats whose card applies something on the
 /// computer running Hermes (the theme accent, connecting apps, installing
-/// plugins) are only closed from Ares, never answered with a pick that Ares
+/// plugins) are only closed from Odin, never answered with a pick that Odin
 /// could not apply.
 library;
 
@@ -111,7 +111,7 @@ class SetupBeatRequest {
     );
   }
 
-  /// Whether Ares can answer this beat with a pick. The others only close.
+  /// Whether Odin can answer this beat with a pick. The others only close.
   bool get answerable => switch (beat) {
     SetupBeatKind.name => true,
     SetupBeatKind.layout ||

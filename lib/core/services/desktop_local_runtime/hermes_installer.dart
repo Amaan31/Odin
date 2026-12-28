@@ -1,5 +1,5 @@
-// Installs or updates the Ares-managed Hermes by running the official
-// installer from GitHub with explicit, Ares-owned directories.
+// Installs or updates the Odin-managed Hermes by running the official
+// installer from GitHub with explicit, Odin-owned directories.
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
@@ -10,7 +10,7 @@ import 'hermes_install_paths.dart';
 import 'hermes_serve_supervisor.dart';
 import 'posix_process_tree.dart';
 
-/// Non-secret record of the Ares-managed install.
+/// Non-secret record of the Odin-managed install.
 class HermesInstallRecord {
   const HermesInstallRecord({
     required this.binary,
@@ -337,7 +337,7 @@ class HermesInstaller {
 
   /// Updates the existing install with its own `hermes update`
   /// ([DesktopHermesPaths.updateArguments]). The running server keeps
-  /// serving the old code until Ares restarts it; a failed run leaves the
+  /// serving the old code until Odin restarts it; a failed run leaves the
   /// install as it was, and the caller falls back to [install].
   Future<HermesInstallResult> update({
     required String binary,
@@ -411,14 +411,14 @@ class HermesInstaller {
   }
 
   /// The Windows installer adds `<HermesHome>\bin` to the User PATH. That
-  /// directory belongs to Ares's private install and must not shadow a user's
+  /// directory belongs to Odin's private install and must not shadow a user's
   /// own `hermes`, so remove exactly that entry again. The directory is
   /// passed through the environment, never interpolated into the script.
   ///
   /// Reads and writes `HKCU\Environment\Path` raw, keeping its registry kind
   /// (REG_EXPAND_SZ by default) and unexpanded `%VAR%` entries:
   /// `[Environment]::SetEnvironmentVariable` would rewrite it as an expanded
-  /// REG_SZ. Only exactly the Ares-owned entry is dropped; empty entries and
+  /// REG_SZ. Only exactly the Odin-owned entry is dropped; empty entries and
   /// a trailing separator are left as they were.
   Future<void> _removeWindowsUserPathEntry(void Function(String) log) async {
     const script =
@@ -464,7 +464,7 @@ class HermesInstaller {
           'install libatomic), then try again.';
     }
     // Windows refuses folder links made by an ordinary user to a process
-    // carrying RedirectionGuard, which Ares inherits when a setup program
+    // carrying RedirectionGuard, which Odin inherits when a setup program
     // starts it. A copy started normally does not have it.
     if (lines.any(
       (line) =>
@@ -472,7 +472,7 @@ class HermesInstaller {
           line.contains('untrusted mount point'),
     )) {
       return '$base Windows blocked a folder link the installer needs. This '
-          'happens when Ares was opened by its setup program: close Ares, '
+          'happens when Odin was opened by its setup program: close Odin, '
           'open it again from the Start menu, then try again.';
     }
     return base;

@@ -1,4 +1,4 @@
-// Supervises the Ares-managed `hermes serve` child process.
+// Supervises the Odin-managed `hermes serve` child process.
 //
 // Start picks a free loopback port and mints a fresh 32-byte session token,
 // spawns `hermes serve` with HERMES_HOME + HERMES_DASHBOARD_SESSION_TOKEN in

@@ -5,7 +5,7 @@ import 'dart:math' as math;
 import 'package:flutter/widgets.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// Faces shipped with Ares. The chooser does not enumerate fonts installed
+/// Faces shipped with Odin. The chooser does not enumerate fonts installed
 /// elsewhere on the computer: Flutter has no portable catalogue of those.
 enum AresTypeface {
   platform,

@@ -1,8 +1,8 @@
-// POSIX (macOS and Linux) process-tree shutdown for children Ares owns.
+// POSIX (macOS and Linux) process-tree shutdown for children Odin owns.
 //
-// The installer and `hermes serve` are launchers: the process Ares started
+// The installer and `hermes serve` are launchers: the process Odin started
 // spawns Python, uv, git and the like. Signalling only the launcher leaves
-// those running. Ares never kills a process group (the launcher shares the
+// those running. Odin never kills a process group (the launcher shares the
 // app's group). Awaited shutdown snapshots PID/parent/birth identities with
 // `ps` before signalling, then revalidates them after the grace interval.
 // Immediate app-exit cleanup uses `pgrep -P` without delayed signals.

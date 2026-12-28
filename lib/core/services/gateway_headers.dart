@@ -2,7 +2,7 @@
 ///
 /// The rules mirror the Electron Desktop client (see
 /// `desktop/apps/desktop/electron/remote-ws-headers.ts`) so a connection that
-/// works against a Desktop gateway works against Ares:
+/// works against a Desktop gateway works against Odin:
 ///
 ///  - names must be RFC 7230 token characters and must not be in the
 ///    forbidden list (auth, host, content-type, etc. — those are set by the
@@ -48,7 +48,7 @@ String sanitizeHeaderValue(String value) {
 /// Names with characters outside the RFC 7230 token set are dropped; values
 /// are CR/LF-stripped and trimmed; forbidden names are dropped; duplicates
 /// collapse with the later entry winning (matching Map semantics — first wins
-/// in Desktop; Ares keeps "later wins", which is the simpler rule and a
+/// in Desktop; Odin keeps "later wins", which is the simpler rule and a
 /// defensible one).
 Map<String, String> normalizeRemoteHeaders(Map<String, dynamic> raw) {
   final out = <String, String>{};

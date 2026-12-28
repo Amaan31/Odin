@@ -55,7 +55,7 @@ class _AudioplayersCueOutput implements CompletionCueOutput {
 /// Desktop plays its completion sound on every `message.complete`
 /// (`apps/desktop/src/lib/completion-sound.ts`, called from
 /// `message-stream.ts`), keyed by session so one window plays it, and has a
-/// mute. Ares plays it while it is in front, which is exactly when it posts no
+/// mute. Odin plays it while it is in front, which is exactly when it posts no
 /// completion notification, so the two never sound together. The sound is
 /// the completion sound choice: Mail and Reminder play their tones, System
 /// default plays a short chime (an app cannot play the platform's
@@ -94,7 +94,7 @@ class CompletionCuePlayer {
     _recent.clear();
   }
 
-  /// Ares is on screen: resumed, or only covered (a notification shade) on
+  /// Odin is on screen: resumed, or only covered (a notification shade) on
   /// a phone. The same rule decides that no completion notification posts.
   static bool get appInFront {
     final state = WidgetsBinding.instance.lifecycleState;

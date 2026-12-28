@@ -84,7 +84,7 @@ class TrayController {
   final Listenable? _refreshOn;
 
   /// Whether Open goes below New chat: in menu bar mode the icon itself
-  /// opens Ares, and Open is the full window.
+  /// opens Odin, and Open is the full window.
   final bool Function()? _openLast;
 
   /// Calls on the shared shell channel that are not about the icon.

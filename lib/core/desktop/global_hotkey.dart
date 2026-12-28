@@ -41,7 +41,7 @@ enum HotkeyProblem {
   /// The system uses this chord (app switching, Spotlight, …).
   reserved,
 
-  /// The chord is one of Ares' own in-app shortcuts.
+  /// The chord is one of Odin' own in-app shortcuts.
   inAppShortcut,
 }
 

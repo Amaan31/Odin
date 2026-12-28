@@ -5,9 +5,9 @@ import 'rich_blocks.dart';
 import 'rich_transcript.dart';
 
 /// A contribution compiled into the client. Chat text and downloaded packages
-/// cannot add one of these. The only slot Ares draws is a reply card for a
+/// cannot add one of these. The only slot Odin draws is a reply card for a
 /// `::name{…}` directive; the Desktop's pane, page, composer, command and
-/// tool-player slots have no Ares surface, so they are not modelled here.
+/// tool-player slots have no Odin surface, so they are not modelled here.
 class PluginDescriptor {
   const PluginDescriptor({
     required this.id,

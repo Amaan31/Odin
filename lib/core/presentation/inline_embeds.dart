@@ -3,7 +3,7 @@
 // preview reaches out to a third party, so by default it waits behind a
 // placeholder until the reader loads it once or always allows the service.
 //
-// Ares has no WebView: nothing here runs a provider's scripts or frames.
+// Odin has no WebView: nothing here runs a provider's scripts or frames.
 // Markdown images are decoded from a capped https download, and provider
 // previews are a public thumbnail and title from a documented endpoint
 // (oEmbed, or YouTube's thumbnail URL). Tapping a preview opens the link in

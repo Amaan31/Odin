@@ -1032,7 +1032,7 @@ List<TranscriptPiece> _piecesFromProse(String text, {bool tablesOnly = false}) {
         continue;
       }
       // Provider links (YouTube, TikTok, Maps…) stay ordinary Markdown links:
-      // Ares embeds no third-party player, so there is nothing to consent to.
+      // Odin embeds no third-party player, so there is nothing to consent to.
       offset += lines[row].length + 1;
       row++;
     }

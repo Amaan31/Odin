@@ -1,6 +1,6 @@
 import 'dart:typed_data';
 
-/// Ares's own completion tones, synthesised in code. No recorded or
+/// Odin's own completion tones, synthesised in code. No recorded or
 /// third-party audio is involved.
 ///
 /// [mail] and [reminder] are also bundled as `ares_mail.wav` and

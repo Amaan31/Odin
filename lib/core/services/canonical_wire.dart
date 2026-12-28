@@ -1,4 +1,4 @@
-// The one guard between an Ares producer and a session-authority (Hermes
+// The one guard between an Odin producer and a session-authority (Hermes
 // 0.23+) gateway's closed wire contracts.
 //
 // A gateway that advertises `session_authority` in `gateway.ready` routes
@@ -8,7 +8,7 @@
 // `session.compress` answer `-32601`), and approvals and questions are
 // answered by prompt id and execution generation.
 //
-// [CanonicalWire] is Ares's counterpart of Hermes Desktop's
+// [CanonicalWire] is Odin's counterpart of Hermes Desktop's
 // `canonicalProducerFrame` / `CanonicalDesktopProtocol`
 // (apps/desktop/src/api/canonical-protocol.ts): it translates a legacy shape
 // the owner has a canonical form for and refuses the rest by name before the
@@ -57,7 +57,7 @@ const canonicalRefusalCode = 4999;
 /// `error.data.reason` of a request refused before the wire.
 const canonicalRefusalReason = 'canonical_unavailable';
 
-/// A request Ares did not send, because the session-authority gateway has no
+/// A request Odin did not send, because the session-authority gateway has no
 /// form for it. [subject] is the setting, method or option list it names.
 class CanonicalWireRefusal implements Exception {
   const CanonicalWireRefusal(this.kind, this.method, {this.subject = ''});
@@ -302,7 +302,7 @@ class CanonicalWire {
   /// `clarify.request`) and still waits on.
   bool holdsPrompt(String id) => _prompts.containsKey(id);
 
-  /// The request frame Ares hands its views for a canonical prompt, shaped
+  /// The request frame Odin hands its views for a canonical prompt, shaped
   /// like the legacy server request of the same kind so both layouts show
   /// their existing card (Desktop's `canonicalPromptParams`).
   static Map<String, dynamic> promptRequestParams(

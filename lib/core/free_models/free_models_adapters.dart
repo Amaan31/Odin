@@ -157,7 +157,7 @@ Future<({int statusCode, String body})> _boundedPublicGet(
     final request = http.Request('GET', current)
       ..followRedirects = false
       ..headers['Accept'] = 'application/json'
-      ..headers['User-Agent'] = 'Ares-FreeModelsMonitor/1.0';
+      ..headers['User-Agent'] = 'Odin-FreeModelsMonitor/1.0';
     final streamed = await client.send(request).timeout(timeout);
     if (streamed.statusCode >= 300 && streamed.statusCode < 400) {
       await streamed.stream.drain<void>();

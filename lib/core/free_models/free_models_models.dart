@@ -45,7 +45,7 @@ enum FreeModelStatus {
   noLongerFree,
 }
 
-/// Where in Ares a model is currently allocated.
+/// Where in Odin a model is currently allocated.
 enum FreeModelAllocationKind {
   mainDefault,
   fallback,
@@ -240,7 +240,7 @@ class FreeModelEntry {
   }
 }
 
-/// One active allocation inside Ares referencing a `(provider, model)` pair.
+/// One active allocation inside Odin referencing a `(provider, model)` pair.
 @immutable
 class FreeModelAssignment {
   const FreeModelAssignment({

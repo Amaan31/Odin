@@ -877,7 +877,7 @@ class BotCreateDraft {
   /// created (cloned or none).
   final List<FallbackEntry> fallbacks;
 
-  /// The god picked for the agent (Ares's avatar), or null to leave it to
+  /// The god picked for the agent (Odin's avatar), or null to leave it to
   /// the default its title and name give it.
   final PantheonLook? pantheon;
 
@@ -1710,7 +1710,7 @@ class _BotCreateFormState extends State<BotCreateForm> {
       provider: _provider.text.trim(),
       model: _model.text.trim(),
       look: {
-        // Ares draws the god; this is the face other Hermes apps fall back
+        // Odin draws the god; this is the face other Hermes apps fall back
         // to, left at the name's own shape and colour.
         'shape': botDefaultShape(identity.slug),
         'imageKind': _image != null ? 'photo' : 'shape',

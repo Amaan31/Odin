@@ -15,7 +15,7 @@ import 'turn_notification_service.dart';
 final ValueNotifier<bool> androidAutoNotificationsEnabled = ValueNotifier(true);
 
 /// How a finished reply may be announced when the phone itself would not
-/// alert (Ares on screen, a stopped turn, or server push owning the phone).
+/// alert (Odin on screen, a stopped turn, or server push owning the phone).
 typedef ReplyAlertRoute = ({String? skip, String? carOnlyElse});
 
 /// Android Auto conversation notifications: availability, the user switch,
@@ -25,7 +25,7 @@ abstract final class AndroidAutoNotifications {
 
   /// Skip reasons recorded in "Recent notifications" (already localised by
   /// [TurnNotificationService.localizedAttemptDetail]).
-  static const onScreen = 'Ares was on screen';
+  static const onScreen = 'Odin was on screen';
   static const stopped = 'the turn was stopped';
   static const serverPush = 'server push delivers replies';
 

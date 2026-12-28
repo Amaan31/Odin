@@ -27,7 +27,7 @@ extension TailnetAppLocalizations on AppLocalizations {
   String get tailnet_forget => 'Forget node';
   String get tailnet_forget_title => 'Forget this Tailscale node?';
   String get tailnet_forget_body =>
-      'Ares will log the node out, close its proxy, disable this connection’s opt-in, and erase the saved auth key. Reusable node state cannot be restored after a successful logout.';
+      'Odin will log the node out, close its proxy, disable this connection’s opt-in, and erase the saved auth key. Reusable node state cannot be restored after a successful logout.';
   String get tailnet_forget_confirm => 'Forget node';
   String get tailnet_cancel => 'Cancel';
   String get tailnet_acl_guidance =>

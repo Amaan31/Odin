@@ -75,7 +75,7 @@ class ProviderOAuthReturn {
   const ProviderOAuthReturn(this.sessionId, this.uri);
 }
 
-/// Recognizes only the dedicated Ares OAuth route. The value stays in memory just long
+/// Recognizes only the dedicated Odin OAuth route. The value stays in memory just long
 /// enough for the matching screen to submit it to Hermes; it is never logged or persisted.
 ProviderOAuthReturn? parseProviderOAuthReturn(String? raw) {
   if (raw == null || raw.isEmpty || raw.length > 16384 || raw.trim() != raw) {

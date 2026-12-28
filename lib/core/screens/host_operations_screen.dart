@@ -6,7 +6,7 @@ import '../services/remote_workspace.dart';
 import 'managed_server_installer_screen.dart';
 
 /// Remote-host logs, health, maintenance, Curator and update. This is not the
-/// Ares client update check and it does not operate this device.
+/// Odin client update check and it does not operate this device.
 class HostOperationsScreen extends StatefulWidget {
   const HostOperationsScreen({
     super.key,

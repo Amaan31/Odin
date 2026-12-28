@@ -1,16 +1,16 @@
-// Ares's own local-model catalogue for the Hermes it manages on this computer.
+// Odin's own local-model catalogue for the Hermes it manages on this computer.
 //
 // Hermes attaches a model's vision projector, drafter and tuned sampling only
 // to entries of its built-in catalogue, and refreshes that catalogue from
-// GitHub, so Ares cannot add models from outside. Instead Ares appends a small
+// GitHub, so Odin cannot add models from outside. Instead Odin appends a small
 // block to its private copy of `hermes_cli/local_runtime/catalog.py`. The
-// block reads the file named by `ARES_LOCAL_CATALOG`, which Ares sets only for
+// block reads the file named by `ARES_LOCAL_CATALOG`, which Odin sets only for
 // the `hermes serve` it starts. The block goes back in after every install or
 // update and comes out before the Hermes installer runs, so the installer
 // never finds local changes in its checkout.
 //
 // It is tied to Hermes's code: when the names it hooks are missing (a Hermes
-// rewrite), Ares leaves the file alone and Hermes shows its own catalogue.
+// rewrite), Odin leaves the file alone and Hermes shows its own catalogue.
 import 'dart:io';
 
 import 'package:flutter/services.dart' show rootBundle;
@@ -23,7 +23,7 @@ enum AresCatalogPatchState {
   /// The block is in `catalog.py` and the catalogue file is written.
   applied,
 
-  /// `catalog.py` is not where Ares expects it (Hermes not installed yet).
+  /// `catalog.py` is not where Odin expects it (Hermes not installed yet).
   missing,
 
   /// `catalog.py` no longer has the names the block hooks; left unpatched.
@@ -65,7 +65,7 @@ class AresLocalCatalog {
   static String catalogFile(DesktopHermesPaths paths) =>
       paths.join(paths.homeDir, 'ares-local-catalog.json');
 
-  /// [source] without Ares's block and the one blank line [apply] puts
+  /// [source] without Odin's block and the one blank line [apply] puts
   /// before it, so the file is byte for byte what the installer checked out.
   static String strip(String source) {
     final start = source.indexOf(begin);

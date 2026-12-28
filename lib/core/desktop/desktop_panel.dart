@@ -27,7 +27,7 @@ void drawWhileHidden() {
 /// Waits until the display clock is running, before a visible window changes
 /// size. macOS holds the app until Flutter draws the new size, and an idle
 /// Flutter stops its clock, which cannot start again inside that wait: the
-/// resize then freezes Ares for a second. The first frame after a pause does
+/// resize then freezes Odin for a second. The first frame after a pause does
 /// not need the clock; the ones after it do, so they prove that it runs.
 Future<void> settleDisplayClock() async {
   if (defaultTargetPlatform != TargetPlatform.macOS) return;
@@ -83,7 +83,7 @@ class DesktopPanelController extends ChangeNotifier
   final MethodChannel _channel;
   final Future<void> Function() _settle;
 
-  /// How long the icon may be missing (a tray that starts after Ares) before
+  /// How long the icon may be missing (a tray that starts after Odin) before
   /// the ordinary window comes back.
   final Duration trayGrace;
 
@@ -113,7 +113,7 @@ class DesktopPanelController extends ChangeNotifier
   /// The box is on screen. Meaningful only while [isPanel].
   bool get visible => _visible;
 
-  /// Ares cannot be seen because the box is closed. The app lifecycle does
+  /// Odin cannot be seen because the box is closed. The app lifecycle does
   /// not say so: with a menu-bar icon macOS keeps reporting a visible app.
   bool get hidden => isPanel && !_visible;
 
@@ -160,7 +160,7 @@ class DesktopPanelController extends ChangeNotifier
   }
 
   /// The setting was turned on: fold the window into the box and show it by
-  /// the icon, so it is clear where Ares went.
+  /// the icon, so it is clear where Odin went.
   Future<void> _enter() async {
     _setMode(DesktopPanelMode.panel);
     if (await _sync()) {

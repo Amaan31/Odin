@@ -1,4 +1,4 @@
-// Desktop implementation of [LocalRuntimePlatform]: Ares manages an official
+// Desktop implementation of [LocalRuntimePlatform]: Odin manages an official
 // Hermes install of its own and runs `hermes serve` on private loopback.
 //
 // Selected automatically on macOS/Windows/Linux when the desktop runtime is
@@ -242,7 +242,7 @@ class DesktopLocalRuntimePlatform extends ChangeNotifier
   final HermesProcessRunner _run;
   final AresLocalCatalog _localCatalog;
 
-  /// Registers for app-exit so `hermes serve` stops when Ares quits.
+  /// Registers for app-exit so `hermes serve` stops when Odin quits.
   final bool observeAppLifecycle;
 
   DesktopHermesPaths? _paths;
@@ -413,7 +413,7 @@ class DesktopLocalRuntimePlatform extends ChangeNotifier
     // installer's, so the log shows why the slow path ran.
     if (existing == null) _installLog.clear();
     // The installer stashes local changes in its checkout: hand it a clean
-    // one. startRuntime puts Ares's catalogue back.
+    // one. startRuntime puts Odin's catalogue back.
     try {
       await _localCatalog.remove(_paths!);
     } catch (_) {}
@@ -604,7 +604,7 @@ class DesktopLocalRuntimePlatform extends ChangeNotifier
     final paths = _paths!;
     await Directory(paths.homeDir).create(recursive: true);
     final environment = _installer!.childEnvironment();
-    // Ares's model list, with drafters and settings; Hermes's own when the
+    // Odin's model list, with drafters and settings; Hermes's own when the
     // installed Hermes no longer has what the patch hooks.
     try {
       if (await _localCatalog.apply(paths) == AresCatalogPatchState.applied) {
@@ -724,9 +724,9 @@ class DesktopLocalRuntimePlatform extends ChangeNotifier
     } catch (_) {}
   }
 
-  /// A `hermes serve` left behind by a crashed Ares is stopped on the next
+  /// A `hermes serve` left behind by a crashed Odin is stopped on the next
   /// launch, but only when its command line proves it is ours (it runs from
-  /// the Ares-owned agent directory). Never touches a user's own Hermes.
+  /// the Odin-owned agent directory). Never touches a user's own Hermes.
   Future<void> _cleanupStaleServe(DesktopHermesPaths paths) async {
     final file = File(paths.pidFile);
     try {

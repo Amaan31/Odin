@@ -87,7 +87,7 @@ class ConnectorPushState {
     shown,
   );
 
-  /// Server push owns reply alerts for this connection; Ares's own reply
+  /// Server push owns reply alerts for this connection; Odin's own reply
   /// notifications stand down so the user does not get two.
   bool deliversRepliesFor(String connectionId) =>
       paired && this.connectionId == connectionId;
@@ -100,7 +100,7 @@ class ConnectorPairingException implements Exception {
   String toString() => message;
 }
 
-/// Pairs this phone with Nous's hermes-mobile-app-connector through the Ares
+/// Pairs this phone with Nous's hermes-mobile-app-connector through the Odin
 /// push relay (server/ares-push-relay). Pairing order matters:
 ///   1. relay /status: running + VAPID public key
 ///   2. UnifiedPush endpoint for the relay's VAPID key (native)
@@ -189,7 +189,7 @@ class ConnectorPush {
     if (res.statusCode == 404) {
       throw ConnectorPairingException(
         endpoint.startsWith('plugins/$relayPlugin')
-            ? 'The Ares push relay is not installed on the server '
+            ? 'The Odin push relay is not installed on the server '
                   '(server/ares-push-relay/install.sh).'
             : 'hermes-mobile-app-connector is not installed on the server.',
       );
@@ -231,7 +231,7 @@ class ConnectorPush {
     final relay = await _json(dashboard, 'GET', 'plugins/$relayPlugin/status');
     if (relay['relay_running'] != true) {
       throw ConnectorPairingException(
-        'The Ares push relay service is not running on the server.',
+        'The Odin push relay service is not running on the server.',
       );
     }
     final vapid = relay['vapid_public_key'] as String?;
@@ -302,7 +302,7 @@ class ConnectorPush {
         'endpoint': latest.endpoint,
         'p256dh': latest.p256dh,
         'auth': latest.auth,
-        'name': 'Ares',
+        'name': 'Odin',
       },
     );
     return refresh();

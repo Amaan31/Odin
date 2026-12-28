@@ -14,7 +14,7 @@ import '../services/server_profile_switcher.dart';
 import 'free_models_adapters.dart';
 import 'free_models_models.dart';
 
-/// Result of enumerating configured providers and authoritative Ares model
+/// Result of enumerating configured providers and authoritative Odin model
 /// allocations for one [SavedConnection] and profile.
 @immutable
 class FreeModelsInventorySnapshot {
@@ -46,7 +46,7 @@ Future<List<BotRosterProfile>> readBotsFromWorkspace(
   }
 }
 
-/// Reads configured providers and authoritative Ares allocations across:
+/// Reads configured providers and authoritative Odin allocations across:
 /// - main / default model route (`getModelInfo`)
 /// - fallback chain (`getFallbackConfig`)
 /// - auxiliary slots (`getAuxiliaryModels`)

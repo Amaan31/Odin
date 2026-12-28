@@ -412,7 +412,7 @@ class GatewayWakeTransport {
 
   /// Whether the socket's gateway is a 0.23+ session authority
   /// (`gateway.ready` advertised `session_authority`), whose closed
-  /// `config.set` contract decides which settings Ares may change.
+  /// `config.set` contract decides which settings Odin may change.
   bool get sessionAuthority => _sessionAuthority?.call() ?? false;
 
   Future<Map<String, dynamic>> call(

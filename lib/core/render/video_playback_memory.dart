@@ -3,7 +3,7 @@
 /// The Desktop's transcript-video.tsx remembers the position per source
 /// (`rememberVideoPosition`, process memory, 24 sources) and the playback
 /// rate (`$videoPlaybackSpeed`) so a player that opens again continues
-/// where it was. Ares keys both by the chat the video belongs to
+/// where it was. Odin keys both by the chat the video belongs to
 /// ([RenderScope.chatKey]: connection, gateway profile and stored chat), so
 /// the same file name in another chat or on another gateway starts fresh.
 library;

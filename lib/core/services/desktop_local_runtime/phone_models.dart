@@ -20,7 +20,7 @@ class PhoneLocalModel {
     this.catalogId,
   });
 
-  /// Ares's catalogue entry that downloads this model with its drafter and
+  /// Odin's catalogue entry that downloads this model with its drafter and
   /// vision projector. Its row in Small models is that catalogue row.
   final String? catalogId;
 
