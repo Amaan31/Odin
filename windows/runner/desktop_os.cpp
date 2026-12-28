@@ -512,8 +512,13 @@ bool DesktopOs::SetPanel(const EncodableMap& args) {
     const DWORD corners = entering ? 2u : 0u;
     ::DwmSetWindowAttribute(window_, kCornerPreference, &corners, sizeof(corners));
     const bool above = entering || (ex_style_ & WS_EX_TOPMOST) != 0;
-    ::SetWindowPos(window_, above ? HWND_TOPMOST : HWND_NOTOPMOST, 0, 0, 0, 0,
-                   SWP_FRAMECHANGED | SWP_NOMOVE | SWP_NOSIZE | SWP_NOACTIVATE);
+    // The frame and the size change together: a title bar put around the
+    // message box first would squeeze Flutter into what is left for a frame.
+    const RECT& normal = normal_.rcNormalPosition;
+    ::SetWindowPos(window_, above ? HWND_TOPMOST : HWND_NOTOPMOST, 0, 0,
+                   normal.right - normal.left, normal.bottom - normal.top,
+                   SWP_FRAMECHANGED | SWP_NOMOVE | SWP_NOACTIVATE |
+                       (leaving ? 0u : SWP_NOSIZE));
     if (leaving) {
       restore_pending_ = true;
       WINDOWPLACEMENT hidden = normal_;
