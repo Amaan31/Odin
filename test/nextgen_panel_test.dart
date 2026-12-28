@@ -89,9 +89,17 @@ class _Gateway extends NextGenGateway {
   @override
   void start() {}
 
+  NgConnectionState shown = const NgConnectionState(
+    NgConnectionPhase.connected,
+  );
+
   @override
-  NgConnectionState get state =>
-      const NgConnectionState(NgConnectionPhase.connected);
+  NgConnectionState get state => shown;
+
+  void show(NgConnectionState next) {
+    shown = next;
+    notifyListeners();
+  }
 
   @override
   Future<Map<String, dynamic>> call(
@@ -271,6 +279,30 @@ void main() {
     );
     await _frames(tester);
     expect(shell.height, DesktopPanelController.chatHeight);
+    await close(tester);
+  }, variant: _mac);
+
+  testWidgets('an unreachable server does not resize it with every retry', (
+    tester,
+  ) async {
+    await pump(tester);
+    await shell.userOpens();
+    await fit(tester);
+    final gateway = view(tester).chat.gateway as _Gateway;
+    gateway.show(const NgConnectionState(NgConnectionPhase.connecting));
+    await fit(tester);
+    final waiting = shell.height;
+    const reason =
+        'ClientException with SocketException: The remote computer refused '
+        'the network connection (OS Error: The remote computer refused the '
+        'network connection, errno = 1225), address = 127.0.0.1, port = 18777';
+    gateway.show(
+      const NgConnectionState(NgConnectionPhase.reconnecting, reason: reason),
+    );
+    await fit(tester);
+    expect(shell.height, waiting);
+    expect(find.byTooltip('Reconnecting… $reason'), findsOneWidget);
+    expect(tester.takeException(), isNull);
     await close(tester);
   }, variant: _mac);
 

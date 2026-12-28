@@ -4529,6 +4529,12 @@ class _NgChatViewState extends State<NgChatView>
     final state = gateway.state;
     final expired = state.phase == NgConnectionPhase.sessionExpired;
     final failed = state.phase == NgConnectionPhase.failed;
+    final message = expired
+        ? ngL.ng_your_sign_in_expired
+        : state.reason == null
+        ? state.label
+        : ngL.ng_rel_chat_connection_reason(state.label, state.reason!);
+    final style = NgType.bodySmall.copyWith(color: c.text);
     return Container(
       width: double.infinity,
       color: (expired || failed ? c.dangerSoft : c.warningSoft),
@@ -4536,17 +4542,19 @@ class _NgChatViewState extends State<NgChatView>
       child: Row(
         children: [
           Expanded(
-            child: Text(
-              expired
-                  ? ngL.ng_your_sign_in_expired
-                  : state.reason == null
-                  ? state.label
-                  : ngL.ng_rel_chat_connection_reason(
-                      state.label,
-                      state.reason!,
+            // The message box is as tall as what it shows: a reason that wraps
+            // would resize it with every retry.
+            child: widget.panel == null
+                ? Text(message, style: style)
+                : Tooltip(
+                    message: message,
+                    child: Text(
+                      message,
+                      style: style,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
                     ),
-              style: NgType.bodySmall.copyWith(color: c.text),
-            ),
+                  ),
           ),
           if (expired)
             TextButton(
