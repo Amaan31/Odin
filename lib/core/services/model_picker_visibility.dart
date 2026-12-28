@@ -16,7 +16,7 @@
 // ([DashboardClient.confirmsExplicitModelOptions]). Otherwise Automatic keeps
 // only rows that are configured by their own flags (custom endpoints, the
 // current provider, managed local models and the opt-in MoA row), the same
-// rule Ares used before `explicit_only` existed.
+// rule Odin used before `explicit_only` existed.
 import 'dart:async';
 import 'dart:convert';
 
@@ -498,7 +498,7 @@ class ModelPickerFilterResult {
 ///
 /// - Automatic shows [automaticallyConfigured] providers. When there is no
 ///   such signal (a legacy answer with no flags), or it would leave nothing
-///   to pick, it shows everything, as Ares always has.
+///   to pick, it shows everything, as Odin always has.
 /// - Show and Hide replace Automatic for that provider; a hidden model is
 ///   hidden whatever its provider's setting.
 /// - [pinned] (the model the chat is on) always stays visible, so a hidden

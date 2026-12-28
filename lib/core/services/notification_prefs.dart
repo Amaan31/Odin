@@ -36,7 +36,7 @@ class NotificationPrefs {
   final WindowsCompletionSound completionSound;
   final bool shareWindowActivity;
 
-  /// Silences the completion sound Ares plays in the app while it is in
+  /// Silences the completion sound Odin plays in the app while it is in
   /// front (Desktop's "Mute interface sounds"). Notifications keep theirs.
   final bool muteAppSounds;
 

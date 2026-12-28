@@ -827,7 +827,7 @@ class LocalRuntimeController extends ChangeNotifier {
 
   /// Foreground/Retry check for the bound on-device account. Re-reads the
   /// native runtime state (Android may have stopped or frozen the worker while
-  /// Ares was in the background) and, only when it still claims this exact
+  /// Odin was in the background) and, only when it still claims this exact
   /// endpoint, probes private-loopback readiness with the account's own
   /// credential. Never starts, stops or downloads anything.
   Future<bool> verifyLiveEndpoint(SavedConnection connection) async {

@@ -41,7 +41,7 @@ class BoosterHostStatus {
   /// The installed copy is exactly the one this app carries.
   final bool current;
 
-  /// Installed by Ares (false: a copy someone put there by hand).
+  /// Installed by Odin (false: a copy someone put there by hand).
   final bool? managed;
   final bool? enabled;
 

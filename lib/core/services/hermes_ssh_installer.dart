@@ -10,7 +10,7 @@
 //   install  -> the official installer (https://hermesagent.com/install.sh),
 //               unattended, with the background service
 //   password -> `hermes webapp password --username ares --password-stdin`;
-//               the password Ares generated travels on stdin, never argv
+//               the password Odin generated travels on stdin, never argv
 //   expose   -> `hermes webapp --host 0.0.0.0` so this phone can reach it,
 //               then waits for /api/status on the computer itself. A Hermes
 //               with no webapp (legacy, unauthenticated dashboard only) is
@@ -321,7 +321,7 @@ class HermesSshInstaller {
           bytes,
         );
         // An existing Hermes is never changed: no new sign-in, no restart.
-        // Ares connects to whichever port it already answers on; if it is
+        // Odin connects to whichever port it already answers on; if it is
         // not reachable from the network, the user decides what to change.
         if (inspected.reason == 'present') {
           final port = inspected.port;
@@ -463,10 +463,10 @@ case "$op" in
     script=$(mktemp "${TMPDIR:-/tmp}/hermes-install.XXXXXX") || receipt failed no_temp
     trap 'rm -f "$script"' EXIT HUP INT TERM
     start=$(wc -l < "$log" | tr -d ' ')
-    echo "== $(date) Ares: downloading install.sh" >>"$log"
+    echo "== $(date) Odin: downloading install.sh" >>"$log"
     curl -fsSL --connect-timeout 15 -m 300 https://hermesagent.com/install.sh -o "$script" >>"$log" 2>&1 \
       || receipt failed download_failed
-    echo "== $(date) Ares: running install.sh" >>"$log"
+    echo "== $(date) Odin: running install.sh" >>"$log"
     if ! bash "$script" --non-interactive --install-gateway-service --skip-browser </dev/null >>"$log" 2>&1; then
       # The installer names a missing system package (e.g. libatomic1) when
       # a bundled tool cannot load; report that, from this run's fatal lines.
@@ -486,15 +486,15 @@ case "$op" in
     read_version "$h"
     if "$h" webapp --help >/dev/null 2>&1; then
       port=9120
-      echo "== $(date) Ares: hermes webapp --host 0.0.0.0" >>"$log"
+      echo "== $(date) Odin: hermes webapp --host 0.0.0.0" >>"$log"
       "$h" webapp --host 0.0.0.0 --no-open </dev/null >>"$log" 2>&1 || receipt failed webapp_failed
       "$h" gateway restart --detach </dev/null >>"$log" 2>&1 \
-        || echo "== Ares: gateway restart did not confirm" >>"$log"
+        || echo "== Odin: gateway restart did not confirm" >>"$log"
     else
       # A Hermes without the webapp only has the legacy dashboard, which has
       # no sign-in; opening it on 0.0.0.0 would hand the computer to anyone
       # on the network. Refuse and let the owner update Hermes instead.
-      echo "== $(date) Ares: no hermes webapp; refusing to expose the legacy dashboard" >>"$log"
+      echo "== $(date) Odin: no hermes webapp; refusing to expose the legacy dashboard" >>"$log"
       receipt refused webapp_unavailable
     fi
     tries=0

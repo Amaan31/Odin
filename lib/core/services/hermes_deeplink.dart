@@ -3,7 +3,7 @@
 /// The rules mirror the Electron Desktop client
 /// (`desktop/apps/desktop/src/lib/deeplink-routes.ts` and
 /// `hermes-open-target.ts`) so a URL that is accepted by Desktop is accepted by
-/// Ares. This is deliberately narrow:
+/// Odin. This is deliberately narrow:
 ///
 ///  - only documented routes are recognized; anything else is ignored;
 ///  - ids are schema-validated, never echoed as executable input;

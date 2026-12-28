@@ -3066,7 +3066,7 @@ class NormalGatewayChatOwner {
                 conversation: conversation,
                 carOnlyElse: carOnly ? AndroidAutoNotifications.onScreen : null,
               )) {
-            // Car-only: no phone-shade fallback while Ares is on screen.
+            // Car-only: no phone-shade fallback while Odin is on screen.
             if (carOnly) return;
             await _session.notifications.showKind(
               origin: _session.connection,

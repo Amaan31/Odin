@@ -7,11 +7,11 @@ import '../parked_automotive.dart';
 import '../play_build.dart';
 
 /// Phone use: Hermes (on this device OR a remote server) runs `phone_*` tools on
-/// this phone through Ares. This file is the Dart side of the native
+/// this phone through Odin. This file is the Dart side of the native
 /// `com.hermesagent.ares/phone_use` channel (Kotlin `PhoneUseHostApi`), plus
 /// the pure policy shared by the settings page and the request broker.
 ///
-/// The native engine re-checks every toggle and blocks Ares itself, password
+/// The native engine re-checks every toggle and blocks Odin itself, password
 /// fields and protected system apps on its own; nothing here can widen that.
 const String phoneUseChannelName = 'com.hermesagent.ares/phone_use';
 
@@ -407,7 +407,7 @@ class PhoneUsePlatform {
       return const {
         'ok': false,
         'error': 'phone_use_unsupported',
-        'message': 'Phone use is not available on this device or Ares build.',
+        'message': 'Phone use is not available on this device or Odin build.',
       };
     }
     try {
@@ -422,7 +422,7 @@ class PhoneUsePlatform {
       return const {
         'ok': false,
         'error': 'phone_bad_answer',
-        'message': 'Ares returned no result.',
+        'message': 'Odin returned no result.',
       };
     } on TimeoutException {
       return const {
@@ -434,7 +434,7 @@ class PhoneUsePlatform {
       return const {
         'ok': false,
         'error': 'phone_use_unsupported',
-        'message': 'Phone use is not available in this Ares build.',
+        'message': 'Phone use is not available in this Odin build.',
       };
     } on PlatformException catch (e) {
       return {

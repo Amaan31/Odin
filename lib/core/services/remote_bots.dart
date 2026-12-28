@@ -175,8 +175,8 @@ final class BotRosterProfile {
   /// `ui_meta_revisions` (no compare-and-set: a plain write).
   final int? lookRevision;
 
-  /// Ares's own per-agent record, `ui_meta['ares']`: the Pantheon avatar
-  /// (`avatar: pantheon:<god>`, `tone`) and the hash of the picture Ares
+  /// Odin's own per-agent record, `ui_meta['ares']`: the Pantheon avatar
+  /// (`avatar: pantheon:<god>`, `tone`) and the hash of the picture Odin
   /// published for other apps (`asset_sha`). Desktop's record is untouched.
   final Map<String, dynamic> aresMeta;
 
@@ -234,7 +234,7 @@ final class BotRosterProfile {
     lastActive: lastActive,
   );
 
-  /// This row with [next] as its Ares record (shown before the next roster
+  /// This row with [next] as its Odin record (shown before the next roster
   /// read confirms it).
   BotRosterProfile withAresMeta(Map<String, dynamic> next) => BotRosterProfile(
     name: name,
@@ -382,7 +382,7 @@ String botDesktopDisplayName(BotRosterProfile bot) {
 /// without a leading `@`, matches a row by the title it shows (and Desktop's
 /// spelling of it), its profile id, its @handle, its description and the
 /// preview of its latest activity. The row's subtitle (model and provider)
-/// and its last session's preview, which Ares shows, count too. Search
+/// and its last session's preview, which Odin shows, count too. Search
 /// narrows the roster; it never re-ranks it.
 List<BotRosterProfile> filterBotRoster(
   Iterable<BotRosterProfile> roster,
@@ -2325,7 +2325,7 @@ extension WorkspaceBots on WorkspaceTarget {
     return BotLookSave.failed;
   }
 
-  /// Writes [patch] over the agent's Ares record (`ui_meta['ares']`), with
+  /// Writes [patch] over the agent's Odin record (`ui_meta['ares']`), with
   /// the same re-read and compare-and-set loop as [botSaveLook]. Only that
   /// key is sent, so Desktop's record is never touched.
   Future<BotLookSave> botSaveAresMeta(

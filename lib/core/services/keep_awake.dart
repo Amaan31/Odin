@@ -27,7 +27,7 @@ import 'system_sleep_gate.dart';
 /// Broadcasts whenever [KeepAwakePolicyStore.write] updates the saved policy.
 final ValueNotifier<int> keepAwakePolicyChanges = ValueNotifier<int>(0);
 
-/// How long the computer is kept awake while Ares is working.
+/// How long the computer is kept awake while Odin is working.
 enum KeepAwakeMode {
   /// Never keep the computer awake.
   off,
@@ -35,7 +35,7 @@ enum KeepAwakeMode {
   /// Keep awake only during an active turn (a turn in progress).
   whileWorking,
 
-  /// Keep awake for as long as Ares is running.
+  /// Keep awake for as long as Odin is running.
   always,
 }
 
