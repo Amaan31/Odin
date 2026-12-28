@@ -937,7 +937,7 @@ abstract class AppLocalizations {
   /// No description provided for @setup_interface_classic_description.
   ///
   /// In en, this message translates to:
-  /// **'The original Ares workspace, with full connection controls and every Classic setting.'**
+  /// **'The original Odin workspace, with full connection controls and every Classic setting.'**
   String get setup_interface_classic_description;
 
   /// No description provided for @setup_interface_nextgen_description.
@@ -3121,13 +3121,13 @@ abstract class AppLocalizations {
   /// No description provided for @hermes_agent.
   ///
   /// In en, this message translates to:
-  /// **'Ares - formerly Hermes Android'**
+  /// **'Odin'**
   String get hermes_agent;
 
   /// No description provided for @hermes_agent_for_android.
   ///
   /// In en, this message translates to:
-  /// **'Ares - formerly Hermes Android'**
+  /// **'Odin'**
   String get hermes_agent_for_android;
 
   /// No description provided for @hermes_could_not_accept_the_answer_please_try_again.
@@ -3163,7 +3163,7 @@ abstract class AppLocalizations {
   /// No description provided for @hermes_keeps_android_accessibility_text_scaling_active.
   ///
   /// In en, this message translates to:
-  /// **'Ares keeps Android accessibility text scaling active.'**
+  /// **'Odin keeps Android accessibility text scaling active.'**
   String get hermes_keeps_android_accessibility_text_scaling_active;
 
   /// No description provided for @hermes_needs_your_input.
@@ -3859,13 +3859,13 @@ abstract class AppLocalizations {
   /// No description provided for @windows_notifications_blocked.
   ///
   /// In en, this message translates to:
-  /// **'Notifications are unavailable. Use the installed Ares app and check Settings → System → Notifications in Windows.'**
+  /// **'Notifications are unavailable. Use the installed Odin app and check Settings → System → Notifications in Windows.'**
   String get windows_notifications_blocked;
 
   /// No description provided for @windows_notification_diagnostics.
   ///
   /// In en, this message translates to:
-  /// **'What Ares submitted to Windows'**
+  /// **'What Odin submitted to Windows'**
   String get windows_notification_diagnostics;
 
   /// No description provided for @chat_activity_share.
@@ -3937,7 +3937,7 @@ abstract class AppLocalizations {
   /// No description provided for @app_sounds_mute_hint.
   ///
   /// In en, this message translates to:
-  /// **'Stops the completion sound Ares plays while it is open. Notifications keep their own sound.'**
+  /// **'Stops the completion sound Odin plays while it is open. Notifications keep their own sound.'**
   String get app_sounds_mute_hint;
 
   /// No description provided for @notifications_permission_denied.
@@ -6207,7 +6207,7 @@ abstract class AppLocalizations {
   /// No description provided for @tailnet_forget_body.
   ///
   /// In en, this message translates to:
-  /// **'Ares will log the node out, close its proxy, disable this connection’s opt-in, and erase the saved auth key. Reusable node state cannot be restored after a successful logout.'**
+  /// **'Odin will log the node out, close its proxy, disable this connection’s opt-in, and erase the saved auth key. Reusable node state cannot be restored after a successful logout.'**
   String get tailnet_forget_body;
 
   /// No description provided for @tailnet_forget_confirm.
@@ -6903,7 +6903,7 @@ abstract class AppLocalizations {
   /// No description provided for @provider_oauth_browser_instruction.
   ///
   /// In en, this message translates to:
-  /// **'Authorize {provider} in the browser. If Ares does not reopen automatically, copy the full redirect URL or authorization code and paste it below.'**
+  /// **'Authorize {provider} in the browser. If Odin does not reopen automatically, copy the full redirect URL or authorization code and paste it below.'**
   String provider_oauth_browser_instruction(String provider);
 
   /// No description provided for @provider_oauth_anthropic_instruction.
@@ -8109,7 +8109,7 @@ abstract class AppLocalizations {
   /// Connection check: the connection uses embedded Tailscale but the in-app node is not running, so nothing was sent over the normal network.
   ///
   /// In en, this message translates to:
-  /// **'Embedded Tailscale isn\'t running for this connection, so Ares didn\'t try the normal network. Start it again from Settings → Connections.'**
+  /// **'Embedded Tailscale isn\'t running for this connection, so Odin didn\'t try the normal network. Start it again from Settings → Connections.'**
   String get ng_misc_tailnet_not_running;
 
   /// No description provided for @ng_not_checked_yet.
@@ -9141,7 +9141,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_welcome_to_hermes.
   ///
   /// In en, this message translates to:
-  /// **'Welcome to Ares'**
+  /// **'Welcome to Odin'**
   String get ng_welcome_to_hermes;
 
   /// No description provided for @ng_add_a_gateway.
@@ -9795,7 +9795,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_bubbles_subtitle.
   ///
   /// In en, this message translates to:
-  /// **'Show floating bubbles for pinned agents when Ares is minimised. Tap a bubble to open a quick chat over other apps.'**
+  /// **'Show floating bubbles for pinned agents when Odin is minimised. Tap a bubble to open a quick chat over other apps.'**
   String get ng_bubbles_subtitle;
 
   /// No description provided for @ng_bubbles_none_pinned.
@@ -9813,7 +9813,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_bubbles_android_allowed.
   ///
   /// In en, this message translates to:
-  /// **'Android Bubbles are allowed for Ares.'**
+  /// **'Android Bubbles are allowed for Odin.'**
   String get ng_bubbles_android_allowed;
 
   /// No description provided for @ng_bubbles_android_allow.
@@ -9843,7 +9843,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_bubbles_open_in_ares.
   ///
   /// In en, this message translates to:
-  /// **'Open in Ares'**
+  /// **'Open in Odin'**
   String get ng_bubbles_open_in_ares;
 
   /// No description provided for @ng_bubbles_collapse.
@@ -11283,7 +11283,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_notifications_hint.
   ///
   /// In en, this message translates to:
-  /// **'Replies and requests while Ares is in the background'**
+  /// **'Replies and requests while Odin is in the background'**
   String get ng_notifications_hint;
 
   /// No description provided for @ng_notify_replies.
@@ -11325,13 +11325,13 @@ abstract class AppLocalizations {
   /// Settings > Background work: row that opens the server push setup under Notifications.
   ///
   /// In en, this message translates to:
-  /// **'Notifications when Ares is closed'**
+  /// **'Notifications when Odin is closed'**
   String get ng_misc_push_shortcut_title;
 
   /// Settings > Background work: explains that the keep-alive switch only covers a reply in progress and that push setup lives under Notifications.
   ///
   /// In en, this message translates to:
-  /// **'The switch above only keeps a reply you started running. To be notified after Ares is closed, set up server push under Notifications.'**
+  /// **'The switch above only keeps a reply you started running. To be notified after Odin is closed, set up server push under Notifications.'**
   String get ng_misc_push_shortcut_hint;
 
   /// No description provided for @ng_battery_settings.
@@ -11343,7 +11343,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_battery_settings_hint.
   ///
   /// In en, this message translates to:
-  /// **'Let Ares run in the background so notifications arrive on time'**
+  /// **'Let Odin run in the background so notifications arrive on time'**
   String get ng_battery_settings_hint;
 
   /// No description provided for @ng_send_test_notification.
@@ -11355,7 +11355,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_test_notification_title.
   ///
   /// In en, this message translates to:
-  /// **'Ares notifications work'**
+  /// **'Odin notifications work'**
   String get ng_test_notification_title;
 
   /// No description provided for @ng_test_notification_body.
@@ -11379,7 +11379,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_notifications_off_hint.
   ///
   /// In en, this message translates to:
-  /// **'Notifications are off, so nothing is posted while Ares is in the background.'**
+  /// **'Notifications are off, so nothing is posted while Odin is in the background.'**
   String get ng_notifications_off_hint;
 
   /// No description provided for @ng_insights_building.
@@ -11475,7 +11475,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_recent_notifications_hint.
   ///
   /// In en, this message translates to:
-  /// **'What Ares tried to post and whether Android showed it'**
+  /// **'What Odin tried to post and whether Android showed it'**
   String get ng_recent_notifications_hint;
 
   /// No description provided for @ng_recent_notifications_empty.
@@ -12363,7 +12363,7 @@ abstract class AppLocalizations {
   /// No description provided for @appearance_tour_fonts_body.
   ///
   /// In en, this message translates to:
-  /// **'Chat prose and terminal code use separate faces shipped with Ares.'**
+  /// **'Chat prose and terminal code use separate faces shipped with Odin.'**
   String get appearance_tour_fonts_body;
 
   /// No description provided for @appearance_tour_direction_title.
@@ -12789,7 +12789,7 @@ abstract class AppLocalizations {
   /// No description provided for @render_contributions_intro.
   ///
   /// In en, this message translates to:
-  /// **'Only contributions compiled into Ares can add to a reply. Chat text cannot register one, and a grant applies to this connection only.'**
+  /// **'Only contributions compiled into Odin can add to a reply. Chat text cannot register one, and a grant applies to this connection only.'**
   String get render_contributions_intro;
 
   /// No description provided for @render_grant_plugin.
@@ -12873,7 +12873,7 @@ abstract class AppLocalizations {
   /// No description provided for @desktop_tray_open.
   ///
   /// In en, this message translates to:
-  /// **'Open Ares'**
+  /// **'Open Odin'**
   String get desktop_tray_open;
 
   /// No description provided for @desktop_tray_new_chat.
@@ -12897,7 +12897,7 @@ abstract class AppLocalizations {
   /// No description provided for @desktop_tray_quit.
   ///
   /// In en, this message translates to:
-  /// **'Quit Ares'**
+  /// **'Quit Odin'**
   String get desktop_tray_quit;
 
   /// No description provided for @desktop_integration_title.
@@ -12909,13 +12909,13 @@ abstract class AppLocalizations {
   /// No description provided for @desktop_tray_setting.
   ///
   /// In en, this message translates to:
-  /// **'Show Ares in the tray or menu bar'**
+  /// **'Show Odin in the tray or menu bar'**
   String get desktop_tray_setting;
 
   /// No description provided for @desktop_tray_setting_help.
   ///
   /// In en, this message translates to:
-  /// **'Open Ares, start a chat, open quick entry, pause notifications or quit from the icon.'**
+  /// **'Open Odin, start a chat, open quick entry, pause notifications or quit from the icon.'**
   String get desktop_tray_setting_help;
 
   /// No description provided for @desktop_close_to_tray_setting.
@@ -12927,7 +12927,7 @@ abstract class AppLocalizations {
   /// No description provided for @desktop_tray_unsupported.
   ///
   /// In en, this message translates to:
-  /// **'This desktop has no system tray Ares can use.'**
+  /// **'This desktop has no system tray Odin can use.'**
   String get desktop_tray_unsupported;
 
   /// No description provided for @quick_entry_title.
@@ -12939,7 +12939,7 @@ abstract class AppLocalizations {
   /// No description provided for @quick_entry_hint.
   ///
   /// In en, this message translates to:
-  /// **'Type a prompt for Ares…'**
+  /// **'Type a prompt for Odin…'**
   String get quick_entry_hint;
 
   /// No description provided for @quick_entry_submit.
@@ -13005,7 +13005,7 @@ abstract class AppLocalizations {
   /// No description provided for @desktop_hotkey_in_app.
   ///
   /// In en, this message translates to:
-  /// **'Ares already uses this shortcut for {action}.'**
+  /// **'Odin already uses this shortcut for {action}.'**
   String desktop_hotkey_in_app(String action);
 
   /// No description provided for @desktop_hotkey_change.
@@ -13023,19 +13023,19 @@ abstract class AppLocalizations {
   /// No description provided for @desktop_panel_setting_mac.
   ///
   /// In en, this message translates to:
-  /// **'Use Ares from the menu bar'**
+  /// **'Use Odin from the menu bar'**
   String get desktop_panel_setting_mac;
 
   /// No description provided for @desktop_panel_setting_pc.
   ///
   /// In en, this message translates to:
-  /// **'Use Ares from the system tray'**
+  /// **'Use Odin from the system tray'**
   String get desktop_panel_setting_pc;
 
   /// No description provided for @desktop_panel_setting_help.
   ///
   /// In en, this message translates to:
-  /// **'Ares becomes a small message box. Click its icon to type, and open the full window only when you need it.'**
+  /// **'Odin becomes a small message box. Click its icon to type, and open the full window only when you need it.'**
   String get desktop_panel_setting_help;
 
   /// No description provided for @desktop_panel_hotkey_help.
@@ -13089,7 +13089,7 @@ abstract class AppLocalizations {
   /// No description provided for @capture_permission_body.
   ///
   /// In en, this message translates to:
-  /// **'To capture a window, Ares needs the Screen Recording permission. Turn on Ares in System Settings > Privacy & Security > Screen Recording, then try again.'**
+  /// **'To capture a window, Odin needs the Screen Recording permission. Turn on Odin in System Settings > Privacy & Security > Screen Recording, then try again.'**
   String get capture_permission_body;
 
   /// No description provided for @capture_open_settings.
@@ -13143,7 +13143,7 @@ abstract class AppLocalizations {
   /// No description provided for @keep_awake_always_help.
   ///
   /// In en, this message translates to:
-  /// **'Prevent idle sleep while Ares is open on this device.'**
+  /// **'Prevent idle sleep while Odin is open on this device.'**
   String get keep_awake_always_help;
 
   /// No description provided for @keep_awake_off_help_mobile.
@@ -13155,13 +13155,13 @@ abstract class AppLocalizations {
   /// No description provided for @keep_awake_while_working_help_mobile.
   ///
   /// In en, this message translates to:
-  /// **'Keep the screen on while an agent turn is running and Ares is open.'**
+  /// **'Keep the screen on while an agent turn is running and Odin is open.'**
   String get keep_awake_while_working_help_mobile;
 
   /// No description provided for @keep_awake_always_help_mobile.
   ///
   /// In en, this message translates to:
-  /// **'Keep the screen on while Ares is open.'**
+  /// **'Keep the screen on while Odin is open.'**
   String get keep_awake_always_help_mobile;
 
   /// No description provided for @ng_token_gateway_has_no_sign_in.
@@ -14637,7 +14637,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_bots_take_over_reason.
   ///
   /// In en, this message translates to:
-  /// **'Take over from Ares'**
+  /// **'Take over from Odin'**
   String get ng_bots_take_over_reason;
 
   /// No description provided for @ng_bots_take_over_failed.
@@ -18599,10 +18599,10 @@ abstract class AppLocalizations {
   /// **'Open this gateway on launch'**
   String get release_core_fleet_screen_open_this_gateway_on_launch;
 
-  /// Shared fleet screen user interface: Primary for Ares; does not change the last-used gateway.
+  /// Shared fleet screen user interface: Primary for Odin; does not change the last-used gateway.
   ///
   /// In en, this message translates to:
-  /// **'Primary for Ares; does not change the last-used gateway.'**
+  /// **'Primary for Odin; does not change the last-used gateway.'**
   String
   get release_core_fleet_screen_primary_for_ares_does_not_change_the_last;
 
@@ -18655,12 +18655,12 @@ abstract class AppLocalizations {
   /// **'Update these remote gateways?'**
   String get release_core_fleet_updates_screen_update_these_remote_gateways;
 
-  /// Shared fleet updates screen user interface: This can restart the backend and interrupt other users. It will not update Ares.
+  /// Shared fleet updates screen user interface: This can restart the backend and interrupt other users. It will not update Odin.
   ///
   /// {value1}
   ///
   /// In en, this message translates to:
-  /// **'This can restart the backend and interrupt other users. It will not update Ares.\n\n{gateways}'**
+  /// **'This can restart the backend and interrupt other users. It will not update Odin.\n\n{gateways}'**
   String
   release_core_fleet_updates_screen_this_can_restart_the_backend_and_interrupt_other(
     String gateways,
@@ -20222,7 +20222,7 @@ abstract class AppLocalizations {
   /// NextGen recent-notification diagnostic explaining why a foreground reply did not notify.
   ///
   /// In en, this message translates to:
-  /// **'Ares was on screen'**
+  /// **'Odin was on screen'**
   String get ng_release_notification_foreground;
 
   /// NextGen recent-notification diagnostic explaining why an interrupted turn did not notify.
@@ -21841,10 +21841,10 @@ abstract class AppLocalizations {
   /// **'Credit continuation updated.'**
   String get rel_admin_credit_continuation_updated;
 
-  /// Release administration: This plan change is not confirmed from Ares.
+  /// Release administration: This plan change is not confirmed from Odin.
   ///
   /// In en, this message translates to:
-  /// **'This plan change is not confirmed from Ares.'**
+  /// **'This plan change is not confirmed from Odin.'**
   String get rel_admin_this_plan_change_is_not_confirmed_from_ares;
 
   /// Release administration: This change is scheduled. Confirm to apply it.
@@ -22661,10 +22661,10 @@ abstract class AppLocalizations {
   /// **'Change exactly {name} on {scope}.'**
   String rel_admin_hook_change(String name, String scope);
 
-  /// Release administration: This is not an Ares settings backup. Save all profiles, sessions and credentials on {gateway}. The archive is sensitive.
+  /// Release administration: This is not an Odin settings backup. Save all profiles, sessions and credentials on {gateway}. The archive is sensitive.
   ///
   /// In en, this message translates to:
-  /// **'This is not an Ares settings backup. Save all profiles, sessions and credentials on {gateway}. The archive is sensitive.'**
+  /// **'This is not an Odin settings backup. Save all profiles, sessions and credentials on {gateway}. The archive is sensitive.'**
   String rel_admin_backup_warning(String gateway);
 
   /// Release administration: Backup started on {gateway}.
@@ -23164,10 +23164,10 @@ abstract class AppLocalizations {
   /// **'Files restored; destination gateway needs attention.'**
   String get rel_admin_files_restored_destination_gateway_needs_attention;
 
-  /// Release administration: Sign in to exactly one saved Ares connection for {origin}, then return here.
+  /// Release administration: Sign in to exactly one saved Odin connection for {origin}, then return here.
   ///
   /// In en, this message translates to:
-  /// **'Sign in to exactly one saved Ares connection for {origin}, then return here.'**
+  /// **'Sign in to exactly one saved Odin connection for {origin}, then return here.'**
   String rel_admin_transfer_sign_in(String origin);
 
   /// Release administration: Source: {gateway} / {profile}
@@ -24582,7 +24582,7 @@ abstract class AppLocalizations {
   /// Terminal page: open device body. Preserve server/user placeholder values.
   ///
   /// In en, this message translates to:
-  /// **'This is the Ares device, not {connection}. The shell uses your app permissions and starts in app storage.'**
+  /// **'This is the Odin device, not {connection}. The shell uses your app permissions and starts in app storage.'**
   String rel_ops_term_open_device_body(String connection);
 
   /// Terminal page: open gateway body. Preserve server/user placeholder values.
@@ -24693,10 +24693,10 @@ abstract class AppLocalizations {
   /// **'Host key fingerprint (optional)'**
   String get rel_ops_term_ssh_fingerprint_optional;
 
-  /// SSH terminal dialog: helper under the optional fingerprint field explaining it can be left blank. Keep Ares and gateway product terms.
+  /// SSH terminal dialog: helper under the optional fingerprint field explaining it can be left blank. Keep Odin and gateway product terms.
   ///
   /// In en, this message translates to:
-  /// **'Leave blank: Ares confirms the server with your gateway, or asks you once.'**
+  /// **'Leave blank: Odin confirms the server with your gateway, or asks you once.'**
   String get rel_ops_term_ssh_fingerprint_auto_helper;
 
   /// SSH terminal dialog: ssh password. Keep SSH/SHA256 protocol notation unchanged.
@@ -25015,7 +25015,7 @@ abstract class AppLocalizations {
   /// **'Refresh'**
   String get rel_ops_host_refresh;
 
-  /// Start an update on the remote gateway host, not the Ares client.
+  /// Start an update on the remote gateway host, not the Odin client.
   ///
   /// In en, this message translates to:
   /// **'Update remote Hermes'**
@@ -25024,7 +25024,7 @@ abstract class AppLocalizations {
   /// Remote Hermes update confirmation. Preserve the profile identifier verbatim.
   ///
   /// In en, this message translates to:
-  /// **'This starts an in-place update on the gateway host for {profile}. It does not update Ares on this device. Success is the matching update receipt, not the host staying reachable.'**
+  /// **'This starts an in-place update on the gateway host for {profile}. It does not update Odin on this device. Success is the matching update receipt, not the host staying reachable.'**
   String rel_ops_host_update_confirmation(String profile);
 
   /// Update is running but no matching receipt has arrived.
@@ -25150,7 +25150,7 @@ abstract class AppLocalizations {
   /// Destructive remote memory reset warning. Preserve the target token (memory, user or all) and profile identifier.
   ///
   /// In en, this message translates to:
-  /// **'Delete the {targetName} memory file on {profile}? This cannot be undone from Ares.'**
+  /// **'Delete the {targetName} memory file on {profile}? This cannot be undone from Odin.'**
   String rel_ops_host_reset_confirmation(String targetName, String profile);
 
   /// Remote memory reset result. Preserve the target token unchanged.
@@ -25168,7 +25168,7 @@ abstract class AppLocalizations {
   /// Explain that controls target the named remote connection and profile, never this device. Preserve the connection label and profile identifier.
   ///
   /// In en, this message translates to:
-  /// **'These controls operate the remote gateway {connection} for {profile}, not this device and not the Ares client update.'**
+  /// **'These controls operate the remote gateway {connection} for {profile}, not this device and not the Odin client update.'**
   String rel_ops_host_scope(String connection, String profile);
 
   /// Remote gateway health with running process, server version and active session count.
@@ -25716,7 +25716,7 @@ abstract class AppLocalizations {
   /// OS notification channel name for completed turns.
   ///
   /// In en, this message translates to:
-  /// **'Ares Turns'**
+  /// **'Odin Turns'**
   String get rel_svc_push_channel_turns_name;
 
   /// OS notification channel description for completed turns.
@@ -25728,7 +25728,7 @@ abstract class AppLocalizations {
   /// OS notification channel name for requests needing attention.
   ///
   /// In en, this message translates to:
-  /// **'Ares Attention'**
+  /// **'Odin Attention'**
   String get rel_svc_push_channel_attention_name;
 
   /// OS notification channel description for attention requests.
@@ -25740,7 +25740,7 @@ abstract class AppLocalizations {
   /// OS notification channel name for background work.
   ///
   /// In en, this message translates to:
-  /// **'Ares Background'**
+  /// **'Odin Background'**
   String get rel_svc_push_channel_background_name;
 
   /// OS notification channel description for background work.
@@ -25752,7 +25752,7 @@ abstract class AppLocalizations {
   /// OS notification channel name for credit and plugin notices.
   ///
   /// In en, this message translates to:
-  /// **'Ares Notices'**
+  /// **'Odin Notices'**
   String get rel_svc_push_channel_notices_name;
 
   /// OS notification channel description for credit and plugin notices.
@@ -26022,7 +26022,7 @@ abstract class AppLocalizations {
   /// Session search refused an HTTP redirect to protect saved credentials.
   ///
   /// In en, this message translates to:
-  /// **'The dashboard redirected session search (HTTP {statusCode}). Ares does not follow redirects with saved credentials; check the connection address.'**
+  /// **'The dashboard redirected session search (HTTP {statusCode}). Odin does not follow redirects with saved credentials; check the connection address.'**
   String rel_svc_backup_search_redirected(int statusCode);
 
   /// Session search failed with a non-success HTTP status.
@@ -26586,7 +26586,7 @@ abstract class AppLocalizations {
   /// No description provided for @fleet_managed_ssh_intro.
   ///
   /// In en, this message translates to:
-  /// **'Manage SSH hosts already saved on this gateway, from any device. Hermes must already be installed on the remote host. This starts or attaches an owned remote service, not an Ares chat connection. Managed updates and recovery are available only in native Desktop.'**
+  /// **'Manage SSH hosts already saved on this gateway, from any device. Hermes must already be installed on the remote host. This starts or attaches an owned remote service, not an Odin chat connection. Managed updates and recovery are available only in native Desktop.'**
   String get fleet_managed_ssh_intro;
 
   /// No description provided for @fleet_managed_ssh_read.
@@ -26598,13 +26598,13 @@ abstract class AppLocalizations {
   /// No description provided for @fleet_managed_ssh_trust.
   ///
   /// In en, this message translates to:
-  /// **'On this first connection, the gateway will trust and remember this host’s SSH key. A later key change will be flagged and blocked. The gateway does not report the key fingerprint, so Ares cannot display or store it. Only continue if you trust this first connection.'**
+  /// **'On this first connection, the gateway will trust and remember this host’s SSH key. A later key change will be flagged and blocked. The gateway does not report the key fingerprint, so Odin cannot display or store it. Only continue if you trust this first connection.'**
   String get fleet_managed_ssh_trust;
 
   /// No description provided for @fleet_managed_ssh_changed.
   ///
   /// In en, this message translates to:
-  /// **'This host’s SSH key changed. Connection blocked. Someone with access to the gateway host must independently verify the new key fingerprint and remove the old trusted key there. Retry only after that verification and repair. Ares does not replace the trusted key.'**
+  /// **'This host’s SSH key changed. Connection blocked. Someone with access to the gateway host must independently verify the new key fingerprint and remove the old trusted key there. Retry only after that verification and repair. Odin does not replace the trusted key.'**
   String get fleet_managed_ssh_changed;
 
   /// No description provided for @fleet_managed_ssh_disconnect_warning.
@@ -26778,10 +26778,10 @@ abstract class AppLocalizations {
   /// Classic chat notice when a queued prompt was sent but the connection dropped before Hermes acknowledged it; the prompt is held, not resent, until recovery shows whether it ran.
   ///
   /// In en, this message translates to:
-  /// **'The connection dropped while a queued prompt was being sent. Ares is checking whether Hermes received it and will not send it again until that is known.'**
+  /// **'The connection dropped while a queued prompt was being sent. Odin is checking whether Hermes received it and will not send it again until that is known.'**
   String get release_chat_queued_prompt_delivery_uncertain;
 
-  /// Queued-prompt row status and disabled send tooltip while Ares checks whether an interrupted send reached Hermes.
+  /// Queued-prompt row status and disabled send tooltip while Odin checks whether an interrupted send reached Hermes.
   ///
   /// In en, this message translates to:
   /// **'Checking whether this prompt was received'**
@@ -26976,7 +26976,7 @@ abstract class AppLocalizations {
   /// No description provided for @whats_new_title.
   ///
   /// In en, this message translates to:
-  /// **'What\'s new in Ares'**
+  /// **'What\'s new in Odin'**
   String get whats_new_title;
 
   /// No description provided for @whats_new_dismiss.
@@ -26994,7 +26994,7 @@ abstract class AppLocalizations {
   /// No description provided for @whats_new_501_popup.
   ///
   /// In en, this message translates to:
-  /// **'After each update, Ares now shows you what changed.'**
+  /// **'After each update, Odin now shows you what changed.'**
   String get whats_new_501_popup;
 
   /// No description provided for @whats_new_520_picker.
@@ -27024,7 +27024,7 @@ abstract class AppLocalizations {
   /// No description provided for @whats_new_520_local_hermes.
   ///
   /// In en, this message translates to:
-  /// **'Ares can now install and run Hermes on this computer, with local models. Find it under Run Hermes on this computer when you add a connection, or in Settings.'**
+  /// **'Odin can now install and run Hermes on this computer, with local models. Find it under Run Hermes on this computer when you add a connection, or in Settings.'**
   String get whats_new_520_local_hermes;
 
   /// No description provided for @whats_new_520_install_game.
@@ -27060,7 +27060,7 @@ abstract class AppLocalizations {
   /// No description provided for @whats_new_521_bubbles.
   ///
   /// In en, this message translates to:
-  /// **'Agent bubbles: turn them on in Settings and pinned agents stay on screen as chat bubbles while Ares is minimised. Tap one for a quick chat over whatever you are doing.'**
+  /// **'Agent bubbles: turn them on in Settings and pinned agents stay on screen as chat bubbles while Odin is minimised. Tap one for a quick chat over whatever you are doing.'**
   String get whats_new_521_bubbles;
 
   /// No description provided for @whats_new_521_local_models.
@@ -27114,7 +27114,7 @@ abstract class AppLocalizations {
   /// No description provided for @whats_new_524_questions.
   ///
   /// In en, this message translates to:
-  /// **'Questions from an agent no longer disappear when you come back to Ares, and long answer options now wrap so you can read every word.'**
+  /// **'Questions from an agent no longer disappear when you come back to Odin, and long answer options now wrap so you can read every word.'**
   String get whats_new_524_questions;
 
   /// No description provided for @whats_new_512_slider.
@@ -27126,13 +27126,13 @@ abstract class AppLocalizations {
   /// No description provided for @whats_new_511_links.
   ///
   /// In en, this message translates to:
-  /// **'File links in replies now open inside Ares instead of asking for another app. Email and phone links open too.'**
+  /// **'File links in replies now open inside Odin instead of asking for another app. Email and phone links open too.'**
   String get whats_new_511_links;
 
   /// No description provided for @whats_new_510_nextgen.
   ///
   /// In en, this message translates to:
-  /// **'Ares now uses the NextGen interface everywhere. Classic mode has been removed.'**
+  /// **'Odin now uses the NextGen interface everywhere. Classic mode has been removed.'**
   String get whats_new_510_nextgen;
 
   /// No description provided for @whats_new_510_picker.
@@ -27360,7 +27360,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_local_experimental_notice.
   ///
   /// In en, this message translates to:
-  /// **'Experimental text-only local chat without agent tools or thinking mode. Runs only while Ares is in the foreground and never falls back to cloud or remote models.'**
+  /// **'Experimental text-only local chat without agent tools or thinking mode. Runs only while Odin is in the foreground and never falls back to cloud or remote models.'**
   String get ng_local_experimental_notice;
 
   /// No description provided for @ng_local_single_model_notice.
@@ -27474,7 +27474,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_connector_relay_missing_hint.
   ///
   /// In en, this message translates to:
-  /// **'The Ares push relay is not running on the server. Install it with {command}'**
+  /// **'The Odin push relay is not running on the server. Install it with {command}'**
   String ng_connector_relay_missing_hint(String command);
 
   /// No description provided for @ng_connector_this_phone.
@@ -27528,7 +27528,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_connector_not_paired_hint.
   ///
   /// In en, this message translates to:
-  /// **'Pair this phone to get notifications from the server, even when Ares is closed.'**
+  /// **'Pair this phone to get notifications from the server, even when Odin is closed.'**
   String get ng_connector_not_paired_hint;
 
   /// No description provided for @ng_connector_missing.
@@ -27870,7 +27870,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_local_full_notice.
   ///
   /// In en, this message translates to:
-  /// **'Hermes runs on this device with its tools. The on-device model is text only and works only while Ares is open; cloud models can use tools and keep working in the background.'**
+  /// **'Hermes runs on this device with its tools. The on-device model is text only and works only while Odin is open; cloud models can use tools and keep working in the background.'**
   String get ng_local_full_notice;
 
   /// No description provided for @ng_local_greeting_checking.
@@ -27888,7 +27888,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_local_greeting_on_device.
   ///
   /// In en, this message translates to:
-  /// **'This chat uses the on-device model: text only, no tools, and it works only while Ares is open. Pick a cloud model to use tools.'**
+  /// **'This chat uses the on-device model: text only, no tools, and it works only while Odin is open. Pick a cloud model to use tools.'**
   String get ng_local_greeting_on_device;
 
   /// Empty-chat greeting on the on-device Hermes account. model is a model id; toolsets is a comma-separated list of enabled tool set names from the server.
@@ -27942,7 +27942,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_cloud_providers_intro.
   ///
   /// In en, this message translates to:
-  /// **'Add a key or sign in so Hermes on this device can use cloud models. What you type goes straight to Hermes on this device; Ares doesn\'t keep a copy.'**
+  /// **'Add a key or sign in so Hermes on this device can use cloud models. What you type goes straight to Hermes on this device; Odin doesn\'t keep a copy.'**
   String get ng_cloud_providers_intro;
 
   /// No description provided for @ng_cloud_api_keys.
@@ -28074,13 +28074,13 @@ abstract class AppLocalizations {
   /// No description provided for @ng_local_background_subtitle.
   ///
   /// In en, this message translates to:
-  /// **'Cloud-model chats keep running with a notification after you leave Ares. The on-device model only runs while Ares is open.'**
+  /// **'Cloud-model chats keep running with a notification after you leave Odin. The on-device model only runs while Odin is open.'**
   String get ng_local_background_subtitle;
 
   /// No description provided for @ng_local_background_permission_denied.
   ///
   /// In en, this message translates to:
-  /// **'Allow notifications for Ares to keep working in the background.'**
+  /// **'Allow notifications for Odin to keep working in the background.'**
   String get ng_local_background_permission_denied;
 
   /// No description provided for @ng_local_background_unavailable.
@@ -28116,7 +28116,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_phone_use_unavailable.
   ///
   /// In en, this message translates to:
-  /// **'Phone use is not available on this device or in this Ares build.'**
+  /// **'Phone use is not available on this device or in this Odin build.'**
   String get ng_phone_use_unavailable;
 
   /// No description provided for @ng_phone_use_save_failed.
@@ -28134,7 +28134,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_phone_use_intro_body.
   ///
   /// In en, this message translates to:
-  /// **'Hermes can read the screen, tap and type for you, and use your calendar, contacts, SMS/call drafts, alarms, location, notifications and clipboard: only while this is on, only for the categories you allow, and it asks before changing anything. It never reads or types passwords and never acts inside Ares.'**
+  /// **'Hermes can read the screen, tap and type for you, and use your calendar, contacts, SMS/call drafts, alarms, location, notifications and clipboard: only while this is on, only for the categories you allow, and it asks before changing anything. It never reads or types passwords and never acts inside Odin.'**
   String get ng_phone_use_intro_body;
 
   /// No description provided for @ng_phone_use_intro_body_ios.
@@ -28146,7 +28146,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_phone_use_play_note.
   ///
   /// In en, this message translates to:
-  /// **'The Google Play version of Ares does not include reading or controlling the screen.'**
+  /// **'The Google Play version of Odin does not include reading or controlling the screen.'**
   String get ng_phone_use_play_note;
 
   /// No description provided for @ng_phone_use_intro_servers.
@@ -28254,7 +28254,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_phone_use_access_a11y_fix.
   ///
   /// In en, this message translates to:
-  /// **'Needed to read and control the screen. Turn on \"Ares phone use\".'**
+  /// **'Needed to read and control the screen. Turn on \"Odin phone use\".'**
   String get ng_phone_use_access_a11y_fix;
 
   /// No description provided for @ng_phone_use_access_notifications_title.
@@ -28458,7 +28458,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_phone_use_disclosure_accessibility_body.
   ///
   /// In en, this message translates to:
-  /// **'When you ask Hermes to read or control your screen, Ares uses Android Accessibility to read on-screen text, interactive elements, the foreground app name, and (if requested) screenshots, and to perform taps, typing, swipes, scrolls, and navigation on your behalf. Password fields and Ares\'s own screens are always blocked.'**
+  /// **'When you ask Hermes to read or control your screen, Odin uses Android Accessibility to read on-screen text, interactive elements, the foreground app name, and (if requested) screenshots, and to perform taps, typing, swipes, scrolls, and navigation on your behalf. Password fields and Odin\'s own screens are always blocked.'**
   String get ng_phone_use_disclosure_accessibility_body;
 
   /// No description provided for @ng_phone_use_disclosure_notifications_title.
@@ -28470,7 +28470,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_phone_use_disclosure_notifications_body.
   ///
   /// In en, this message translates to:
-  /// **'When you ask Hermes to check your notifications, Ares reads your currently active notifications. Notifications are never buffered or collected in the background.'**
+  /// **'When you ask Hermes to check your notifications, Odin reads your currently active notifications. Notifications are never buffered or collected in the background.'**
   String get ng_phone_use_disclosure_notifications_body;
 
   /// No description provided for @ng_phone_use_disclosure_calendar_title.
@@ -28482,7 +28482,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_phone_use_disclosure_calendar_body.
   ///
   /// In en, this message translates to:
-  /// **'When you ask Hermes to check your schedule, Ares reads events from your device calendar (read-only; creating an event opens your calendar app for you to save).'**
+  /// **'When you ask Hermes to check your schedule, Odin reads events from your device calendar (read-only; creating an event opens your calendar app for you to save).'**
   String get ng_phone_use_disclosure_calendar_body;
 
   /// No description provided for @ng_phone_use_disclosure_contacts_title.
@@ -28494,7 +28494,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_phone_use_disclosure_contacts_body.
   ///
   /// In en, this message translates to:
-  /// **'When you ask Hermes to find a contact, Ares searches contact names, phone numbers, and email addresses on your device.'**
+  /// **'When you ask Hermes to find a contact, Odin searches contact names, phone numbers, and email addresses on your device.'**
   String get ng_phone_use_disclosure_contacts_body;
 
   /// No description provided for @ng_phone_use_disclosure_location_title.
@@ -28506,19 +28506,19 @@ abstract class AppLocalizations {
   /// No description provided for @ng_phone_use_disclosure_location_body.
   ///
   /// In en, this message translates to:
-  /// **'When you ask Hermes for your location, Ares reads your device\'s last known location (without turning on continuous GPS tracking).'**
+  /// **'When you ask Hermes for your location, Odin reads your device\'s last known location (without turning on continuous GPS tracking).'**
   String get ng_phone_use_disclosure_location_body;
 
   /// No description provided for @ng_phone_use_disclosure_location_body_ios.
   ///
   /// In en, this message translates to:
-  /// **'When you ask Hermes for your location, Ares requests a one-shot location fix while the app is in use (without continuous or background tracking).'**
+  /// **'When you ask Hermes for your location, Odin requests a one-shot location fix while the app is in use (without continuous or background tracking).'**
   String get ng_phone_use_disclosure_location_body_ios;
 
   /// No description provided for @ng_phone_use_disclosure_usage_note.
   ///
   /// In en, this message translates to:
-  /// **'How this data is used: it is accessed only while Phone use and its category are switched on, and only when needed to carry out your request. It is sent only to the Hermes server you connected (or processed on-device by your local Hermes) and is not shared with third parties by Ares.'**
+  /// **'How this data is used: it is accessed only while Phone use and its category are switched on, and only when needed to carry out your request. It is sent only to the Hermes server you connected (or processed on-device by your local Hermes) and is not shared with third parties by Odin.'**
   String get ng_phone_use_disclosure_usage_note;
 
   /// No description provided for @ng_phone_use_disclosure_not_now.
@@ -28782,7 +28782,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_desktop_local_notice.
   ///
   /// In en, this message translates to:
-  /// **'Ares manages a private Hermes installation in its own folder, separate from any existing Hermes setup on this computer.'**
+  /// **'Odin manages a private Hermes installation in its own folder, separate from any existing Hermes setup on this computer.'**
   String get ng_desktop_local_notice;
 
   /// No description provided for @ng_desktop_local_checking.
@@ -28800,7 +28800,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_desktop_local_not_installed_body.
   ///
   /// In en, this message translates to:
-  /// **'Download and install the latest official Hermes release into Ares’s private folder.'**
+  /// **'Download and install the latest official Hermes release into Odin’s private folder.'**
   String get ng_desktop_local_not_installed_body;
 
   /// No description provided for @ng_desktop_local_install.
@@ -29568,7 +29568,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_agent_browser_settings_subtitle.
   ///
   /// In en, this message translates to:
-  /// **'Let Hermes open and drive web pages inside Ares while you watch'**
+  /// **'Let Hermes open and drive web pages inside Odin while you watch'**
   String get ng_agent_browser_settings_subtitle;
 
   /// No description provided for @ng_agent_browser_search_terms.
@@ -29586,7 +29586,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_auto_notifications_hint.
   ///
   /// In en, this message translates to:
-  /// **'While Android Auto is connected, replies are sent to the car to be read aloud, with voice reply, even when Ares is open on this phone.'**
+  /// **'While Android Auto is connected, replies are sent to the car to be read aloud, with voice reply, even when Odin is open on this phone.'**
   String get ng_auto_notifications_hint;
 
   /// No description provided for @ng_auto_notifications_search_terms.
@@ -29598,7 +29598,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_agent_browser_settings_desc.
   ///
   /// In en, this message translates to:
-  /// **'Hermes can open web pages inside Ares, read them and click or type in them while you watch. Pages run in Ares’s own browser storage on this device. Hermes never sees passwords or card fields, and you can take over at any time.'**
+  /// **'Hermes can open web pages inside Odin, read them and click or type in them while you watch. Pages run in Odin’s own browser storage on this device. Hermes never sees passwords or card fields, and you can take over at any time.'**
   String get ng_agent_browser_settings_desc;
 
   /// No description provided for @ng_agent_browser_not_available_linux.
@@ -29742,7 +29742,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_agent_browser_consent_title.
   ///
   /// In en, this message translates to:
-  /// **'Hermes wants to open a page in Ares'**
+  /// **'Hermes wants to open a page in Odin'**
   String get ng_agent_browser_consent_title;
 
   /// No description provided for @ng_agent_browser_consent_body.
@@ -29874,7 +29874,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_host_browser_install_confirm_body.
   ///
   /// In en, this message translates to:
-  /// **'Ares will ask this Hermes server to download the ares_browser_view plugin from github.com/rusty4444/ares and switch it on. The plugin adds the pages Ares reads the browser picture from, behind the dashboard\'s own sign-in. It adds no tools and changes nothing for the model.'**
+  /// **'Odin will ask this Hermes server to download the ares_browser_view plugin from github.com/Amaan31/Odin and switch it on. The plugin adds the pages Odin reads the browser picture from, behind the dashboard\'s own sign-in. It adds no tools and changes nothing for the model.'**
   String get ng_host_browser_install_confirm_body;
 
   /// No description provided for @ng_host_browser_installing.
@@ -29946,13 +29946,13 @@ abstract class AppLocalizations {
   /// No description provided for @ng_server_plugins_more_subtitle.
   ///
   /// In en, this message translates to:
-  /// **'Install what Ares features need on your Hermes'**
+  /// **'Install what Odin features need on your Hermes'**
   String get ng_server_plugins_more_subtitle;
 
   /// No description provided for @ng_server_plugins_intro.
   ///
   /// In en, this message translates to:
-  /// **'These plugins run on your Hermes server. Ares asks Hermes to download one and switch it on; nothing is installed until you confirm.'**
+  /// **'These plugins run on your Hermes server. Odin asks Hermes to download one and switch it on; nothing is installed until you confirm.'**
   String get ng_server_plugins_intro;
 
   /// No description provided for @ng_server_plugins_restart_note.
@@ -29994,7 +29994,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_server_plugins_confirm_body.
   ///
   /// In en, this message translates to:
-  /// **'Ares will ask this Hermes server to download {name} from {source} and switch it on.'**
+  /// **'Odin will ask this Hermes server to download {name} from {source} and switch it on.'**
   String ng_server_plugins_confirm_body(String name, String source);
 
   /// No description provided for @ng_server_plugins_installed.
@@ -30006,7 +30006,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_server_plugins_unavailable.
   ///
   /// In en, this message translates to:
-  /// **'This Hermes cannot list or install plugins from Ares.'**
+  /// **'This Hermes cannot list or install plugins from Odin.'**
   String get ng_server_plugins_unavailable;
 
   /// No description provided for @ng_server_plugins_also_needed.
@@ -30054,19 +30054,19 @@ abstract class AppLocalizations {
   /// No description provided for @ng_server_plugins_connector_note.
   ///
   /// In en, this message translates to:
-  /// **'A push relay the connector can reach, such as the Ares push relay.'**
+  /// **'A push relay the connector can reach, such as the Odin push relay.'**
   String get ng_server_plugins_connector_note;
 
   /// No description provided for @ng_server_plugins_relay_for.
   ///
   /// In en, this message translates to:
-  /// **'Delivers the connector\'s notifications to Ares.'**
+  /// **'Delivers the connector\'s notifications to Odin.'**
   String get ng_server_plugins_relay_for;
 
   /// No description provided for @ng_server_plugins_relay_note.
   ///
   /// In en, this message translates to:
-  /// **'The relay service itself, started on the server with install.sh from the Ares repository.'**
+  /// **'The relay service itself, started on the server with install.sh from the Odin repository.'**
   String get ng_server_plugins_relay_note;
 
   /// No description provided for @ng_server_plugins_phone_for.
@@ -30336,7 +30336,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_room_no_server_settings.
   ///
   /// In en, this message translates to:
-  /// **'This Hermes server does not support changing room settings from Ares.'**
+  /// **'This Hermes server does not support changing room settings from Odin.'**
   String get ng_room_no_server_settings;
 
   /// No description provided for @ng_h1se_inbox_title.
@@ -34794,7 +34794,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_free_models_consent_body.
   ///
   /// In en, this message translates to:
-  /// **'Ares sends unauthenticated GET requests only to public provider model catalogs. No chat messages, queries, API keys, gateway tokens, or cookies are sent.'**
+  /// **'Odin sends unauthenticated GET requests only to public provider model catalogs. No chat messages, queries, API keys, gateway tokens, or cookies are sent.'**
   String get ng_free_models_consent_body;
 
   /// No description provided for @ng_free_models_consent_accept.
@@ -34986,7 +34986,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_free_models_allocations_heading.
   ///
   /// In en, this message translates to:
-  /// **'Ares allocations'**
+  /// **'Odin allocations'**
   String get ng_free_models_allocations_heading;
 
   /// No description provided for @ng_free_models_coverage_partial.
@@ -35254,13 +35254,13 @@ abstract class AppLocalizations {
   /// Opt-in separate managed-server installer. No migration or automatic activation.
   ///
   /// In en, this message translates to:
-  /// **'Separate Ares-managed server'**
+  /// **'Separate Odin-managed server'**
   String get managed_server_title;
 
   /// Opt-in separate managed-server installer. No migration or automatic activation.
   ///
   /// In en, this message translates to:
-  /// **'The existing host updater follows its installed origin. It cannot install the Ares shared-context core. You can opt in to a separate managed server instead; the original connection is kept.'**
+  /// **'The existing host updater follows its installed origin. It cannot install the Odin shared-context core. You can opt in to a separate managed server instead; the original connection is kept.'**
   String get managed_server_existing_core;
 
   /// Opt-in separate managed-server installer. No migration or automatic activation.
@@ -35300,7 +35300,7 @@ abstract class AppLocalizations {
   /// Opt-in separate managed-server installer. No migration or automatic activation.
   ///
   /// In en, this message translates to:
-  /// **'Start only the staged, verified Ares-managed server on authenticated loopback. This does not restart the original server, expose a public/LAN listener, configure a provider, enable sharing or add a connection. A new session is not the original chat. After a lost response, read the action receipt; do not start another copy.'**
+  /// **'Start only the staged, verified Odin-managed server on authenticated loopback. This does not restart the original server, expose a public/LAN listener, configure a provider, enable sharing or add a connection. A new session is not the original chat. After a lost response, read the action receipt; do not start another copy.'**
   String get managed_server_start_consent;
 
   /// Opt-in separate managed-server installer. No migration or automatic activation.
@@ -35342,7 +35342,7 @@ abstract class AppLocalizations {
   /// Opt-in separate managed-server installer. No migration or automatic activation.
   ///
   /// In en, this message translates to:
-  /// **'Optional separate Ares-managed shared-context server installation over verified SSH. Existing servers, providers and history stay untouched. Installation and loopback activation require separate consent; no automatic migration or public listener.'**
+  /// **'Optional separate Odin-managed shared-context server installation over verified SSH. Existing servers, providers and history stay untouched. Installation and loopback activation require separate consent; no automatic migration or public listener.'**
   String get whats_new_531_managed_server;
 
   /// Remote browser control trackpad; not a local browser or model action.
@@ -35594,7 +35594,7 @@ abstract class AppLocalizations {
   /// No description provided for @maintenance_activate_consent.
   ///
   /// In en, this message translates to:
-  /// **'Restart the same owned services with the verified files? Ares checks the actual running processes and authenticated Core feature. Model, providers, settings and rooms are unchanged.'**
+  /// **'Restart the same owned services with the verified files? Odin checks the actual running processes and authenticated Core feature. Model, providers, settings and rooms are unchanged.'**
   String get maintenance_activate_consent;
 
   /// No description provided for @maintenance_restart_old.
@@ -35606,7 +35606,7 @@ abstract class AppLocalizations {
   /// No description provided for @maintenance_restart_old_consent.
   ///
   /// In en, this message translates to:
-  /// **'Restart the same owned services with the exact restored old files? Ares verifies the old hashes and running process. This is a rollback, not confirmation that the new Core feature is ready.'**
+  /// **'Restart the same owned services with the exact restored old files? Odin verifies the old hashes and running process. This is a rollback, not confirmation that the new Core feature is ready.'**
   String get maintenance_restart_old_consent;
 
   /// No description provided for @maintenance_rolled_back_running.
@@ -35726,7 +35726,7 @@ abstract class AppLocalizations {
   /// No description provided for @maintenance_restore_voice_consent.
   ///
   /// In en, this message translates to:
-  /// **'Start only the verified standalone Voice service after confirming Core files and the running server? Ares verifies the new Voice process and freshness. No automatic retries.'**
+  /// **'Start only the verified standalone Voice service after confirming Core files and the running server? Odin verifies the new Voice process and freshness. No automatic retries.'**
   String get maintenance_restore_voice_consent;
 
   /// No description provided for @maintenance_cancel_restore_voice.
@@ -35906,7 +35906,7 @@ abstract class AppLocalizations {
   /// No description provided for @maintenance_ux_how_it_works.
   ///
   /// In en, this message translates to:
-  /// **'How it works: Ares signs in to your server over SSH and runs each step only after you approve it. Checking changes nothing. Your settings, models, chats and rooms are kept, and you can restore the previous version if anything goes wrong.'**
+  /// **'How it works: Odin signs in to your server over SSH and runs each step only after you approve it. Checking changes nothing. Your settings, models, chats and rooms are kept, and you can restore the previous version if anything goes wrong.'**
   String get maintenance_ux_how_it_works;
 
   /// No description provided for @maintenance_ux_step_check_desc.
@@ -35948,13 +35948,13 @@ abstract class AppLocalizations {
   /// No description provided for @maintenance_ux_trust_body.
   ///
   /// In en, this message translates to:
-  /// **'This is the first time Ares has connected to {host} over SSH, and your gateway could not confirm which machine it is. This is the server\'s SSH key fingerprint:'**
+  /// **'This is the first time Odin has connected to {host} over SSH, and your gateway could not confirm which machine it is. This is the server\'s SSH key fingerprint:'**
   String maintenance_ux_trust_body(String host);
 
   /// No description provided for @maintenance_ux_trust_note.
   ///
   /// In en, this message translates to:
-  /// **'To check it, run ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub on the server. Ares remembers your answer and stops if this server\'s key ever changes.'**
+  /// **'To check it, run ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub on the server. Odin remembers your answer and stops if this server\'s key ever changes.'**
   String get maintenance_ux_trust_note;
 
   /// No description provided for @maintenance_ux_trust_accept.
@@ -35966,13 +35966,13 @@ abstract class AppLocalizations {
   /// No description provided for @maintenance_ux_err_host_key_gateway_body.
   ///
   /// In en, this message translates to:
-  /// **'The server at this address is not the machine your gateway runs on: its SSH key does not match the keys your gateway reports. Ares stopped before signing in. If you reach the server through another address or a container, enter its fingerprint in the SSH dialog.'**
+  /// **'The server at this address is not the machine your gateway runs on: its SSH key does not match the keys your gateway reports. Odin stopped before signing in. If you reach the server through another address or a container, enter its fingerprint in the SSH dialog.'**
   String get maintenance_ux_err_host_key_gateway_body;
 
   /// No description provided for @maintenance_ux_err_host_key_changed_body.
   ///
   /// In en, this message translates to:
-  /// **'This server\'s SSH key is different from the one you approved before. That can happen after reinstalling the server, but it can also mean someone is intercepting the connection. Ares stopped before signing in. If you expected the change, enter the new fingerprint in the SSH dialog.'**
+  /// **'This server\'s SSH key is different from the one you approved before. That can happen after reinstalling the server, but it can also mean someone is intercepting the connection. Odin stopped before signing in. If you expected the change, enter the new fingerprint in the SSH dialog.'**
   String get maintenance_ux_err_host_key_changed_body;
 
   /// No description provided for @maintenance_ux_phase_preparing.
@@ -36206,7 +36206,7 @@ abstract class AppLocalizations {
   /// No description provided for @maintenance_ux_ssh_body.
   ///
   /// In en, this message translates to:
-  /// **'Sign in to {host} with the username and password you use for SSH on that machine. Ares uses the password once and never saves it.'**
+  /// **'Sign in to {host} with the username and password you use for SSH on that machine. Odin uses the password once and never saves it.'**
   String maintenance_ux_ssh_body(String host);
 
   /// No description provided for @maintenance_ux_ssh_host_helper.
@@ -36692,7 +36692,7 @@ abstract class AppLocalizations {
   /// What's new item for 5.3.5 describing sandboxed preview support for HTML files created on the Hermes server.
   ///
   /// In en, this message translates to:
-  /// **'HTML files your agent creates on your Hermes server now open in Ares\'s sandboxed preview, instead of showing an error.'**
+  /// **'HTML files your agent creates on your Hermes server now open in Odin\'s sandboxed preview, instead of showing an error.'**
   String get whats_new_535_gateway_html_preview;
 
   /// What's new item for 5.3.5 describing hiding the context usage meter and collapsing the status bar when all items are off.
@@ -36710,7 +36710,7 @@ abstract class AppLocalizations {
   /// What's new item for 5.3.6: the context usage meter is shown by default again and hiding it is remembered.
   ///
   /// In en, this message translates to:
-  /// **'The context meter shows again by default. You can still hide it from Status in the + menu, and Ares remembers your choice.'**
+  /// **'The context meter shows again by default. You can still hide it from Status in the + menu, and Odin remembers your choice.'**
   String get whats_new_536_context_meter_default;
 
   /// What's new item for 5.3.6: status chips above the composer are never cut off when the keyboard is open.
@@ -36722,7 +36722,7 @@ abstract class AppLocalizations {
   /// What's new item for 5.3.6: the server update no longer needs a typed SSH fingerprint, explains each step and shows a context-style progress bar.
   ///
   /// In en, this message translates to:
-  /// **'Updating your server no longer needs an SSH fingerprint: Ares confirms the server with your gateway, or asks you once. Each step now says what it does, and progress uses the same bar as the context meter.'**
+  /// **'Updating your server no longer needs an SSH fingerprint: Odin confirms the server with your gateway, or asks you once. Each step now says what it does, and progress uses the same bar as the context meter.'**
   String get whats_new_536_server_update_ssh;
 
   /// What's new item for 5.3.7 (computers with a keyboard): Enter reliably sends, Shift+Enter adds a line, and a setting makes Enter add a line instead. Keep the key names Enter and Shift.
@@ -37034,7 +37034,7 @@ abstract class AppLocalizations {
   /// No description provided for @ng_boosterhost_unmanaged.
   ///
   /// In en, this message translates to:
-  /// **'A copy that Ares didn\'t install is there. Installing replaces it and keeps the old copy on the server.'**
+  /// **'A copy that Odin didn\'t install is there. Installing replaces it and keeps the old copy on the server.'**
   String get ng_boosterhost_unmanaged;
 
   /// No description provided for @ng_boosterhost_schedule.
@@ -37208,7 +37208,7 @@ abstract class AppLocalizations {
   /// No description provided for @maint_queue_confirm_body.
   ///
   /// In en, this message translates to:
-  /// **'Ares will check every 5 minutes and install the update once nothing is running (your gateway will restart briefly). If the update fails its check, it rolls back automatically. The queue expires after 7 days and removes itself afterwards.'**
+  /// **'Odin will check every 5 minutes and install the update once nothing is running (your gateway will restart briefly). If the update fails its check, it rolls back automatically. The queue expires after 7 days and removes itself afterwards.'**
   String get maint_queue_confirm_body;
 
   /// No description provided for @maint_queue_confirm_cancel_title.
@@ -37493,16 +37493,16 @@ abstract class AppLocalizations {
   /// **'Connections that use built-in Tailscale now connect for chat and voice, and the Kanban unavailable notice can be dismissed or turned off.'**
   String get whats_new_540_tailnet;
 
-  /// What's new item for 5.4.0: While your car is connected, replies reach it to be read aloud even when Ares is open on your phone (Settings › Notifications). Shown on Android only.
+  /// What's new item for 5.4.0: While your car is connected, replies reach it to be read aloud even when Odin is open on your phone (Settings › Notifications). Shown on Android only.
   ///
   /// In en, this message translates to:
-  /// **'While your car is connected, replies reach it to be read aloud even when Ares is open on your phone (Settings › Notifications).'**
+  /// **'While your car is connected, replies reach it to be read aloud even when Odin is open on your phone (Settings › Notifications).'**
   String get whats_new_540_car;
 
-  /// What's new item for 5.4.1: Server update: if your server gets busy just as an update is about to install, Ares now waits and tries again instead of stopping with an error.
+  /// What's new item for 5.4.1: Server update: if your server gets busy just as an update is about to install, Odin now waits and tries again instead of stopping with an error.
   ///
   /// In en, this message translates to:
-  /// **'Server update: if your server gets busy just as an update is about to install, Ares now waits and tries again instead of stopping with an error.'**
+  /// **'Server update: if your server gets busy just as an update is about to install, Odin now waits and tries again instead of stopping with an error.'**
   String get whats_new_541_server_update_retry;
 
   /// Tooltip of the button in a group chat header that opens the popup listing the group's tasks.
@@ -37673,22 +37673,22 @@ abstract class AppLocalizations {
   /// **'Group tasks: tap the tasks button at the top of a group chat to see every task and who has it. Blocked tasks show in red, and you can answer and unblock them right there. You can also assign or reassign agents.'**
   String get whats_new_550_group_tasks;
 
-  /// What's New 5.5.1 (phones and tablets with built-in Tailscale only): a failed first server check keeps the device's tailnet identity so a retry needs no new auth key; the connection stays up in the background; a refused key is reported. Keep 'Tailscale', 'tailnet' and 'Ares' untranslated. Do not name any operating system or store.
+  /// What's New 5.5.1 (phones and tablets with built-in Tailscale only): a failed first server check keeps the device's tailnet identity so a retry needs no new auth key; the connection stays up in the background; a refused key is reported. Keep 'Tailscale', 'tailnet' and 'Odin' untranslated. Do not name any operating system or store.
   ///
   /// In en, this message translates to:
-  /// **'Built-in Tailscale: if the first check of your server fails, Ares keeps this device\'s place in your tailnet, so trying again no longer needs a new auth key. The connection also stays up while Ares is in the background, and a refused auth key now says so.'**
+  /// **'Built-in Tailscale: if the first check of your server fails, Odin keeps this device\'s place in your tailnet, so trying again no longer needs a new auth key. The connection also stays up while Odin is in the background, and a refused auth key now says so.'**
   String get whats_new_551_tailscale;
 
-  /// What is new in 5.5.9 (desktop computers only): Ares can work as a small message box opened from its menu bar or system tray icon. Use the same words as desktop_integration_title and desktop_panel_setting_*. Do not name an operating system or store.
+  /// What is new in 5.5.9 (desktop computers only): Odin can work as a small message box opened from its menu bar or system tray icon. Use the same words as desktop_integration_title and desktop_panel_setting_*. Do not name an operating system or store.
   ///
   /// In en, this message translates to:
-  /// **'Write from the menu bar or system tray: turn it on in Settings → Desktop integration, then click the Ares icon and type. The small box grows to show the reply, and one button opens the full window.'**
+  /// **'Write from the menu bar or system tray: turn it on in Settings → Desktop integration, then click the Odin icon and type. The small box grows to show the reply, and one button opens the full window.'**
   String get whats_new_559_menu_bar;
 
   /// What is new in 5.5.9 (every platform): updated SSH and live voice (WebRTC) components. Do not name an operating system or store, and do not promise a speed or reliability gain.
   ///
   /// In en, this message translates to:
-  /// **'Connection updates: SSH connections and live voice now run on newer versions of the components Ares uses for them.'**
+  /// **'Connection updates: SSH connections and live voice now run on newer versions of the components Odin uses for them.'**
   String get whats_new_559_connections;
 
   /// What is new in 5.5.8 (every platform): room task boards and task lists recover cleanly after reconnecting, catch up on missed task updates, and show accurate blocked-task counts without stale old snapshots. Do not name an operating system or store, and do not claim a server update or historical task repair ships automatically.
@@ -37703,10 +37703,10 @@ abstract class AppLocalizations {
   /// **'Chat and history polish: Clarify reply actions stay visible on short screens, token counts use thousands separators, copied text skips list markers, the history scrubber is tidier without the earlier-history banner, and tool runs and summary cards stay tidy.'**
   String get whats_new_557_polish_history;
 
-  /// What is new in 5.5.7 (devices supporting a system digital assistant app only): optional default digital assistant shortcut opens Ares directly without auto-listening or reading the screen. Keep 'Ares' untranslated; do not name an operating system or store.
+  /// What is new in 5.5.7 (devices supporting a system digital assistant app only): optional default digital assistant shortcut opens Odin directly without auto-listening or reading the screen. Keep 'Odin' untranslated; do not name an operating system or store.
   ///
   /// In en, this message translates to:
-  /// **'Digital assistant shortcut: you can set Ares as your device\'s default digital assistant app so the system assistant gesture opens Ares. It opens the app only and does not auto-listen or read your screen.'**
+  /// **'Digital assistant shortcut: you can set Odin as your device\'s default digital assistant app so the system assistant gesture opens Odin. It opens the app only and does not auto-listen or read your screen.'**
   String get whats_new_557_assistant_launch;
 
   /// What is new in 5.5.6: responsive groups, receipt-confirmed messages, custom model entry and changes since 5.5.5.
@@ -37733,16 +37733,16 @@ abstract class AppLocalizations {
   /// **'Guided first run: choose where Hermes runs, install it on a computer over SSH or with a command or QR code, then connect Nous Portal and set up your first agent.'**
   String get whats_new_552_first_run;
 
-  /// What's New 5.5.2: existing Hermes and agent SOUL stay unchanged. Keep Ares, Hermes and SOUL untranslated; do not name an operating system or store.
+  /// What's New 5.5.2: existing Hermes and agent SOUL stay unchanged. Keep Odin, Hermes and SOUL untranslated; do not name an operating system or store.
   ///
   /// In en, this message translates to:
-  /// **'Safe setup: if Hermes is already installed, Ares leaves it alone — no reinstall, password change or restart. Your agent\'s existing SOUL is preserved too.'**
+  /// **'Safe setup: if Hermes is already installed, Odin leaves it alone — no reinstall, password change or restart. Your agent\'s existing SOUL is preserved too.'**
   String get whats_new_552_existing;
 
-  /// What's New 5.5.2: Nous sign-in state refreshes after browser return; desktop browser and Copy behaviour. Keep Nous, Ares and Copy untranslated where natural; do not name an operating system or store.
+  /// What's New 5.5.2: Nous sign-in state refreshes after browser return; desktop browser and Copy behaviour. Keep Nous, Odin and Copy untranslated where natural; do not name an operating system or store.
   ///
   /// In en, this message translates to:
-  /// **'Nous sign-in now refreshes when you return from the browser, without restarting Ares. Desktop setup uses the system browser and Copy instead of a phone share sheet.'**
+  /// **'Nous sign-in now refreshes when you return from the browser, without restarting Odin. Desktop setup uses the system browser and Copy instead of a phone share sheet.'**
   String get whats_new_552_nous;
 
   /// What's New 5.5.2: delete a group task from its menu, with confirmation and a running-task warning.
@@ -37787,7 +37787,7 @@ abstract class AppLocalizations {
   /// **'Marks a reply that needs a decision or is waiting on you.'**
   String get ng_asks_you_highlight_summary;
 
-  /// First-run welcome subtitle under the Ares logo.
+  /// First-run welcome subtitle under the Odin logo.
   ///
   /// In en, this message translates to:
   /// **'Your Hermes agent, on this device and everywhere you work.'**
@@ -37808,7 +37808,7 @@ abstract class AppLocalizations {
   /// First-run welcome: small footnote.
   ///
   /// In en, this message translates to:
-  /// **'Ares is an independent app for Hermes Agent by Nous Research.'**
+  /// **'Odin is an independent app for Hermes Agent by Nous Research.'**
   String get ng_fr_welcome_footnote;
 
   /// First-run: title of the choose-a-place step.
@@ -37820,7 +37820,7 @@ abstract class AppLocalizations {
   /// First-run: body of the choose-a-place step.
   ///
   /// In en, this message translates to:
-  /// **'Hermes is the agent and Ares is how you talk to it. You can add more places later.'**
+  /// **'Hermes is the agent and Odin is how you talk to it. You can add more places later.'**
   String get ng_fr_where_body;
 
   /// First-run place option: run Hermes on the phone.
@@ -37844,7 +37844,7 @@ abstract class AppLocalizations {
   /// First-run place option subtitle for a computer.
   ///
   /// In en, this message translates to:
-  /// **'Install Hermes on your Mac, Linux or Windows computer. Ares can do it for you over SSH.'**
+  /// **'Install Hermes on your Mac, Linux or Windows computer. Odin can do it for you over SSH.'**
   String get ng_fr_where_computer_body;
 
   /// First-run place option: Hermes already runs somewhere.
@@ -37865,7 +37865,7 @@ abstract class AppLocalizations {
   /// **'Install Hermes on your computer'**
   String get ng_fr_install_title;
 
-  /// Install step tab: Ares installs over SSH.
+  /// Install step tab: Odin installs over SSH.
   ///
   /// In en, this message translates to:
   /// **'Install for me'**
@@ -37886,7 +37886,7 @@ abstract class AppLocalizations {
   /// Install over SSH: explanation.
   ///
   /// In en, this message translates to:
-  /// **'Ares signs in to your Mac or Linux computer over SSH, runs the official Hermes installer and sets up sign-in for this phone. It takes about five minutes.'**
+  /// **'Odin signs in to your Mac or Linux computer over SSH, runs the official Hermes installer and sets up sign-in for this phone. It takes about five minutes.'**
   String get ng_fr_ssh_body;
 
   /// Install over SSH: how to enable SSH on a Mac.
@@ -37910,7 +37910,7 @@ abstract class AppLocalizations {
   /// SSH sign-in dialog body for installing Hermes.
   ///
   /// In en, this message translates to:
-  /// **'Sign in with the username and password you use on that computer. Ares uses the password once and never saves it.'**
+  /// **'Sign in with the username and password you use on that computer. Odin uses the password once and never saves it.'**
   String get ng_fr_ssh_dialog_body;
 
   /// SSH dialog: helper under the host field.
@@ -37970,7 +37970,7 @@ abstract class AppLocalizations {
   /// Install error.
   ///
   /// In en, this message translates to:
-  /// **'Ares can install over SSH on a Mac or Linux. On Windows, use the command instead.'**
+  /// **'Odin can install over SSH on a Mac or Linux. On Windows, use the command instead.'**
   String get ng_fr_err_unsupported_os;
 
   /// Install error.
@@ -38042,7 +38042,7 @@ abstract class AppLocalizations {
   /// Install command step 3.
   ///
   /// In en, this message translates to:
-  /// **'3. Keep this screen open. Ares looks for Hermes on your Wi-Fi.'**
+  /// **'3. Keep this screen open. Odin looks for Hermes on your Wi-Fi.'**
   String get ng_fr_cmd_step3;
 
   /// Share the install commands.
@@ -38240,7 +38240,7 @@ abstract class AppLocalizations {
   /// Nous step: provider sign-in needs HTTPS; run the sign-in on the computer instead.
   ///
   /// In en, this message translates to:
-  /// **'This computer is reached over your network without HTTPS, so Ares can\'t run the Nous sign-in from here. Run this on that computer, then check again:'**
+  /// **'This computer is reached over your network without HTTPS, so Odin can\'t run the Nous sign-in from here. Run this on that computer, then check again:'**
   String get ng_fr_nous_on_computer;
 
   /// Nous step: re-check the Nous sign-in.
@@ -38270,13 +38270,13 @@ abstract class AppLocalizations {
   /// SSH install found an existing Hermes and changed nothing.
   ///
   /// In en, this message translates to:
-  /// **'Hermes is already on {host}. Ares left it as it is: sign in with the details that computer already uses.'**
+  /// **'Hermes is already on {host}. Odin left it as it is: sign in with the details that computer already uses.'**
   String ng_fr_ssh_existing(String host);
 
   /// Install error: an existing Hermes is not reachable from the network; nothing was changed.
   ///
   /// In en, this message translates to:
-  /// **'Hermes is already on that computer, but this phone can\'t reach it. Ares won\'t change an existing Hermes: run hermes webapp --host 0.0.0.0 on it yourself, or use the Command tab.'**
+  /// **'Hermes is already on that computer, but this phone can\'t reach it. Odin won\'t change an existing Hermes: run hermes webapp --host 0.0.0.0 on it yourself, or use the Command tab.'**
   String get ng_fr_err_existing_unreachable;
 
   /// Section heading for chats that do not belong to any project when grouping chats by project.
