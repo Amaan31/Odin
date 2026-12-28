@@ -250,7 +250,7 @@
   "setup_interface_title": "Choose your interface",
   "setup_interface_classic": "Classic",
   "setup_interface_nextgen": "NextGen",
-  "setup_interface_classic_description": "The original Ares workspace, with full connection controls and every Classic setting.",
+  "setup_interface_classic_description": "The original Odin workspace, with full connection controls and every Classic setting.",
   "setup_interface_nextgen_description": "A newer look with one dashboard sign-in, live plans, subagents and notifications.",
   "setup_interface_switch_later": "You can switch at any time in Settings.",
   "ng_confirm_model_switch": "Switch model?",
@@ -705,14 +705,14 @@
   "gateway_connected_but_the_dashboard_could_not_be_reached_or": "Gateway connected, but the dashboard could not be reached or authenticated. Check the dashboard details, or clear them to skip.",
   "gateway_path_prefix": "Gateway path prefix",
   "go_to_end": "Go to end",
-  "hermes_agent": "Ares - formerly Hermes Android",
-  "hermes_agent_for_android": "Ares - formerly Hermes Android",
+  "hermes_agent": "Odin",
+  "hermes_agent_for_android": "Odin",
   "hermes_could_not_accept_the_answer_please_try_again": "Hermes could not accept the answer. Please try again.",
   "hermes_could_not_load_your_saved_connections": "Hermes could not load your saved connections",
   "hermes_did_not_accept_the_response_please_try_again": "Hermes did not accept the response. Please try again.",
   "hermes_is_responding": "Hermes is responding…",
   "hermes_is_waiting_for_input": "Hermes is waiting for input…",
-  "hermes_keeps_android_accessibility_text_scaling_active": "Ares keeps Android accessibility text scaling active.",
+  "hermes_keeps_android_accessibility_text_scaling_active": "Odin keeps Android accessibility text scaling active.",
   "hermes_needs_your_input": "Hermes needs your input",
   "hermes_profile_optional": "Hermes profile (optional)",
   "hermes_profile_must_be_a_plain_profile_name_such_as": "Hermes profile must be a plain profile name such as \"sol\", not a path.",
@@ -828,8 +828,8 @@
   "nothing_needs_you": "Nothing needs you",
   "nothing_to_migrate": "Nothing to migrate",
   "notifications": "Notifications",
-  "windows_notifications_blocked": "Notifications are unavailable. Use the installed Ares app and check Settings → System → Notifications in Windows.",
-  "windows_notification_diagnostics": "What Ares submitted to Windows",
+  "windows_notifications_blocked": "Notifications are unavailable. Use the installed Odin app and check Settings → System → Notifications in Windows.",
+  "windows_notification_diagnostics": "What Odin submitted to Windows",
   "chat_activity_share": "Share chat activity",
   "chat_activity_share_hint": "Tell a compatible connected gateway when you are using this chat, so its phone notification plugin can avoid duplicate alerts. No keys or message text are sent.",
   "completion_sound": "Completion sound",
@@ -841,7 +841,7 @@
   "completion_sound_scope_android": "Plays for finished replies, the test notification and inside the app. Approvals, other alerts, background notifications from the server and Android Auto messages keep their usual sound.",
   "notification_open_action": "Open",
   "app_sounds_mute": "Mute app sounds",
-  "app_sounds_mute_hint": "Stops the completion sound Ares plays while it is open. Notifications keep their own sound.",
+  "app_sounds_mute_hint": "Stops the completion sound Odin plays while it is open. Notifications keep their own sound.",
   "notifications_permission_denied": "Notifications are blocked at the OS level. Enable them for this app in Android settings.",
   "off_no_thinking": "Off (no thinking)",
   "offline_showing_the_last_known_activity": "Offline — showing the last known activity.",
@@ -1231,7 +1231,7 @@
   "tailnet_retry": "Retry start",
   "tailnet_forget": "Forget node",
   "tailnet_forget_title": "Forget this Tailscale node?",
-  "tailnet_forget_body": "Ares will log the node out, close its proxy, disable this connection’s opt-in, and erase the saved auth key. Reusable node state cannot be restored after a successful logout.",
+  "tailnet_forget_body": "Odin will log the node out, close its proxy, disable this connection’s opt-in, and erase the saved auth key. Reusable node state cannot be restored after a successful logout.",
   "tailnet_forget_confirm": "Forget node",
   "tailnet_cancel": "Cancel",
   "tailnet_acl_guidance": "Use a tagged, reusable auth key restricted to this device. The tailnet ACL must allow this node to reach only the Hermes host and port. External URLs, browser sign-in, WebRTC, and radio are not routed.",
@@ -1411,7 +1411,7 @@
   "provider_oauth_more_subtitle": "Manage provider login on your Hermes host",
   "provider_oauth_settings_subtitle": "Sign in on your Hermes host; provider tokens stay off this device",
   "provider_oauth_intro": "Sign in with your provider in an external browser. Tokens are stored only on your Hermes host, not this device. Signing in does not select a chat model in this app.",
-  "provider_oauth_browser_instruction": "Authorize {provider} in the browser. If Ares does not reopen automatically, copy the full redirect URL or authorization code and paste it below.",
+  "provider_oauth_browser_instruction": "Authorize {provider} in the browser. If Odin does not reopen automatically, copy the full redirect URL or authorization code and paste it below.",
   "@provider_oauth_browser_instruction": {
     "placeholders": {
       "provider": {
@@ -1875,7 +1875,7 @@
   "ng_check_the_address_and_that_the": "Check the address and that the proxy forwards to the dashboard.",
   "ng_use_the_same_network_as_the": "Use the same network as the server, and start the dashboard with --host 0.0.0.0 so other devices can reach it.",
   "ng_check_the_address_vpn_or_tailscale": "Check the address, VPN or Tailscale connection.",
-  "ng_misc_tailnet_not_running": "Embedded Tailscale isn't running for this connection, so Ares didn't try the normal network. Start it again from Settings → Connections.",
+  "ng_misc_tailnet_not_running": "Embedded Tailscale isn't running for this connection, so Odin didn't try the normal network. Start it again from Settings → Connections.",
   "@ng_misc_tailnet_not_running": {
     "description": "Connection check: the connection uses embedded Tailscale but the in-app node is not running, so nothing was sent over the normal network."
   },
@@ -2251,7 +2251,7 @@
   },
   "ng_wrong_username_or_password": "Wrong username or password.",
   "ng_too_many_attempts_wait_a_moment": "Too many attempts. Wait a moment and try again.",
-  "ng_welcome_to_hermes": "Welcome to Ares",
+  "ng_welcome_to_hermes": "Welcome to Odin",
   "ng_add_a_gateway": "Add a gateway",
   "ng_connect_to_your_hermes_agent_dashboard": "Connect to your Hermes Agent dashboard. One address and one sign-in reach your chats, tools and settings. Nothing is sent until you sign in.",
   "ng_connect_to_another_hermes_agent_dashboard": "Connect to another Hermes Agent dashboard. You stay signed in to the ones you saved.",
@@ -2452,7 +2452,7 @@
   "ng_scroll_reply_start_title": "Keep the start of new replies in view",
   "ng_scroll_reply_start_hint": "While a reply streams, stop following it once its first line reaches the top, so it reads from the start. Off follows replies to the end.",
   "ng_bubbles_title": "Agent bubbles",
-  "ng_bubbles_subtitle": "Show floating bubbles for pinned agents when Ares is minimised. Tap a bubble to open a quick chat over other apps.",
+  "ng_bubbles_subtitle": "Show floating bubbles for pinned agents when Odin is minimised. Tap a bubble to open a quick chat over other apps.",
   "ng_bubbles_none_pinned": "No agents pinned yet. Pin agents from the Agents menu to show them as bubbles.",
   "ng_bubbles_pinned_count": "Pinned bubbles ({count}/{max})",
   "@ng_bubbles_pinned_count": {
@@ -2465,12 +2465,12 @@
       }
     }
   },
-  "ng_bubbles_android_allowed": "Android Bubbles are allowed for Ares.",
+  "ng_bubbles_android_allowed": "Android Bubbles are allowed for Odin.",
   "ng_bubbles_android_allow": "Allow Bubbles in Android notification settings so pinned agents can float over other apps.",
   "ng_bubbles_android_settings": "Bubble settings",
   "ng_bubbles_hide": "Hide bubbles",
   "ng_bubbles_working": "Working…",
-  "ng_bubbles_open_in_ares": "Open in Ares",
+  "ng_bubbles_open_in_ares": "Open in Odin",
   "ng_bubbles_collapse": "Collapse",
   "ng_bubbles_start_chat": "Start a quick chat with {name}",
   "@ng_bubbles_start_chat": {
@@ -3049,29 +3049,29 @@
   "ng_unread_finished": "Finished, unread reply",
   "ng_unread_updates": "Running, unread updates",
   "ng_notifications": "Notifications",
-  "ng_notifications_hint": "Replies and requests while Ares is in the background",
+  "ng_notifications_hint": "Replies and requests while Odin is in the background",
   "ng_notify_replies": "Replies",
   "ng_notify_replies_hint": "When a turn finishes or fails in the open chat",
   "ng_notify_requests": "Approvals and questions",
   "ng_notify_requests_hint": "A heads-up when the agent waits on you, with Allow once and Deny",
   "ng_keep_running": "Stay connected while a reply runs",
   "ng_keep_running_hint": "Keeps the connection open in the background until the reply finishes, with a quiet notification",
-  "ng_misc_push_shortcut_title": "Notifications when Ares is closed",
+  "ng_misc_push_shortcut_title": "Notifications when Odin is closed",
   "@ng_misc_push_shortcut_title": {
     "description": "Settings > Background work: row that opens the server push setup under Notifications."
   },
-  "ng_misc_push_shortcut_hint": "The switch above only keeps a reply you started running. To be notified after Ares is closed, set up server push under Notifications.",
+  "ng_misc_push_shortcut_hint": "The switch above only keeps a reply you started running. To be notified after Odin is closed, set up server push under Notifications.",
   "@ng_misc_push_shortcut_hint": {
     "description": "Settings > Background work: explains that the keep-alive switch only covers a reply in progress and that push setup lives under Notifications."
   },
   "ng_battery_settings": "Battery optimisation",
-  "ng_battery_settings_hint": "Let Ares run in the background so notifications arrive on time",
+  "ng_battery_settings_hint": "Let Odin run in the background so notifications arrive on time",
   "ng_send_test_notification": "Send a test notification",
-  "ng_test_notification_title": "Ares notifications work",
+  "ng_test_notification_title": "Odin notifications work",
   "ng_test_notification_body": "Replies and requests will show up like this.",
   "ng_test_notification_sent": "Test notification sent",
   "ng_notifications_blocked": "Notifications are blocked. Allow them in Android settings.",
-  "ng_notifications_off_hint": "Notifications are off, so nothing is posted while Ares is in the background.",
+  "ng_notifications_off_hint": "Notifications are off, so nothing is posted while Odin is in the background.",
   "ng_insights_building": "Building the report. A long period can take up to a minute the first time.",
   "ng_insights_timed_out": "The gateway took too long to build this report. Try again, or pick a shorter period.",
   "ng_dock_goal_active": "Goal active",
@@ -3138,7 +3138,7 @@
     }
   },
   "ng_recent_notifications": "Recent notifications",
-  "ng_recent_notifications_hint": "What Ares tried to post and whether Android showed it",
+  "ng_recent_notifications_hint": "What Odin tried to post and whether Android showed it",
   "ng_recent_notifications_empty": "Nothing yet. Attempts appear here once a reply, question or failure would notify you.",
   "ng_notify_permission_granted": "Permission granted",
   "ng_notify_permission_denied": "Permission denied",
@@ -3373,7 +3373,7 @@
   "appearance_send_to_the_open_chat": "Send to the open chat",
   "appearance_tour_theme_body": "Import a VS Code colour theme from a file on this device, then choose which variant to keep.",
   "appearance_tour_fonts_title": "Reading fonts",
-  "appearance_tour_fonts_body": "Chat prose and terminal code use separate faces shipped with Ares.",
+  "appearance_tour_fonts_body": "Chat prose and terminal code use separate faces shipped with Odin.",
   "appearance_tour_direction_title": "Transcript direction",
   "appearance_tour_direction_body": "Leave this on automatic, or force the transcript left to right or right to left.",
   "appearance_tour_pet_title": "Companion",
@@ -3547,7 +3547,7 @@
   "render_widget_invalid": "This request could not be sent",
   "render_inspected_image": "Inspected image",
   "render_contributions": "Contributions",
-  "render_contributions_intro": "Only contributions compiled into Ares can add to a reply. Chat text cannot register one, and a grant applies to this connection only.",
+  "render_contributions_intro": "Only contributions compiled into Odin can add to a reply. Chat text cannot register one, and a grant applies to this connection only.",
   "render_grant_plugin": "Grant {name}",
   "@render_grant_plugin": {
     "placeholders": {
@@ -3582,18 +3582,18 @@
   "custom_headers_label": "Custom headers (optional)",
   "custom_headers_helper": "One per line, e.g. X-Custom: value. Forbidden headers are rejected.",
   "custom_headers_hint": "e.g. X-Custom-Header: value",
-  "desktop_tray_open": "Open Ares",
+  "desktop_tray_open": "Open Odin",
   "desktop_tray_new_chat": "New chat",
   "desktop_tray_quick_entry": "Quick entry…",
   "desktop_tray_pause_notifications": "Pause notifications",
-  "desktop_tray_quit": "Quit Ares",
+  "desktop_tray_quit": "Quit Odin",
   "desktop_integration_title": "Desktop integration",
-  "desktop_tray_setting": "Show Ares in the tray or menu bar",
-  "desktop_tray_setting_help": "Open Ares, start a chat, open quick entry, pause notifications or quit from the icon.",
+  "desktop_tray_setting": "Show Odin in the tray or menu bar",
+  "desktop_tray_setting_help": "Open Odin, start a chat, open quick entry, pause notifications or quit from the icon.",
   "desktop_close_to_tray_setting": "Keep running in the tray when the window closes",
-  "desktop_tray_unsupported": "This desktop has no system tray Ares can use.",
+  "desktop_tray_unsupported": "This desktop has no system tray Odin can use.",
   "quick_entry_title": "Quick entry",
-  "quick_entry_hint": "Type a prompt for Ares…",
+  "quick_entry_hint": "Type a prompt for Odin…",
   "quick_entry_submit": "Put in composer",
   "quick_entry_never_sends": "Enter puts the text in the chat's composer. Nothing is sent until you press Send.",
   "quick_entry_unavailable": "Quick entry couldn't open. Try again.",
@@ -3618,7 +3618,7 @@
   "desktop_hotkey_no_modifier": "Include Cmd, Ctrl or Alt.",
   "desktop_hotkey_super_key": "The Windows or Super key is reserved for the system.",
   "desktop_hotkey_reserved": "The system already uses this shortcut.",
-  "desktop_hotkey_in_app": "Ares already uses this shortcut for {action}.",
+  "desktop_hotkey_in_app": "Odin already uses this shortcut for {action}.",
   "@desktop_hotkey_in_app": {
     "placeholders": {
       "action": {
@@ -3628,9 +3628,9 @@
   },
   "desktop_hotkey_change": "Change",
   "desktop_hotkey_reset": "Use default",
-  "desktop_panel_setting_mac": "Use Ares from the menu bar",
-  "desktop_panel_setting_pc": "Use Ares from the system tray",
-  "desktop_panel_setting_help": "Ares becomes a small message box. Click its icon to type, and open the full window only when you need it.",
+  "desktop_panel_setting_mac": "Use Odin from the menu bar",
+  "desktop_panel_setting_pc": "Use Odin from the system tray",
+  "desktop_panel_setting_help": "Odin becomes a small message box. Click its icon to type, and open the full window only when you need it.",
   "desktop_panel_hotkey_help": "Press {shortcut} anywhere to open the message box.",
   "@desktop_panel_hotkey_help": {
     "placeholders": {
@@ -3646,7 +3646,7 @@
   "capture_screen_unavailable": "Screen capture isn't available on this desktop.",
   "capture_screen_failed": "Couldn't capture the screen. Try again.",
   "capture_permission_title": "Allow screen recording",
-  "capture_permission_body": "To capture a window, Ares needs the Screen Recording permission. Turn on Ares in System Settings > Privacy & Security > Screen Recording, then try again.",
+  "capture_permission_body": "To capture a window, Odin needs the Screen Recording permission. Turn on Odin in System Settings > Privacy & Security > Screen Recording, then try again.",
   "capture_open_settings": "Open System Settings",
   "keep_awake_title": "Keep computer awake",
   "keep_awake_title_mobile": "Keep screen on",
@@ -3655,10 +3655,10 @@
   "keep_awake_mode_always": "Always",
   "keep_awake_off_help": "Never block system sleep (default).",
   "keep_awake_while_working_help": "Prevent idle sleep only while an agent turn is running.",
-  "keep_awake_always_help": "Prevent idle sleep while Ares is open on this device.",
+  "keep_awake_always_help": "Prevent idle sleep while Odin is open on this device.",
   "keep_awake_off_help_mobile": "Let the screen turn off as usual (default).",
-  "keep_awake_while_working_help_mobile": "Keep the screen on while an agent turn is running and Ares is open.",
-  "keep_awake_always_help_mobile": "Keep the screen on while Ares is open.",
+  "keep_awake_while_working_help_mobile": "Keep the screen on while an agent turn is running and Odin is open.",
+  "keep_awake_always_help_mobile": "Keep the screen on while Odin is open.",
   "ng_token_gateway_has_no_sign_in": "This gateway has no sign-in, so it can't check a deployment token. Turn on dashboard authentication on the host (or update Hermes), then try again.",
   "palette_open": "App command palette",
   "palette_no_matches": "No matching actions",
@@ -4382,7 +4382,7 @@
   "ng_bots_stop_human_held": "Someone is controlling this screen. Stopping it ends their session and closes everything open on it.",
   "ng_bots_stop_body": "Everything open on the bot’s screen is closed.",
   "ng_bots_stop_refused": "Stop refused",
-  "ng_bots_take_over_reason": "Take over from Ares",
+  "ng_bots_take_over_reason": "Take over from Odin",
   "ng_bots_take_over_failed": "Take over failed: {error}",
   "@ng_bots_take_over_failed": {
     "placeholders": {
@@ -6704,9 +6704,9 @@
   "@release_core_fleet_screen_open_this_gateway_on_launch": {
     "description": "Shared fleet screen user interface: Open this gateway on launch"
   },
-  "release_core_fleet_screen_primary_for_ares_does_not_change_the_last": "Primary for Ares; does not change the last-used gateway.",
+  "release_core_fleet_screen_primary_for_ares_does_not_change_the_last": "Primary for Odin; does not change the last-used gateway.",
   "@release_core_fleet_screen_primary_for_ares_does_not_change_the_last": {
-    "description": "Shared fleet screen user interface: Primary for Ares; does not change the last-used gateway."
+    "description": "Shared fleet screen user interface: Primary for Odin; does not change the last-used gateway."
   },
   "release_core_fleet_screen_reconnect_in_fleet_on_launch": "Reconnect in fleet on launch",
   "@release_core_fleet_screen_reconnect_in_fleet_on_launch": {
@@ -6740,9 +6740,9 @@
   "@release_core_fleet_updates_screen_update_these_remote_gateways": {
     "description": "Shared fleet updates screen user interface: Update these remote gateways?"
   },
-  "release_core_fleet_updates_screen_this_can_restart_the_backend_and_interrupt_other": "This can restart the backend and interrupt other users. It will not update Ares.\n\n{gateways}",
+  "release_core_fleet_updates_screen_this_can_restart_the_backend_and_interrupt_other": "This can restart the backend and interrupt other users. It will not update Odin.\n\n{gateways}",
   "@release_core_fleet_updates_screen_this_can_restart_the_backend_and_interrupt_other": {
-    "description": "Shared fleet updates screen user interface: This can restart the backend and interrupt other users. It will not update Ares.\n\n{value1}",
+    "description": "Shared fleet updates screen user interface: This can restart the backend and interrupt other users. It will not update Odin.\n\n{value1}",
     "placeholders": {
       "gateways": {
         "type": "String"
@@ -8075,7 +8075,7 @@
       }
     }
   },
-  "ng_release_notification_foreground": "Ares was on screen",
+  "ng_release_notification_foreground": "Odin was on screen",
   "@ng_release_notification_foreground": {
     "description": "NextGen recent-notification diagnostic explaining why a foreground reply did not notify.",
     "placeholders": {}
@@ -9323,9 +9323,9 @@
   "@rel_admin_credit_continuation_updated": {
     "description": "Release administration: Credit continuation updated."
   },
-  "rel_admin_this_plan_change_is_not_confirmed_from_ares": "This plan change is not confirmed from Ares.",
+  "rel_admin_this_plan_change_is_not_confirmed_from_ares": "This plan change is not confirmed from Odin.",
   "@rel_admin_this_plan_change_is_not_confirmed_from_ares": {
-    "description": "Release administration: This plan change is not confirmed from Ares."
+    "description": "Release administration: This plan change is not confirmed from Odin."
   },
   "rel_admin_this_change_is_scheduled_confirm_to_apply_it": "This change is scheduled. Confirm to apply it.",
   "@rel_admin_this_change_is_scheduled_confirm_to_apply_it": {
@@ -10133,9 +10133,9 @@
       }
     }
   },
-  "rel_admin_backup_warning": "This is not an Ares settings backup. Save all profiles, sessions and credentials on {gateway}. The archive is sensitive.",
+  "rel_admin_backup_warning": "This is not an Odin settings backup. Save all profiles, sessions and credentials on {gateway}. The archive is sensitive.",
   "@rel_admin_backup_warning": {
-    "description": "Release administration: This is not an Ares settings backup. Save all profiles, sessions and credentials on {gateway}. The archive is sensitive.",
+    "description": "Release administration: This is not an Odin settings backup. Save all profiles, sessions and credentials on {gateway}. The archive is sensitive.",
     "placeholders": {
       "gateway": {
         "type": "String"
@@ -10534,9 +10534,9 @@
   "@rel_admin_files_restored_destination_gateway_needs_attention": {
     "description": "Release administration: Files restored; destination gateway needs attention."
   },
-  "rel_admin_transfer_sign_in": "Sign in to exactly one saved Ares connection for {origin}, then return here.",
+  "rel_admin_transfer_sign_in": "Sign in to exactly one saved Odin connection for {origin}, then return here.",
   "@rel_admin_transfer_sign_in": {
-    "description": "Release administration: Sign in to exactly one saved Ares connection for {origin}, then return here.",
+    "description": "Release administration: Sign in to exactly one saved Odin connection for {origin}, then return here.",
     "placeholders": {
       "origin": {
         "type": "String"
@@ -11640,7 +11640,7 @@
       }
     }
   },
-  "rel_ops_term_open_device_body": "This is the Ares device, not {connection}. The shell uses your app permissions and starts in app storage.",
+  "rel_ops_term_open_device_body": "This is the Odin device, not {connection}. The shell uses your app permissions and starts in app storage.",
   "@rel_ops_term_open_device_body": {
     "description": "Terminal page: open device body. Preserve server/user placeholder values.",
     "placeholders": {
@@ -11786,9 +11786,9 @@
   "@rel_ops_term_ssh_fingerprint_optional": {
     "description": "SSH terminal dialog: label for the optional host key fingerprint field. Keep SSH/SHA256 protocol notation unchanged."
   },
-  "rel_ops_term_ssh_fingerprint_auto_helper": "Leave blank: Ares confirms the server with your gateway, or asks you once.",
+  "rel_ops_term_ssh_fingerprint_auto_helper": "Leave blank: Odin confirms the server with your gateway, or asks you once.",
   "@rel_ops_term_ssh_fingerprint_auto_helper": {
-    "description": "SSH terminal dialog: helper under the optional fingerprint field explaining it can be left blank. Keep Ares and gateway product terms."
+    "description": "SSH terminal dialog: helper under the optional fingerprint field explaining it can be left blank. Keep Odin and gateway product terms."
   },
   "rel_ops_term_ssh_password": "SSH password (not saved)",
   "@rel_ops_term_ssh_password": {
@@ -12037,9 +12037,9 @@
   },
   "rel_ops_host_update": "Update remote Hermes",
   "@rel_ops_host_update": {
-    "description": "Start an update on the remote gateway host, not the Ares client."
+    "description": "Start an update on the remote gateway host, not the Odin client."
   },
-  "rel_ops_host_update_confirmation": "This starts an in-place update on the gateway host for {profile}. It does not update Ares on this device. Success is the matching update receipt, not the host staying reachable.",
+  "rel_ops_host_update_confirmation": "This starts an in-place update on the gateway host for {profile}. It does not update Odin on this device. Success is the matching update receipt, not the host staying reachable.",
   "@rel_ops_host_update_confirmation": {
     "description": "Remote Hermes update confirmation. Preserve the profile identifier verbatim.",
     "placeholders": {
@@ -12153,7 +12153,7 @@
   "@rel_ops_host_reset": {
     "description": "Remote memory file reset section and confirmation title."
   },
-  "rel_ops_host_reset_confirmation": "Delete the {targetName} memory file on {profile}? This cannot be undone from Ares.",
+  "rel_ops_host_reset_confirmation": "Delete the {targetName} memory file on {profile}? This cannot be undone from Odin.",
   "@rel_ops_host_reset_confirmation": {
     "description": "Destructive remote memory reset warning. Preserve the target token (memory, user or all) and profile identifier.",
     "placeholders": {
@@ -12181,7 +12181,7 @@
   "@rel_ops_host_share_not_redacted": {
     "description": "Diagnostic sharing is blocked without server confirmation of redaction."
   },
-  "rel_ops_host_scope": "These controls operate the remote gateway {connection} for {profile}, not this device and not the Ares client update.",
+  "rel_ops_host_scope": "These controls operate the remote gateway {connection} for {profile}, not this device and not the Odin client update.",
   "@rel_ops_host_scope": {
     "description": "Explain that controls target the named remote connection and profile, never this device. Preserve the connection label and profile identifier.",
     "placeholders": {
@@ -12625,7 +12625,7 @@
   "@rel_svc_push_no_transport_detected": {
     "description": "Empty mobile-push transport list guidance."
   },
-  "rel_svc_push_channel_turns_name": "Ares Turns",
+  "rel_svc_push_channel_turns_name": "Odin Turns",
   "@rel_svc_push_channel_turns_name": {
     "description": "OS notification channel name for completed turns."
   },
@@ -12633,7 +12633,7 @@
   "@rel_svc_push_channel_turns_description": {
     "description": "OS notification channel description for completed turns."
   },
-  "rel_svc_push_channel_attention_name": "Ares Attention",
+  "rel_svc_push_channel_attention_name": "Odin Attention",
   "@rel_svc_push_channel_attention_name": {
     "description": "OS notification channel name for requests needing attention."
   },
@@ -12641,7 +12641,7 @@
   "@rel_svc_push_channel_attention_description": {
     "description": "OS notification channel description for attention requests."
   },
-  "rel_svc_push_channel_background_name": "Ares Background",
+  "rel_svc_push_channel_background_name": "Odin Background",
   "@rel_svc_push_channel_background_name": {
     "description": "OS notification channel name for background work."
   },
@@ -12649,7 +12649,7 @@
   "@rel_svc_push_channel_background_description": {
     "description": "OS notification channel description for background work."
   },
-  "rel_svc_push_channel_notices_name": "Ares Notices",
+  "rel_svc_push_channel_notices_name": "Odin Notices",
   "@rel_svc_push_channel_notices_name": {
     "description": "OS notification channel name for credit and plugin notices."
   },
@@ -12880,7 +12880,7 @@
   "@rel_svc_backup_search_not_supported": {
     "description": "Dashboard does not support remote session search."
   },
-  "rel_svc_backup_search_redirected": "The dashboard redirected session search (HTTP {statusCode}). Ares does not follow redirects with saved credentials; check the connection address.",
+  "rel_svc_backup_search_redirected": "The dashboard redirected session search (HTTP {statusCode}). Odin does not follow redirects with saved credentials; check the connection address.",
   "@rel_svc_backup_search_redirected": {
     "description": "Session search refused an HTTP redirect to protect saved credentials.",
     "placeholders": {
@@ -13402,10 +13402,10 @@
     }
   },
   "fleet_managed_ssh_title": "Gateway-managed SSH",
-  "fleet_managed_ssh_intro": "Manage SSH hosts already saved on this gateway, from any device. Hermes must already be installed on the remote host. This starts or attaches an owned remote service, not an Ares chat connection. Managed updates and recovery are available only in native Desktop.",
+  "fleet_managed_ssh_intro": "Manage SSH hosts already saved on this gateway, from any device. Hermes must already be installed on the remote host. This starts or attaches an owned remote service, not an Odin chat connection. Managed updates and recovery are available only in native Desktop.",
   "fleet_managed_ssh_read": "Read saved SSH hosts",
-  "fleet_managed_ssh_trust": "On this first connection, the gateway will trust and remember this host’s SSH key. A later key change will be flagged and blocked. The gateway does not report the key fingerprint, so Ares cannot display or store it. Only continue if you trust this first connection.",
-  "fleet_managed_ssh_changed": "This host’s SSH key changed. Connection blocked. Someone with access to the gateway host must independently verify the new key fingerprint and remove the old trusted key there. Retry only after that verification and repair. Ares does not replace the trusted key.",
+  "fleet_managed_ssh_trust": "On this first connection, the gateway will trust and remember this host’s SSH key. A later key change will be flagged and blocked. The gateway does not report the key fingerprint, so Odin cannot display or store it. Only continue if you trust this first connection.",
+  "fleet_managed_ssh_changed": "This host’s SSH key changed. Connection blocked. Someone with access to the gateway host must independently verify the new key fingerprint and remove the old trusted key there. Retry only after that verification and repair. Odin does not replace the trusted key.",
   "fleet_managed_ssh_disconnect_warning": "Disconnect the SSH tunnel and stop the remote service owned by this gateway? This can interrupt other clients using that service.",
   "fleet_managed_ssh_verify": "Verify the key yourself instead",
   "fleet_managed_ssh_pending": "Waiting for the gateway: {seconds} s. Leaving this page does not cancel bootstrap. If the request fails, check status before retrying.",
@@ -13485,13 +13485,13 @@
   "@git_review_scope_incomplete": {
     "description": "Git review: a whole-list action was refused because some rows could not be shown."
   },
-  "release_chat_queued_prompt_delivery_uncertain": "The connection dropped while a queued prompt was being sent. Ares is checking whether Hermes received it and will not send it again until that is known.",
+  "release_chat_queued_prompt_delivery_uncertain": "The connection dropped while a queued prompt was being sent. Odin is checking whether Hermes received it and will not send it again until that is known.",
   "@release_chat_queued_prompt_delivery_uncertain": {
     "description": "Classic chat notice when a queued prompt was sent but the connection dropped before Hermes acknowledged it; the prompt is held, not resent, until recovery shows whether it ran."
   },
   "release_core_client_held_queue_bar_delivery_uncertain": "Checking whether this prompt was received",
   "@release_core_client_held_queue_bar_delivery_uncertain": {
-    "description": "Queued-prompt row status and disabled send tooltip while Ares checks whether an interrupted send reached Hermes."
+    "description": "Queued-prompt row status and disabled send tooltip while Odin checks whether an interrupted send reached Hermes."
   },
   "release_chat_queued_prompt_resend_uncertain": "This prompt may already have reached Hermes. Sending it again could run it twice.",
   "@release_chat_queued_prompt_resend_uncertain": {
@@ -13554,21 +13554,21 @@
   "@notification_connection_missing": {
     "description": "Snackbar when a tapped notification names a saved connection that has since been removed."
   },
-  "whats_new_title": "What's new in Ares",
+  "whats_new_title": "What's new in Odin",
   "whats_new_dismiss": "Got it",
   "whats_new_501_sidebar": "Swiping back from the left edge now opens the sidebar and keeps it open.",
-  "whats_new_501_popup": "After each update, Ares now shows you what changed.",
+  "whats_new_501_popup": "After each update, Odin now shows you what changed.",
   "whats_new_520_picker": "The model picker wheel has a new look: raised keys that slide into the screen, five models at a time, and a search for any model.",
   "whats_new_520_widgets": "Widgets in replies now run live in the chat instead of showing as plain text.",
   "whats_new_520_widgets_browser": "Widgets in replies can now be opened, running, in your browser.",
   "whats_new_520_context": "The context meter is now a thicker bar with a moving starfield, with the word Context and the percentage inside it.",
-  "whats_new_520_local_hermes": "Ares can now install and run Hermes on this computer, with local models. Find it under Run Hermes on this computer when you add a connection, or in Settings.",
+  "whats_new_520_local_hermes": "Odin can now install and run Hermes on this computer, with local models. Find it under Run Hermes on this computer when you add a connection, or in Settings.",
   "whats_new_520_install_game": "Installs and model downloads show how far along they are, and there is a small skateboard game to play while you wait.",
   "whats_new_520_agents": "Agents has a new home in the sidebar. Each agent wears the medallion of a Greek god, which you pick when you create it or from Change avatar, and a tap opens its chat.",
   "whats_new_520_skate": "Skate, a one-button skateboard game, is under More.",
   "whats_new_521_agents_status": "Agent avatars now show what each agent is doing: a green glow while it works, yellow while it waits for you, and red when its last turn failed. An agent's chat shows its avatar, name and status at the top.",
   "whats_new_521_agents_setup": "Pick an agent's model on the model wheel, and choose its god avatar when you create or edit it.",
-  "whats_new_521_bubbles": "Agent bubbles: turn them on in Settings and pinned agents stay on screen as chat bubbles while Ares is minimised. Tap one for a quick chat over whatever you are doing.",
+  "whats_new_521_bubbles": "Agent bubbles: turn them on in Settings and pinned agents stay on screen as chat bubbles while Odin is minimised. Tap one for a quick chat over whatever you are doing.",
   "whats_new_521_local_models": "Local models: cancel a download, a second tap says the model is already downloading, Gemma 4 E2B now uses tools, the speed counter works, and Hermes updates in place with only a few seconds' restart.",
   "whats_new_521_genui": "Cards from Hermes's GenUI boards show in the chat, and replies can have collapsible sections.",
   "whats_new_521_highlights": "A new chat setting turns off the highlight on chats with unread replies. Requests for your input and running chats stay marked.",
@@ -13577,10 +13577,10 @@
   "whats_new_522_fallbacks": "Give each agent its own fallback models in New agent and Edit profile. They are tried in order when the agent's model is unavailable.",
   "whats_new_522_fixes": "The Rooms tab loads rooms again, and the Clone from profile label is no longer hidden in New agent.",
   "whats_new_523_mentions": "Type @ in any chat to tag an agent. Agents now come first, with their avatar and live status, and the list shows more rows while the keyboard is open.",
-  "whats_new_524_questions": "Questions from an agent no longer disappear when you come back to Ares, and long answer options now wrap so you can read every word.",
+  "whats_new_524_questions": "Questions from an agent no longer disappear when you come back to Odin, and long answer options now wrap so you can read every word.",
   "whats_new_512_slider": "Dragging the thinking-effort slider to either end no longer replaces the model picker with a grey box.",
-  "whats_new_511_links": "File links in replies now open inside Ares instead of asking for another app. Email and phone links open too.",
-  "whats_new_510_nextgen": "Ares now uses the NextGen interface everywhere. Classic mode has been removed.",
+  "whats_new_511_links": "File links in replies now open inside Odin instead of asking for another app. Email and phone links open too.",
+  "whats_new_510_nextgen": "Odin now uses the NextGen interface everywhere. Classic mode has been removed.",
   "whats_new_510_picker": "New model picker wheel: spin to a provider, tap it, then pick a model. Back returns to the providers.",
   "whats_new_510_slider": "The thinking-effort slider is taller, with an animated starfield that speeds up as effort rises.",
   "whats_new_510_notifications": "Notification settings now fit on one page, and Android can receive server push through the Hermes Mobile connector.",
@@ -13626,7 +13626,7 @@
   "ng_local_run_on_device": "Run Hermes on this device",
   "ng_local_run_on_device_subtitle": "Experimental offline basic chat using an on-device model. No cloud fallback.",
   "ng_local_experimental_badge": "Experimental · Basic chat",
-  "ng_local_experimental_notice": "Experimental text-only local chat without agent tools or thinking mode. Runs only while Ares is in the foreground and never falls back to cloud or remote models.",
+  "ng_local_experimental_notice": "Experimental text-only local chat without agent tools or thinking mode. Runs only while Odin is in the foreground and never falls back to cloud or remote models.",
   "ng_local_single_model_notice": "This experimental build supports a single pinned model only (no model catalogue or search). No Hugging Face sign-in is required.",
   "ng_local_runtime_section": "Runtime & provenance",
   "ng_local_fork_commit": "Hermes fork",
@@ -13664,7 +13664,7 @@
   "ng_connector_unpair": "Unpair",
   "ng_connector_pairing": "Pairing…",
   "ng_connector_relay_missing": "Relay offline",
-  "ng_connector_relay_missing_hint": "The Ares push relay is not running on the server. Install it with {command}",
+  "ng_connector_relay_missing_hint": "The Odin push relay is not running on the server. Install it with {command}",
   "@ng_connector_relay_missing_hint": {
     "placeholders": {
       "command": {
@@ -13690,7 +13690,7 @@
   "ng_connector_checking": "Checking",
   "ng_connector_paired": "Paired",
   "ng_connector_not_paired": "Not paired",
-  "ng_connector_not_paired_hint": "Pair this phone to get notifications from the server, even when Ares is closed.",
+  "ng_connector_not_paired_hint": "Pair this phone to get notifications from the server, even when Odin is closed.",
   "ng_connector_missing": "Not installed",
   "ng_connector_unavailable": "Unavailable",
   "ng_connector_plugin_page": "Plugin page",
@@ -13774,10 +13774,10 @@
   "ng_local_unsupported_message": "On-device Local Hermes is unavailable on this build or device.",
   "ng_local_badge_on_device": "On device",
   "ng_local_full_subtitle": "Run Hermes on this phone. Chat offline with the on-device model, or connect a cloud provider for tools.",
-  "ng_local_full_notice": "Hermes runs on this device with its tools. The on-device model is text only and works only while Ares is open; cloud models can use tools and keep working in the background.",
+  "ng_local_full_notice": "Hermes runs on this device with its tools. The on-device model is text only and works only while Odin is open; cloud models can use tools and keep working in the background.",
   "ng_local_greeting_checking": "Hermes is running on this device.",
   "ng_local_greeting_provider_required": "No model is configured. Connect a cloud provider before starting a chat, or download the on-device model from Local Hermes settings.",
-  "ng_local_greeting_on_device": "This chat uses the on-device model: text only, no tools, and it works only while Ares is open. Pick a cloud model to use tools.",
+  "ng_local_greeting_on_device": "This chat uses the on-device model: text only, no tools, and it works only while Odin is open. Pick a cloud model to use tools.",
   "ng_local_greeting_tools": "{model} can use tools here: {toolsets}.",
   "@ng_local_greeting_tools": {
     "description": "Empty-chat greeting on the on-device Hermes account. model is a model id; toolsets is a comma-separated list of enabled tool set names from the server.",
@@ -13820,7 +13820,7 @@
   "ng_model_badge_no_tools": "No tools",
   "ng_cloud_providers": "Cloud providers",
   "ng_cloud_providers_subtitle": "API keys and provider sign-in for Hermes on this device",
-  "ng_cloud_providers_intro": "Add a key or sign in so Hermes on this device can use cloud models. What you type goes straight to Hermes on this device; Ares doesn't keep a copy.",
+  "ng_cloud_providers_intro": "Add a key or sign in so Hermes on this device can use cloud models. What you type goes straight to Hermes on this device; Odin doesn't keep a copy.",
   "ng_cloud_api_keys": "API keys",
   "ng_cloud_key_saved": "Saved",
   "ng_cloud_key_not_set": "Not set",
@@ -13863,19 +13863,19 @@
   "ng_onboarding_cloud_connect": "Connect a cloud provider",
   "ng_onboarding_cloud_skip": "Skip for now",
   "ng_local_background_title": "Keep working in background for cloud models",
-  "ng_local_background_subtitle": "Cloud-model chats keep running with a notification after you leave Ares. The on-device model only runs while Ares is open.",
-  "ng_local_background_permission_denied": "Allow notifications for Ares to keep working in the background.",
+  "ng_local_background_subtitle": "Cloud-model chats keep running with a notification after you leave Odin. The on-device model only runs while Odin is open.",
+  "ng_local_background_permission_denied": "Allow notifications for Odin to keep working in the background.",
   "ng_local_background_unavailable": "This build can't keep Hermes running in the background yet.",
   "ng_local_background_failed": "Couldn't change background operation. Try again.",
   "ng_phone_use_title": "Phone use",
   "ng_phone_use_settings_subtitle": "Let Hermes (on this phone or a remote server) use this phone",
   "ng_phone_use_search_terms": "phone use accessibility screen tap type calendar contacts remote server",
-  "ng_phone_use_unavailable": "Phone use is not available on this device or in this Ares build.",
+  "ng_phone_use_unavailable": "Phone use is not available on this device or in this Odin build.",
   "ng_phone_use_save_failed": "Could not save phone use settings.",
   "ng_phone_use_intro_heading": "Let Hermes use this phone",
-  "ng_phone_use_intro_body": "Hermes can read the screen, tap and type for you, and use your calendar, contacts, SMS/call drafts, alarms, location, notifications and clipboard: only while this is on, only for the categories you allow, and it asks before changing anything. It never reads or types passwords and never acts inside Ares.",
+  "ng_phone_use_intro_body": "Hermes can read the screen, tap and type for you, and use your calendar, contacts, SMS/call drafts, alarms, location, notifications and clipboard: only while this is on, only for the categories you allow, and it asks before changing anything. It never reads or types passwords and never acts inside Odin.",
   "ng_phone_use_intro_body_ios": "Hermes can check your calendar and contacts, use your location, open links and apps, draft messages and calls, and use your clipboard: only while this is on, only for the categories you allow, and it asks before changing anything.",
-  "ng_phone_use_play_note": "The Google Play version of Ares does not include reading or controlling the screen.",
+  "ng_phone_use_play_note": "The Google Play version of Odin does not include reading or controlling the screen.",
   "ng_phone_use_intro_servers": "On-device Hermes: works as is, nothing to install. It already includes the client-toolsets patch and the ares_phone plugin.\nRemote Hermes server: requires the client-toolsets patch and the ares_phone plugin on the server.",
   "ng_phone_use_intro_servers_ios": "Remote Hermes server: requires the client-toolsets patch and the ares_phone plugin on the server.",
   "ng_phone_use_remote_guide_link": "How to set up phone use on a remote Hermes server",
@@ -13893,7 +13893,7 @@
   "ng_phone_use_status_on": "On",
   "ng_phone_use_status_granted": "Granted",
   "ng_phone_use_access_a11y_title": "Accessibility service",
-  "ng_phone_use_access_a11y_fix": "Needed to read and control the screen. Turn on \"Ares phone use\".",
+  "ng_phone_use_access_a11y_fix": "Needed to read and control the screen. Turn on \"Odin phone use\".",
   "ng_phone_use_access_notifications_title": "Notification access",
   "ng_phone_use_access_notifications_fix": "Optional: needed only to read notifications.",
   "ng_phone_use_access_calendar_title": "Calendar permission",
@@ -13927,17 +13927,17 @@
   "ng_phone_use_cat_clipboard_title": "Clipboard",
   "ng_phone_use_cat_clipboard_desc": "Read and copy text",
   "ng_phone_use_disclosure_accessibility_title": "Accessibility access disclosure",
-  "ng_phone_use_disclosure_accessibility_body": "When you ask Hermes to read or control your screen, Ares uses Android Accessibility to read on-screen text, interactive elements, the foreground app name, and (if requested) screenshots, and to perform taps, typing, swipes, scrolls, and navigation on your behalf. Password fields and Ares's own screens are always blocked.",
+  "ng_phone_use_disclosure_accessibility_body": "When you ask Hermes to read or control your screen, Odin uses Android Accessibility to read on-screen text, interactive elements, the foreground app name, and (if requested) screenshots, and to perform taps, typing, swipes, scrolls, and navigation on your behalf. Password fields and Odin's own screens are always blocked.",
   "ng_phone_use_disclosure_notifications_title": "Notification access disclosure",
-  "ng_phone_use_disclosure_notifications_body": "When you ask Hermes to check your notifications, Ares reads your currently active notifications. Notifications are never buffered or collected in the background.",
+  "ng_phone_use_disclosure_notifications_body": "When you ask Hermes to check your notifications, Odin reads your currently active notifications. Notifications are never buffered or collected in the background.",
   "ng_phone_use_disclosure_calendar_title": "Calendar access disclosure",
-  "ng_phone_use_disclosure_calendar_body": "When you ask Hermes to check your schedule, Ares reads events from your device calendar (read-only; creating an event opens your calendar app for you to save).",
+  "ng_phone_use_disclosure_calendar_body": "When you ask Hermes to check your schedule, Odin reads events from your device calendar (read-only; creating an event opens your calendar app for you to save).",
   "ng_phone_use_disclosure_contacts_title": "Contacts access disclosure",
-  "ng_phone_use_disclosure_contacts_body": "When you ask Hermes to find a contact, Ares searches contact names, phone numbers, and email addresses on your device.",
+  "ng_phone_use_disclosure_contacts_body": "When you ask Hermes to find a contact, Odin searches contact names, phone numbers, and email addresses on your device.",
   "ng_phone_use_disclosure_location_title": "Location access disclosure",
-  "ng_phone_use_disclosure_location_body": "When you ask Hermes for your location, Ares reads your device's last known location (without turning on continuous GPS tracking).",
-  "ng_phone_use_disclosure_location_body_ios": "When you ask Hermes for your location, Ares requests a one-shot location fix while the app is in use (without continuous or background tracking).",
-  "ng_phone_use_disclosure_usage_note": "How this data is used: it is accessed only while Phone use and its category are switched on, and only when needed to carry out your request. It is sent only to the Hermes server you connected (or processed on-device by your local Hermes) and is not shared with third parties by Ares.",
+  "ng_phone_use_disclosure_location_body": "When you ask Hermes for your location, Odin reads your device's last known location (without turning on continuous GPS tracking).",
+  "ng_phone_use_disclosure_location_body_ios": "When you ask Hermes for your location, Odin requests a one-shot location fix while the app is in use (without continuous or background tracking).",
+  "ng_phone_use_disclosure_usage_note": "How this data is used: it is accessed only while Phone use and its category are switched on, and only when needed to carry out your request. It is sent only to the Hermes server you connected (or processed on-device by your local Hermes) and is not shared with third parties by Odin.",
   "ng_phone_use_disclosure_not_now": "Not now",
   "ng_phone_use_disclosure_agree": "Agree & continue",
   "ng_phone_use_remote_guide_title": "Remote server setup",
@@ -14139,10 +14139,10 @@
   "ng_desktop_local_connect_this_mac_not_found": "No Hermes dashboard was found on localhost port 9119. Start Hermes on this computer first, then try again.",
   "ng_desktop_local_connect_this_mac_found": "Found Hermes on localhost port 9119.",
   "ng_desktop_local_hermes_section": "Hermes on this computer",
-  "ng_desktop_local_notice": "Ares manages a private Hermes installation in its own folder, separate from any existing Hermes setup on this computer.",
+  "ng_desktop_local_notice": "Odin manages a private Hermes installation in its own folder, separate from any existing Hermes setup on this computer.",
   "ng_desktop_local_checking": "Checking local Hermes installation…",
   "ng_desktop_local_not_installed": "Not installed",
-  "ng_desktop_local_not_installed_body": "Download and install the latest official Hermes release into Ares’s private folder.",
+  "ng_desktop_local_not_installed_body": "Download and install the latest official Hermes release into Odin’s private folder.",
   "ng_desktop_local_install": "Install Hermes",
   "ng_desktop_local_installing": "Installing Hermes…",
   "ng_desktop_local_updating": "Updating Hermes…",
@@ -14397,12 +14397,12 @@
   "ng_sidebar_agents_empty": "No agents yet",
   "ng_sidebar_agents_load_failed": "Could not load agents",
   "ng_agent_browser_title": "Agent browser",
-  "ng_agent_browser_settings_subtitle": "Let Hermes open and drive web pages inside Ares while you watch",
+  "ng_agent_browser_settings_subtitle": "Let Hermes open and drive web pages inside Odin while you watch",
   "ng_agent_browser_search_terms": "agent browser webview preview click type automate",
   "ng_auto_notifications_title": "Android Auto message notifications",
-  "ng_auto_notifications_hint": "While Android Auto is connected, replies are sent to the car to be read aloud, with voice reply, even when Ares is open on this phone.",
+  "ng_auto_notifications_hint": "While Android Auto is connected, replies are sent to the car to be read aloud, with voice reply, even when Odin is open on this phone.",
   "ng_auto_notifications_search_terms": "android auto car driving messages read aloud voice reply notifications",
-  "ng_agent_browser_settings_desc": "Hermes can open web pages inside Ares, read them and click or type in them while you watch. Pages run in Ares’s own browser storage on this device. Hermes never sees passwords or card fields, and you can take over at any time.",
+  "ng_agent_browser_settings_desc": "Hermes can open web pages inside Odin, read them and click or type in them while you watch. Pages run in Odin’s own browser storage on this device. Hermes never sees passwords or card fields, and you can take over at any time.",
   "ng_agent_browser_not_available_linux": "Not available on Linux",
   "ng_agent_browser_clear_data": "Clear browsing data",
   "ng_agent_browser_clear_data_subtitle": "Remove cookies and site storage kept by the Agent browser on this device",
@@ -14426,7 +14426,7 @@
   "ng_agent_browser_edit_url": "Edit address",
   "ng_agent_browser_activity_title": "Agent activity",
   "ng_agent_browser_activity_empty": "No agent actions yet on this page.",
-  "ng_agent_browser_consent_title": "Hermes wants to open a page in Ares",
+  "ng_agent_browser_consent_title": "Hermes wants to open a page in Odin",
   "ng_agent_browser_consent_body": "Turn on the Agent browser so Hermes can open and drive web pages beside the chat. Passwords and card fields stay hidden, and you can take over any time.",
   "ng_agent_browser_consent_turn_on": "Turn on Agent browser",
   "ng_agent_browser_consent_not_now": "Not now",
@@ -14476,7 +14476,7 @@
   "ng_host_browser_dock_using": "Hermes is using its browser",
   "ng_host_browser_install": "Install on this server",
   "ng_host_browser_install_confirm_title": "Install the Host browser plugin?",
-  "ng_host_browser_install_confirm_body": "Ares will ask this Hermes server to download the ares_browser_view plugin from github.com/rusty4444/ares and switch it on. The plugin adds the pages Ares reads the browser picture from, behind the dashboard's own sign-in. It adds no tools and changes nothing for the model.",
+  "ng_host_browser_install_confirm_body": "Odin will ask this Hermes server to download the ares_browser_view plugin from github.com/Amaan31/Odin and switch it on. The plugin adds the pages Odin reads the browser picture from, behind the dashboard's own sign-in. It adds no tools and changes nothing for the model.",
   "ng_host_browser_installing": "Installing…",
   "ng_host_browser_install_failed": "The plugin was not installed.",
   "ng_host_browser_restart_title": "Installed. Restart to finish",
@@ -14488,8 +14488,8 @@
   "ng_core_handoff_update": "Core support is missing. Use SSH maintenance below to check whether this existing server can be safely updated. Plugins cannot add this Core feature.",
   "ng_core_handoff_unknown": "Could not verify this server’s Core capability. No update has been attempted.",
   "ng_server_plugins_title": "Server plugins",
-  "ng_server_plugins_more_subtitle": "Install what Ares features need on your Hermes",
-  "ng_server_plugins_intro": "These plugins run on your Hermes server. Ares asks Hermes to download one and switch it on; nothing is installed until you confirm.",
+  "ng_server_plugins_more_subtitle": "Install what Odin features need on your Hermes",
+  "ng_server_plugins_intro": "These plugins run on your Hermes server. Odin asks Hermes to download one and switch it on; nothing is installed until you confirm.",
   "ng_server_plugins_restart_note": "If a plugin does not work after installing, restart the gateway from Host. A restart interrupts running chats.",
   "ng_server_plugins_state_on": "Installed",
   "ng_server_plugins_state_off": "Installed, switched off",
@@ -14503,7 +14503,7 @@
       }
     }
   },
-  "ng_server_plugins_confirm_body": "Ares will ask this Hermes server to download {name} from {source} and switch it on.",
+  "ng_server_plugins_confirm_body": "Odin will ask this Hermes server to download {name} from {source} and switch it on.",
   "@ng_server_plugins_confirm_body": {
     "placeholders": {
       "name": {
@@ -14522,7 +14522,7 @@
       }
     }
   },
-  "ng_server_plugins_unavailable": "This Hermes cannot list or install plugins from Ares.",
+  "ng_server_plugins_unavailable": "This Hermes cannot list or install plugins from Odin.",
   "ng_server_plugins_also_needed": "Also needed",
   "ng_server_plugins_host_browser_for": "Host browser: shows the browser Hermes uses on its own computer.",
   "ng_server_plugins_camofox_for": "The browser Hermes drives, which Host browser shows.",
@@ -14530,9 +14530,9 @@
   "ng_server_plugins_mobile_push_for": "Background notifications over UnifiedPush.",
   "ng_server_plugins_mobile_push_note": "A signing key and settings on the server. See the push setup guide.",
   "ng_server_plugins_connector_for": "Pairs this device for push notifications.",
-  "ng_server_plugins_connector_note": "A push relay the connector can reach, such as the Ares push relay.",
-  "ng_server_plugins_relay_for": "Delivers the connector's notifications to Ares.",
-  "ng_server_plugins_relay_note": "The relay service itself, started on the server with install.sh from the Ares repository.",
+  "ng_server_plugins_connector_note": "A push relay the connector can reach, such as the Odin push relay.",
+  "ng_server_plugins_relay_for": "Delivers the connector's notifications to Odin.",
+  "ng_server_plugins_relay_note": "The relay service itself, started on the server with install.sh from the Odin repository.",
   "ng_server_plugins_phone_for": "Phone use when the chat runs on this server instead of on the phone.",
   "ng_server_plugins_phone_note": "A Hermes with client tool support. Older servers need the patch in the phone use guide.",
   "ng_sidebar_agent_sessions_show": "Show {name}'s sessions",
@@ -14612,7 +14612,7 @@
       }
     }
   },
-  "ng_room_no_server_settings": "This Hermes server does not support changing room settings from Ares.",
+  "ng_room_no_server_settings": "This Hermes server does not support changing room settings from Odin.",
   "ng_h1se_inbox_title": "Inbox",
   "ng_h1se_inbox_running": "Running",
   "ng_h1se_inbox_unread": "Unread",
@@ -16697,7 +16697,7 @@
   "ng_free_models_notify_unavailable_title": "Assigned free model unavailable",
   "ng_free_models_notify_unavailable_hint": "Alert when an allocated free model is removed or becomes paid",
   "ng_free_models_consent_title": "Direct provider catalog checks",
-  "ng_free_models_consent_body": "Ares sends unauthenticated GET requests only to public provider model catalogs. No chat messages, queries, API keys, gateway tokens, or cookies are sent.",
+  "ng_free_models_consent_body": "Odin sends unauthenticated GET requests only to public provider model catalogs. No chat messages, queries, API keys, gateway tokens, or cookies are sent.",
   "ng_free_models_consent_accept": "Continue & load catalogs",
   "ng_free_models_consent_enable": "Allow & enable",
   "ng_free_models_automotive_blocked": "Free model catalog browsing and background polling are unavailable in Parked Automotive mode.",
@@ -16743,7 +16743,7 @@
   },
   "ng_free_models_tools": "Tools",
   "ng_free_models_reasoning": "Reasoning",
-  "ng_free_models_allocations_heading": "Ares allocations",
+  "ng_free_models_allocations_heading": "Odin allocations",
   "ng_free_models_coverage_partial": "Partial inventory: {reasons}",
   "@ng_free_models_coverage_partial": {
     "placeholders": {
@@ -16862,11 +16862,11 @@
       }
     }
   },
-  "managed_server_title": "Separate Ares-managed server",
+  "managed_server_title": "Separate Odin-managed server",
   "@managed_server_title": {
     "description": "Opt-in separate managed-server installer. No migration or automatic activation."
   },
-  "managed_server_existing_core": "The existing host updater follows its installed origin. It cannot install the Ares shared-context core. You can opt in to a separate managed server instead; the original connection is kept.",
+  "managed_server_existing_core": "The existing host updater follows its installed origin. It cannot install the Odin shared-context core. You can opt in to a separate managed server instead; the original connection is kept.",
   "@managed_server_existing_core": {
     "description": "Opt-in separate managed-server installer. No migration or automatic activation."
   },
@@ -16901,7 +16901,7 @@
       }
     }
   },
-  "managed_server_start_consent": "Start only the staged, verified Ares-managed server on authenticated loopback. This does not restart the original server, expose a public/LAN listener, configure a provider, enable sharing or add a connection. A new session is not the original chat. After a lost response, read the action receipt; do not start another copy.",
+  "managed_server_start_consent": "Start only the staged, verified Odin-managed server on authenticated loopback. This does not restart the original server, expose a public/LAN listener, configure a provider, enable sharing or add a connection. A new session is not the original chat. After a lost response, read the action receipt; do not start another copy.",
   "@managed_server_start_consent": {
     "description": "Opt-in separate managed-server installer. No migration or automatic activation."
   },
@@ -16931,7 +16931,7 @@
       }
     }
   },
-  "whats_new_531_managed_server": "Optional separate Ares-managed shared-context server installation over verified SSH. Existing servers, providers and history stay untouched. Installation and loopback activation require separate consent; no automatic migration or public listener.",
+  "whats_new_531_managed_server": "Optional separate Odin-managed shared-context server installation over verified SSH. Existing servers, providers and history stay untouched. Installation and loopback activation require separate consent; no automatic migration or public listener.",
   "@whats_new_531_managed_server": {
     "description": "Opt-in separate managed-server installer. No migration or automatic activation."
   },
@@ -16994,9 +16994,9 @@
   "maintenance_activated": "Started, but the authenticated running feature is not yet verified. Read the receipt; do not restart again.",
   "maintenance_unknown": "The result is uncertain. Read the saved receipt. Do not repeat a mutating operation. Partial changes remain stopped and need owner review.",
   "maintenance_apply_consent": "This takes the existing gateway, its owned dashboard and all served profiles offline. Use native stop without interrupt approval; leave the supervisor's shutdown policy unchanged. Apply only the reviewed delta after every known consumer is proven stopped. Busy, unknown or conflicting state is refused. No automatic restart. Approve stop and apply?",
-  "maintenance_activate_consent": "Restart the same owned services with the verified files? Ares checks the actual running processes and authenticated Core feature. Model, providers, settings and rooms are unchanged.",
+  "maintenance_activate_consent": "Restart the same owned services with the verified files? Odin checks the actual running processes and authenticated Core feature. Model, providers, settings and rooms are unchanged.",
   "maintenance_restart_old": "Approve restart of restored Core",
-  "maintenance_restart_old_consent": "Restart the same owned services with the exact restored old files? Ares verifies the old hashes and running process. This is a rollback, not confirmation that the new Core feature is ready.",
+  "maintenance_restart_old_consent": "Restart the same owned services with the exact restored old files? Odin verifies the old hashes and running process. This is a rollback, not confirmation that the new Core feature is ready.",
   "maintenance_rolled_back_running": "Restored Core is running and verified. It is not marked ready for the new feature.",
   "maintenance_rolled_back_stopped": "Old files restored and verified. The server remains offline; restarting old Core needs separate approval.",
   "maintenance_new_action": "Verify completed action and allow a new request",
@@ -17016,7 +17016,7 @@
   "maintenance_voice_restored": "Verified Voice service has been restored and confirmed running.",
   "maintenance_voice_stopped_staging": "Voice was stopped, but staging was refused before any Core file changed. Core is unchanged; use Restore Voice to recover.",
   "maintenance_restore_voice": "Restore Voice service",
-  "maintenance_restore_voice_consent": "Start only the verified standalone Voice service after confirming Core files and the running server? Ares verifies the new Voice process and freshness. No automatic retries.",
+  "maintenance_restore_voice_consent": "Start only the verified standalone Voice service after confirming Core files and the running server? Odin verifies the new Voice process and freshness. No automatic retries.",
   "maintenance_cancel_restore_voice": "Cancel update and restore Voice",
   "maintenance_cancel_restore_voice_consent": "Cancel without changing Core and restore only the verified standalone Voice service? The saved maintenance receipt remains in the ledger for review.",
   "maintenance_cancelled_voice_restored": "Update cancelled before applying Core. Old Core and the verified Voice service are running.",
@@ -17053,7 +17053,7 @@
   "maintenance_ux_step_install": "Install",
   "maintenance_ux_step_restart": "Restart & verify",
   "maintenance_ux_step_restore_voice": "Restore Voice",
-  "maintenance_ux_how_it_works": "How it works: Ares signs in to your server over SSH and runs each step only after you approve it. Checking changes nothing. Your settings, models, chats and rooms are kept, and you can restore the previous version if anything goes wrong.",
+  "maintenance_ux_how_it_works": "How it works: Odin signs in to your server over SSH and runs each step only after you approve it. Checking changes nothing. Your settings, models, chats and rooms are kept, and you can restore the previous version if anything goes wrong.",
   "maintenance_ux_step_check_desc": "looks at your server without changing anything, and makes sure no chats or tasks are running.",
   "maintenance_ux_step_prepare_desc": "downloads the update and backs up your current files. Your server keeps running.",
   "maintenance_ux_step_install_desc": "stops your server for a moment and puts the new files in place.",
@@ -17070,7 +17070,7 @@
     }
   },
   "maintenance_ux_trust_title": "Trust this server?",
-  "maintenance_ux_trust_body": "This is the first time Ares has connected to {host} over SSH, and your gateway could not confirm which machine it is. This is the server's SSH key fingerprint:",
+  "maintenance_ux_trust_body": "This is the first time Odin has connected to {host} over SSH, and your gateway could not confirm which machine it is. This is the server's SSH key fingerprint:",
   "@maintenance_ux_trust_body": {
     "placeholders": {
       "host": {
@@ -17078,10 +17078,10 @@
       }
     }
   },
-  "maintenance_ux_trust_note": "To check it, run ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub on the server. Ares remembers your answer and stops if this server's key ever changes.",
+  "maintenance_ux_trust_note": "To check it, run ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub on the server. Odin remembers your answer and stops if this server's key ever changes.",
   "maintenance_ux_trust_accept": "Trust and continue",
-  "maintenance_ux_err_host_key_gateway_body": "The server at this address is not the machine your gateway runs on: its SSH key does not match the keys your gateway reports. Ares stopped before signing in. If you reach the server through another address or a container, enter its fingerprint in the SSH dialog.",
-  "maintenance_ux_err_host_key_changed_body": "This server's SSH key is different from the one you approved before. That can happen after reinstalling the server, but it can also mean someone is intercepting the connection. Ares stopped before signing in. If you expected the change, enter the new fingerprint in the SSH dialog.",
+  "maintenance_ux_err_host_key_gateway_body": "The server at this address is not the machine your gateway runs on: its SSH key does not match the keys your gateway reports. Odin stopped before signing in. If you reach the server through another address or a container, enter its fingerprint in the SSH dialog.",
+  "maintenance_ux_err_host_key_changed_body": "This server's SSH key is different from the one you approved before. That can happen after reinstalling the server, but it can also mean someone is intercepting the connection. Odin stopped before signing in. If you expected the change, enter the new fingerprint in the SSH dialog.",
   "maintenance_ux_phase_preparing": "Preparing verified update check...",
   "maintenance_ux_phase_connecting": "Connecting over SSH...",
   "maintenance_ux_phase_sending": "Sending request to server...",
@@ -17127,7 +17127,7 @@
   "maintenance_ux_state_pending_local_body": "An earlier update record was found on this device. This is a saved local record, not a live server check — recheck update status before taking another step.",
   "maintenance_ux_state_unknown_body": "The last update step could not be confirmed. Do not repeat it. Check the saved receipt on your server to see its actual state.",
   "maintenance_ux_state_refused_body": "The server refused this step to protect your installation. Check the reason below before continuing.",
-  "maintenance_ux_ssh_body": "Sign in to {host} with the username and password you use for SSH on that machine. Ares uses the password once and never saves it.",
+  "maintenance_ux_ssh_body": "Sign in to {host} with the username and password you use for SSH on that machine. Odin uses the password once and never saves it.",
   "@maintenance_ux_ssh_body": {
     "placeholders": {
       "host": {
@@ -17263,7 +17263,7 @@
   },
   "whats_new_534_free_models_deadline": "Free-model background checks now stop cleanly when their time budget expires without issuing extra bot requests.",
   "whats_new_534_video_cleanup": "Video previews clean up their temporary files safely.",
-  "whats_new_535_gateway_html_preview": "HTML files your agent creates on your Hermes server now open in Ares's sandboxed preview, instead of showing an error.",
+  "whats_new_535_gateway_html_preview": "HTML files your agent creates on your Hermes server now open in Odin's sandboxed preview, instead of showing an error.",
   "@whats_new_535_gateway_html_preview": {
     "description": "What's new item for 5.3.5 describing sandboxed preview support for HTML files created on the Hermes server."
   },
@@ -17275,7 +17275,7 @@
   "@whats_new_535_custom_headers_auth": {
     "description": "What's new item for 5.3.5 describing custom gateway request headers being sent on token refresh, fallback health check and password sign-in."
   },
-  "whats_new_536_context_meter_default": "The context meter shows again by default. You can still hide it from Status in the + menu, and Ares remembers your choice.",
+  "whats_new_536_context_meter_default": "The context meter shows again by default. You can still hide it from Status in the + menu, and Odin remembers your choice.",
   "@whats_new_536_context_meter_default": {
     "description": "What's new item for 5.3.6: the context usage meter is shown by default again and hiding it is remembered."
   },
@@ -17283,7 +17283,7 @@
   "@whats_new_536_status_chips_keyboard": {
     "description": "What's new item for 5.3.6: status chips above the composer are never cut off when the keyboard is open."
   },
-  "whats_new_536_server_update_ssh": "Updating your server no longer needs an SSH fingerprint: Ares confirms the server with your gateway, or asks you once. Each step now says what it does, and progress uses the same bar as the context meter.",
+  "whats_new_536_server_update_ssh": "Updating your server no longer needs an SSH fingerprint: Odin confirms the server with your gateway, or asks you once. Each step now says what it does, and progress uses the same bar as the context meter.",
   "@whats_new_536_server_update_ssh": {
     "description": "What's new item for 5.3.6: the server update no longer needs a typed SSH fingerprint, explains each step and shows a context-style progress bar."
   },
@@ -17416,7 +17416,7 @@
       }
     }
   },
-  "ng_boosterhost_unmanaged": "A copy that Ares didn't install is there. Installing replaces it and keeps the old copy on the server.",
+  "ng_boosterhost_unmanaged": "A copy that Odin didn't install is there. Installing replaces it and keeps the old copy on the server.",
   "ng_boosterhost_schedule": "Schedule: {state}",
   "@ng_boosterhost_schedule": {
     "placeholders": {
@@ -17483,7 +17483,7 @@
   "maint_queue_cta_run_when_idle": "Run when idle",
   "maint_queue_cta_cancel": "Cancel queued update",
   "maint_queue_confirm_title": "Run update when idle?",
-  "maint_queue_confirm_body": "Ares will check every 5 minutes and install the update once nothing is running (your gateway will restart briefly). If the update fails its check, it rolls back automatically. The queue expires after 7 days and removes itself afterwards.",
+  "maint_queue_confirm_body": "Odin will check every 5 minutes and install the update once nothing is running (your gateway will restart briefly). If the update fails its check, it rolls back automatically. The queue expires after 7 days and removes itself afterwards.",
   "maint_queue_confirm_cancel_title": "Cancel queued update?",
   "maint_queue_confirm_cancel_body": "Remove the scheduled update job from your server? Nothing has been stopped or changed.",
   "maint_queue_voice_checkbox": "Also pause my idle Voice service when updating, then restart it afterwards",
@@ -17648,13 +17648,13 @@
   "@whats_new_540_tailnet": {
     "description": "What's new item for 5.4.0: Connections that use built-in Tailscale now connect for chat and voice, and the Kanban unavailable notice can be dismissed or turned off. Shown on Android only (built-in Tailscale is Android-only)."
   },
-  "whats_new_540_car": "While your car is connected, replies reach it to be read aloud even when Ares is open on your phone (Settings › Notifications).",
+  "whats_new_540_car": "While your car is connected, replies reach it to be read aloud even when Odin is open on your phone (Settings › Notifications).",
   "@whats_new_540_car": {
-    "description": "What's new item for 5.4.0: While your car is connected, replies reach it to be read aloud even when Ares is open on your phone (Settings › Notifications). Shown on Android only."
+    "description": "What's new item for 5.4.0: While your car is connected, replies reach it to be read aloud even when Odin is open on your phone (Settings › Notifications). Shown on Android only."
   },
-  "whats_new_541_server_update_retry": "Server update: if your server gets busy just as an update is about to install, Ares now waits and tries again instead of stopping with an error.",
+  "whats_new_541_server_update_retry": "Server update: if your server gets busy just as an update is about to install, Odin now waits and tries again instead of stopping with an error.",
   "@whats_new_541_server_update_retry": {
-    "description": "What's new item for 5.4.1: Server update: if your server gets busy just as an update is about to install, Ares now waits and tries again instead of stopping with an error."
+    "description": "What's new item for 5.4.1: Server update: if your server gets busy just as an update is about to install, Odin now waits and tries again instead of stopping with an error."
   },
   "room_tasks_open": "Group tasks",
   "@room_tasks_open": {
@@ -17793,20 +17793,20 @@
   "@whats_new_550_group_tasks": {
     "description": "What's new item for 5.5.0: Group tasks: tap the tasks button at the top of a group chat to see every task and who has it. Blocked tasks show in red, and you can answer and unblock them right there. You can also assign or reassign agents."
   },
-  "whats_new_551_tailscale": "Built-in Tailscale: if the first check of your server fails, Ares keeps this device's place in your tailnet, so trying again no longer needs a new auth key. The connection also stays up while Ares is in the background, and a refused auth key now says so.",
+  "whats_new_551_tailscale": "Built-in Tailscale: if the first check of your server fails, Odin keeps this device's place in your tailnet, so trying again no longer needs a new auth key. The connection also stays up while Odin is in the background, and a refused auth key now says so.",
   "@whats_new_551_tailscale": {
-    "description": "What's New 5.5.1 (phones and tablets with built-in Tailscale only): a failed first server check keeps the device's tailnet identity so a retry needs no new auth key; the connection stays up in the background; a refused key is reported. Keep 'Tailscale', 'tailnet' and 'Ares' untranslated. Do not name any operating system or store."
+    "description": "What's New 5.5.1 (phones and tablets with built-in Tailscale only): a failed first server check keeps the device's tailnet identity so a retry needs no new auth key; the connection stays up in the background; a refused key is reported. Keep 'Tailscale', 'tailnet' and 'Odin' untranslated. Do not name any operating system or store."
   },
-  "whats_new_559_menu_bar": "Write from the menu bar or system tray: turn it on in Settings → Desktop integration, then click the Ares icon and type. The small box grows to show the reply, and one button opens the full window.",
-  "@whats_new_559_menu_bar": {"description": "What is new in 5.5.9 (desktop computers only): Ares can work as a small message box opened from its menu bar or system tray icon. Use the same words as desktop_integration_title and desktop_panel_setting_*. Do not name an operating system or store."},
-  "whats_new_559_connections": "Connection updates: SSH connections and live voice now run on newer versions of the components Ares uses for them.",
+  "whats_new_559_menu_bar": "Write from the menu bar or system tray: turn it on in Settings → Desktop integration, then click the Odin icon and type. The small box grows to show the reply, and one button opens the full window.",
+  "@whats_new_559_menu_bar": {"description": "What is new in 5.5.9 (desktop computers only): Odin can work as a small message box opened from its menu bar or system tray icon. Use the same words as desktop_integration_title and desktop_panel_setting_*. Do not name an operating system or store."},
+  "whats_new_559_connections": "Connection updates: SSH connections and live voice now run on newer versions of the components Odin uses for them.",
   "@whats_new_559_connections": {"description": "What is new in 5.5.9 (every platform): updated SSH and live voice (WebRTC) components. Do not name an operating system or store, and do not promise a speed or reliability gain."},
   "whats_new_558_task_refresh": "Room task refresh: room task boards and task lists recover cleanly after reconnecting, catch up on missed task updates, and show accurate blocked-task counts without stale old snapshots.",
   "@whats_new_558_task_refresh": {"description": "What is new in 5.5.8 (every platform): room task boards and task lists recover cleanly after reconnecting, catch up on missed task updates, and show accurate blocked-task counts without stale old snapshots. Do not name an operating system or store, and do not claim a server update or historical task repair ships automatically."},
   "whats_new_557_polish_history": "Chat and history polish: Clarify reply actions stay visible on short screens, token counts use thousands separators, copied text skips list markers, the history scrubber is tidier without the earlier-history banner, and tool runs and summary cards stay tidy.",
   "@whats_new_557_polish_history": {"description": "What is new in 5.5.7 (every platform): Clarify action visibility on short screens, grouped token counts, cleaner copy without list markers, tidier history scrubber without the earlier-history banner, collapsed tool runs and summary cards. Do not name an operating system or store."},
-  "whats_new_557_assistant_launch": "Digital assistant shortcut: you can set Ares as your device's default digital assistant app so the system assistant gesture opens Ares. It opens the app only and does not auto-listen or read your screen.",
-  "@whats_new_557_assistant_launch": {"description": "What is new in 5.5.7 (devices supporting a system digital assistant app only): optional default digital assistant shortcut opens Ares directly without auto-listening or reading the screen. Keep 'Ares' untranslated; do not name an operating system or store."},
+  "whats_new_557_assistant_launch": "Digital assistant shortcut: you can set Odin as your device's default digital assistant app so the system assistant gesture opens Odin. It opens the app only and does not auto-listen or read your screen.",
+  "@whats_new_557_assistant_launch": {"description": "What is new in 5.5.7 (devices supporting a system digital assistant app only): optional default digital assistant shortcut opens Odin directly without auto-listening or reading the screen. Keep 'Odin' untranslated; do not name an operating system or store."},
   "whats_new_556_groups_models": "Group chats open without waiting for optional details, and accepted messages appear immediately. Enter a custom model ID in either picker style. Also includes project-grouped chats, queued attachments and settings backup.",
   "@whats_new_556_groups_models": {"description": "What is new in 5.5.6: responsive groups, receipt-confirmed messages, custom model entry and changes since 5.5.5."},
   "whats_new_555_reliability": "Send prompts without waiting to prepare your next draft, with safer recovery after refusals. Quieter process reports, incremental chat rendering and fewer repeated notifications; all earlier features remain.",
@@ -17821,17 +17821,17 @@
   "@whats_new_552_first_run": {
     "description": "What's New 5.5.2: guided first run and Hermes installation choices. Keep Hermes, SSH, QR and Nous Portal untranslated; do not name an operating system or store."
   },
-  "whats_new_552_existing": "Safe setup: if Hermes is already installed, Ares leaves it alone — no reinstall, password change or restart. Your agent's existing SOUL is preserved too.",
+  "whats_new_552_existing": "Safe setup: if Hermes is already installed, Odin leaves it alone — no reinstall, password change or restart. Your agent's existing SOUL is preserved too.",
   "@whats_new_552_existing": {
-    "description": "What's New 5.5.2: existing Hermes and agent SOUL stay unchanged. Keep Ares, Hermes and SOUL untranslated; do not name an operating system or store."
+    "description": "What's New 5.5.2: existing Hermes and agent SOUL stay unchanged. Keep Odin, Hermes and SOUL untranslated; do not name an operating system or store."
   },
-  "whats_new_552_nous": "Nous sign-in now refreshes when you return from the browser, without restarting Ares. Desktop setup uses the system browser and Copy instead of a phone share sheet.",
+  "whats_new_552_nous": "Nous sign-in now refreshes when you return from the browser, without restarting Odin. Desktop setup uses the system browser and Copy instead of a phone share sheet.",
   "whats_new_552_delete_tasks": "Group tasks: delete a task from its menu, with confirmation and a warning if it is still running.",
   "@whats_new_552_delete_tasks": {
     "description": "What's New 5.5.2: delete a group task from its menu, with confirmation and a running-task warning."
   },
   "@whats_new_552_nous": {
-    "description": "What's New 5.5.2: Nous sign-in state refreshes after browser return; desktop browser and Copy behaviour. Keep Nous, Ares and Copy untranslated where natural; do not name an operating system or store."
+    "description": "What's New 5.5.2: Nous sign-in state refreshes after browser return; desktop browser and Copy behaviour. Keep Nous, Odin and Copy untranslated where natural; do not name an operating system or store."
   },
   "whats_new_550_asks_you": "Mentions: agent @names in a chat are highlighted, and a reply that asks you something or is waiting on your decision is marked \"Asking you\". You can turn the mark off in Settings.",
   "@whats_new_550_asks_you": {
@@ -17859,7 +17859,7 @@
   },
   "ng_fr_tagline": "Your Hermes agent, on this device and everywhere you work.",
   "@ng_fr_tagline": {
-    "description": "First-run welcome subtitle under the Ares logo."
+    "description": "First-run welcome subtitle under the Odin logo."
   },
   "ng_fr_get_started": "Get started",
   "@ng_fr_get_started": {
@@ -17869,7 +17869,7 @@
   "@ng_fr_existing": {
     "description": "First-run welcome: link to connect an existing Hermes server."
   },
-  "ng_fr_welcome_footnote": "Ares is an independent app for Hermes Agent by Nous Research.",
+  "ng_fr_welcome_footnote": "Odin is an independent app for Hermes Agent by Nous Research.",
   "@ng_fr_welcome_footnote": {
     "description": "First-run welcome: small footnote."
   },
@@ -17877,7 +17877,7 @@
   "@ng_fr_where_title": {
     "description": "First-run: title of the choose-a-place step."
   },
-  "ng_fr_where_body": "Hermes is the agent and Ares is how you talk to it. You can add more places later.",
+  "ng_fr_where_body": "Hermes is the agent and Odin is how you talk to it. You can add more places later.",
   "@ng_fr_where_body": {
     "description": "First-run: body of the choose-a-place step."
   },
@@ -17893,7 +17893,7 @@
   "@ng_fr_where_computer": {
     "description": "First-run place option: install Hermes on a computer."
   },
-  "ng_fr_where_computer_body": "Install Hermes on your Mac, Linux or Windows computer. Ares can do it for you over SSH.",
+  "ng_fr_where_computer_body": "Install Hermes on your Mac, Linux or Windows computer. Odin can do it for you over SSH.",
   "@ng_fr_where_computer_body": {
     "description": "First-run place option subtitle for a computer."
   },
@@ -17911,7 +17911,7 @@
   },
   "ng_fr_tab_ssh": "Install for me",
   "@ng_fr_tab_ssh": {
-    "description": "Install step tab: Ares installs over SSH."
+    "description": "Install step tab: Odin installs over SSH."
   },
   "ng_fr_tab_command": "Command",
   "@ng_fr_tab_command": {
@@ -17921,7 +17921,7 @@
   "@ng_fr_tab_qr": {
     "description": "Install step tab: QR code of the install guide."
   },
-  "ng_fr_ssh_body": "Ares signs in to your Mac or Linux computer over SSH, runs the official Hermes installer and sets up sign-in for this phone. It takes about five minutes.",
+  "ng_fr_ssh_body": "Odin signs in to your Mac or Linux computer over SSH, runs the official Hermes installer and sets up sign-in for this phone. It takes about five minutes.",
   "@ng_fr_ssh_body": {
     "description": "Install over SSH: explanation."
   },
@@ -17937,7 +17937,7 @@
   "@ng_fr_ssh_button": {
     "description": "Install over SSH: start button."
   },
-  "ng_fr_ssh_dialog_body": "Sign in with the username and password you use on that computer. Ares uses the password once and never saves it.",
+  "ng_fr_ssh_dialog_body": "Sign in with the username and password you use on that computer. Odin uses the password once and never saves it.",
   "@ng_fr_ssh_dialog_body": {
     "description": "SSH sign-in dialog body for installing Hermes."
   },
@@ -17982,7 +17982,7 @@
   "@ng_fr_ssh_log": {
     "description": "Shown after an install failure."
   },
-  "ng_fr_err_unsupported_os": "Ares can install over SSH on a Mac or Linux. On Windows, use the command instead.",
+  "ng_fr_err_unsupported_os": "Odin can install over SSH on a Mac or Linux. On Windows, use the command instead.",
   "@ng_fr_err_unsupported_os": {
     "description": "Install error."
   },
@@ -18030,7 +18030,7 @@
   "@ng_fr_cmd_step2": {
     "description": "Install command step 2."
   },
-  "ng_fr_cmd_step3": "3. Keep this screen open. Ares looks for Hermes on your Wi-Fi.",
+  "ng_fr_cmd_step3": "3. Keep this screen open. Odin looks for Hermes on your Wi-Fi.",
   "@ng_fr_cmd_step3": {
     "description": "Install command step 3."
   },
@@ -18178,7 +18178,7 @@
   "@ng_fr_err_library": {
     "description": "Install error: a system library is missing on the computer."
   },
-  "ng_fr_nous_on_computer": "This computer is reached over your network without HTTPS, so Ares can't run the Nous sign-in from here. Run this on that computer, then check again:",
+  "ng_fr_nous_on_computer": "This computer is reached over your network without HTTPS, so Odin can't run the Nous sign-in from here. Run this on that computer, then check again:",
   "@ng_fr_nous_on_computer": {
     "description": "Nous step: provider sign-in needs HTTPS; run the sign-in on the computer instead."
   },
@@ -18198,7 +18198,7 @@
   "@ng_fr_highlight_models": {
     "description": "Welcome highlight 3."
   },
-  "ng_fr_ssh_existing": "Hermes is already on {host}. Ares left it as it is: sign in with the details that computer already uses.",
+  "ng_fr_ssh_existing": "Hermes is already on {host}. Odin left it as it is: sign in with the details that computer already uses.",
   "@ng_fr_ssh_existing": {
     "description": "SSH install found an existing Hermes and changed nothing.",
     "placeholders": {
@@ -18207,7 +18207,7 @@
       }
     }
   },
-  "ng_fr_err_existing_unreachable": "Hermes is already on that computer, but this phone can't reach it. Ares won't change an existing Hermes: run hermes webapp --host 0.0.0.0 on it yourself, or use the Command tab.",
+  "ng_fr_err_existing_unreachable": "Hermes is already on that computer, but this phone can't reach it. Odin won't change an existing Hermes: run hermes webapp --host 0.0.0.0 on it yourself, or use the Command tab.",
   "@ng_fr_err_existing_unreachable": {
     "description": "Install error: an existing Hermes is not reachable from the network; nothing was changed."
   },
