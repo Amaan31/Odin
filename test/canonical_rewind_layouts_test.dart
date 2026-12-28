@@ -5,7 +5,7 @@
 // The layouts run on the REAL transport (WsClient, where the canonical
 // redirect lives) over FakeAuthorityGateway, which enforces the gateway's
 // contracts: a truncation key on `prompt.submit` is `4001 invalid_params`
-// there, exactly what the review captured Ares sending
+// there, exactly what the review captured Odin sending
 // (classic_edit_prompt_submit.json, nextgen_edit_prompt_submit.json).
 //
 //  Classic (ChatScreen): history Edit, history Restore, the bubble's

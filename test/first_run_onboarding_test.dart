@@ -207,7 +207,7 @@ void main() {
       await tester.pumpAndSettle();
     }
 
-    testWidgets('opens on the Ares welcome, not the address form', (
+    testWidgets('opens on the Odin welcome, not the address form', (
       tester,
     ) async {
       await launch(tester, {});
@@ -348,7 +348,7 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.byKey(const ValueKey('ng-first-run-ssh-install')));
       await tester.pumpAndSettle();
-      expect(find.textContaining('Ares left it as it is'), findsOneWidget);
+      expect(find.textContaining('Odin left it as it is'), findsOneWidget);
       await tester.tap(find.byKey(const ValueKey('ng-first-run-ssh-connect')));
       expect(found.single.$1, Uri.parse('http://192.168.1.20:9119'));
       expect(found.single.$2, isNull);

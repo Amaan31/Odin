@@ -14,7 +14,7 @@ import 'package:hermes_android/core/services/ws_client.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// #252: the reply to a car-dictated message is settled by the background
-/// session owner. With Ares on screen it must still reach a projected car,
+/// session owner. With Odin on screen it must still reach a projected car,
 /// as the car conversation only (never a phone-shade fallback).
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

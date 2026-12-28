@@ -515,7 +515,7 @@ void main() {
         await tester.pumpAndSettle();
         expect(preferences.getString(DesktopOsPrefs.hotkeyChordKey), isNull);
         expect(
-          find.text('Ares already uses this shortcut for New chat.'),
+          find.text('Odin already uses this shortcut for New chat.'),
           findsOneWidget,
         );
       },

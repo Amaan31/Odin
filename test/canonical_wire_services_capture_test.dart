@@ -322,7 +322,7 @@ void main() {
     await both(
       'ProjectsGatewayClient.create',
       (rpc) => projects(rpc).create(
-        name: 'Ares',
+        name: 'Odin',
         description: 'The app',
         primaryPath: '/work/ares',
         folders: const ['/work/ares'],
@@ -331,7 +331,7 @@ void main() {
     );
     await both(
       'ProjectsGatewayClient.rename',
-      (rpc) => projects(rpc).rename(id: 'p1', name: 'Ares 5'),
+      (rpc) => projects(rpc).rename(id: 'p1', name: 'Odin 5'),
     );
     await both(
       'ProjectsGatewayClient.addFolder',

@@ -62,7 +62,7 @@ void main() {
       );
       final details = turnNotificationDetails(_done());
       final strings = notificationStrings();
-      expect(details.android!.channelName, 'Ares Turns ($label)');
+      expect(details.android!.channelName, 'Odin Turns ($label)');
       expect(
         details.android!.channelName,
         contains(switch (sound) {
@@ -76,7 +76,7 @@ void main() {
     notificationPrefs.value = NotificationPrefs.defaults;
     expect(
       turnNotificationDetails(_done()).android!.channelName,
-      'Ares Turns',
+      'Odin Turns',
       reason: 'System default keeps the historical channel',
     );
   });

@@ -134,7 +134,7 @@ void main() {
       final prefs = await SharedPreferences.getInstance();
       final conn = SavedConnection(
         id: 'ng-adaptive',
-        label: 'Ares',
+        label: 'Odin',
         host: '10.0.0.5',
         port: 9119,
         apiKey: '',

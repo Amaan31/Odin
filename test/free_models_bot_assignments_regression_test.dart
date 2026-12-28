@@ -217,7 +217,7 @@ void main() {
         collected.assignments.any((a) => a.modelId == 'bot-only/free'),
         isTrue,
         reason:
-            'The known helper bot fallback is allocated in Ares and the existing read contract returns it',
+            'The known helper bot fallback is allocated in Odin and the existing read contract returns it',
       );
       final fallback = collected.assignments.singleWhere(
         (a) => a.slotId == 'bot:helper:fallback:1',

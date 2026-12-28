@@ -297,19 +297,19 @@ void main() {
         'New chat',
         'Open full window',
         'Pause notifications',
-        'Quit Ares',
+        'Quit Odin',
       ]);
     });
 
     test('the menu follows the switch', () async {
       final desktop = await integration({DesktopOsPrefs.trayKey: true});
-      expect(shell.trayItems.first['label'], 'Open Ares');
+      expect(shell.trayItems.first['label'], 'Open Odin');
       await prefs.setMenuBarMode(true);
       await pumpEventQueue();
       expect(shell.trayItems[1]['label'], 'Open full window');
       await prefs.setMenuBarMode(false);
       await pumpEventQueue();
-      expect(shell.trayItems.first['label'], 'Open Ares');
+      expect(shell.trayItems.first['label'], 'Open Odin');
       expect(desktop.tray.status.value, TrayStatus.shown);
     });
 

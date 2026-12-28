@@ -22,7 +22,7 @@ import 'package:hermes_android/core/services/ws_client.dart';
 
 import 'support/fake_authority_gateway.dart';
 
-/// What the review probes captured Ares sending for a confirmed Edit.
+/// What the review probes captured Odin sending for a confirmed Edit.
 const _probeEditParams = <String, Object>{
   'confirm_truncate': true,
   'truncate_before_row_id': 7,

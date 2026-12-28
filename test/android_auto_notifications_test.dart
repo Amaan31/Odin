@@ -203,8 +203,8 @@ void main() {
     test('without a projected car the phone rules are unchanged', () {
       expect(route(), (skip: null, carOnlyElse: null));
       expect(route(failed: true), (skip: null, carOnlyElse: null));
-      expect(route(onScreen: true).skip, 'Ares was on screen');
-      expect(route(onScreen: true, stopped: true).skip, 'Ares was on screen');
+      expect(route(onScreen: true).skip, 'Odin was on screen');
+      expect(route(onScreen: true, stopped: true).skip, 'Odin was on screen');
       expect(route(stopped: true).skip, 'the turn was stopped');
       expect(route(serverPush: true).skip, 'server push delivers replies');
     });
@@ -216,23 +216,23 @@ void main() {
         expect(route(), (skip: null, carOnlyElse: null));
         expect(route(onScreen: true), (
           skip: null,
-          carOnlyElse: 'Ares was on screen',
+          carOnlyElse: 'Odin was on screen',
         ));
         expect(route(serverPush: true), (
           skip: null,
           carOnlyElse: 'server push delivers replies',
         ));
         // Stopped or failed turns have no reply to read aloud.
-        expect(route(onScreen: true, stopped: true).skip, 'Ares was on screen');
+        expect(route(onScreen: true, stopped: true).skip, 'Odin was on screen');
         expect(route(stopped: true).skip, 'the turn was stopped');
-        expect(route(onScreen: true, failed: true).skip, 'Ares was on screen');
+        expect(route(onScreen: true, failed: true).skip, 'Odin was on screen');
       },
     );
 
     test('switched off restores the phone-only rules', () {
       AndroidAutoNotifications.carProjected.value = true;
       androidAutoNotificationsEnabled.value = false;
-      expect(route(onScreen: true).skip, 'Ares was on screen');
+      expect(route(onScreen: true).skip, 'Odin was on screen');
       expect(route(serverPush: true).skip, 'server push delivers replies');
     });
   });
@@ -280,18 +280,18 @@ void main() {
         );
 
     test('car-only without a projected car posts nothing', () async {
-      await reply(carOnly: 'Ares was on screen');
+      await reply(carOnly: 'Odin was on screen');
       expect(sink.shown, isEmpty);
       expect(
         TurnNotificationService.recentAttempts.value.first.detail,
-        'Ares was on screen',
+        'Odin was on screen',
       );
     });
 
     test('car-only with a projected car posts the conversation once per '
         'session burst, never an ordinary alert', () async {
       AndroidAutoNotifications.carProjected.value = true;
-      await reply(carOnly: 'Ares was on screen');
+      await reply(carOnly: 'Odin was on screen');
       expect(sink.shown.map((n) => n.conversation), [same(target)]);
       // The background session owner settling the same reply: one car
       // conversation, not two.
@@ -303,7 +303,7 @@ void main() {
           sessionId: 'stored',
           connectionId: 'c',
           conversation: target,
-          carOnlyElse: 'Ares was on screen',
+          carOnlyElse: 'Odin was on screen',
         ),
         isTrue,
       );
@@ -324,7 +324,7 @@ void main() {
           sessionId: 'stored',
           connectionId: 'c',
           conversation: target,
-          carOnlyElse: 'Ares was on screen',
+          carOnlyElse: 'Odin was on screen',
         );
         expect(rejecting.attempts, 1);
         expect(rejecting.shown, isEmpty);

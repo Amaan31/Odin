@@ -1,5 +1,5 @@
 // #543: the keep-alive switch is turn-scoped; push enrolment (notifications
-// after Ares is closed) lives under Notifications → Server push. Background
+// after Odin is closed) lives under Notifications → Server push. Background
 // work links straight to it, and settings search finds it.
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';

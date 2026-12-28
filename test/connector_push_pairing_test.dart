@@ -157,7 +157,7 @@ void main() {
         'endpoint': 'https://up.example/ep',
         'p256dh': 'P256DH',
         'auth': 'AUTH',
-        'name': 'Ares',
+        'name': 'Odin',
       },
     );
     expect(state.paired, isTrue);

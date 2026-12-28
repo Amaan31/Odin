@@ -1,6 +1,6 @@
 # model-booster
 
-Use-it-or-lose-it for subscription quotas. When a watched allowance resets within 24 hours and still has quota left, the booster makes that subscription's model the Hermes main model at high reasoning effort. When the allowance runs out or resets, it switches to the next expiring allowance or restores your previous main model. Ares shows what it is doing under **Models › Quota booster**.
+Use-it-or-lose-it for subscription quotas. When a watched allowance resets within 24 hours and still has quota left, the booster makes that subscription's model the Hermes main model at high reasoning effort. When the allowance runs out or resets, it switches to the next expiring allowance or restores your previous main model. Odin shows what it is doing under **Models › Quota booster**.
 
 ## How it works
 
@@ -66,7 +66,7 @@ Optional per rule: `require` (other windows of the same provider that must still
 
 ## Install, switch on, remove
 
-Ares installs and updates it over SSH (More › Server plugins › Quota booster), the same way it updates the group-chat Core: a pinned runner, a pinned host key and typed operations only. The runner installs the plugin, enables it, schedules the tick (launchd on macOS, a systemd user timer on Linux), and starts in observe mode. From the host itself:
+Odin installs and updates it over SSH (More › Server plugins › Quota booster), the same way it updates the group-chat Core: a pinned runner, a pinned host key and typed operations only. The runner installs the plugin, enables it, schedules the tick (launchd on macOS, a systemd user timer on Linux), and starts in observe mode. From the host itself:
 
 ```sh
 cd ~/.hermes/plugins/model-booster

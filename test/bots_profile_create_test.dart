@@ -123,7 +123,7 @@ void main() {
         await _tapKey(tester, 'pantheon-tone-mono');
         await _tapKey(tester, 'bots-avatar-upload');
         expect(find.byKey(const Key('bots-avatar-remove')), findsOneWidget);
-        // Advanced has no shape or colour grid: Ares draws the god, so they
+        // Advanced has no shape or colour grid: Odin draws the god, so they
         // changed nothing here.
         await _tapKey(tester, 'bots-new-advanced');
         expect(
@@ -157,7 +157,7 @@ void main() {
         );
         expect(configure['name'], 'research-buddy');
         expect(configure['ui_meta_expected_revisions'], {'hermes-bots': 0});
-        // The picked god goes on the profile in Ares's own record. The agent
+        // The picked god goes on the profile in Odin's own record. The agent
         // has its own picture, so no god picture is published over it.
         final ares = configures.singleWhere(
           (c) => (c['ui_meta'] as Map).containsKey('ares'),
@@ -316,7 +316,7 @@ void main() {
     await botsShown(tester, find.text('WorkBot'));
     await botsStep(tester, 4);
     // An agent without a picture is drawn as its god. The shape and colour
-    // in Desktop's record are Desktop's face, not what Ares draws.
+    // in Desktop's record are Desktop's face, not what Odin draws.
     final research = tester.widget<PantheonMedallion>(
       find.byKey(const Key('bots-face-researchbot')),
     );

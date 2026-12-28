@@ -1,6 +1,6 @@
 // An agent's chat (Agents menu) shows the agent: its avatar and name in the
 // bar instead of the chat title, and a large avatar and name greeting an
-// empty chat instead of the Ares brand.
+// empty chat instead of the Odin brand.
 import 'dart:io';
 import 'dart:ui' as ui;
 

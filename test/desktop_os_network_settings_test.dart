@@ -212,7 +212,7 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     HermesSignInVault.resetForTesting(MemorySignInSecretStore());
     PackageInfo.setMockInitialValues(
-      appName: 'Ares',
+      appName: 'Odin',
       packageName: 'com.hermesagent.hermes_android',
       version: '5.0.0-test',
       buildNumber: '5000',

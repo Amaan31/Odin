@@ -29,7 +29,7 @@ SavedConnection _conn() => SavedConnection(
   signInMethod: 'none',
 );
 
-/// #252: a reply that completes while Ares is on screen on the phone still
+/// #252: a reply that completes while Odin is on screen on the phone still
 /// reaches a projected Android Auto car as a conversation notification.
 void main() {
   late RecordingTurnNotificationSink sink;
@@ -140,7 +140,7 @@ void main() {
     expect(sink.shown, isEmpty);
     expect(
       TurnNotificationService.recentAttempts.value.first.detail,
-      'Ares was on screen',
+      'Odin was on screen',
     );
     await unmount(tester);
   });
@@ -155,7 +155,7 @@ void main() {
     expect(sink.shown, isEmpty);
     expect(
       TurnNotificationService.recentAttempts.value.first.detail,
-      'Ares was on screen',
+      'Odin was on screen',
     );
     await unmount(tester);
   });

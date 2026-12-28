@@ -54,12 +54,12 @@ class _FakeShell {
 }
 
 const _labels = TrayLabels(
-  tooltip: 'Ares',
-  open: 'Open Ares',
+  tooltip: 'Odin',
+  open: 'Open Odin',
   newChat: 'New chat',
   quickEntry: 'Quick entry…',
   pauseNotifications: 'Pause notifications',
-  quit: 'Quit Ares',
+  quit: 'Quit Odin',
 );
 
 Future<SharedPreferences> _prefs([Map<String, Object> values = const {}]) {
@@ -114,7 +114,7 @@ void main() {
         final install = shell.named('setTray').last.arguments as Map;
         expect(install['enabled'], isTrue);
         expect(install['closeToTray'], isFalse);
-        expect(install['tooltip'], 'Ares');
+        expect(install['tooltip'], 'Odin');
         final items = (install['items'] as List).cast<Map>();
         expect(items.map((i) => i['id']), [
           'open',
@@ -123,10 +123,10 @@ void main() {
           'quit',
         ]);
         expect(items.map((i) => i['label']), [
-          'Open Ares',
+          'Open Odin',
           'New chat',
           'Pause notifications',
-          'Quit Ares',
+          'Quit Odin',
         ]);
         expect(items[2]['checked'], isFalse);
         expect(items[3]['separatorBefore'], isTrue);
@@ -312,8 +312,8 @@ void main() {
       final items =
           ((shell.named('setTray').last.arguments as Map)['items'] as List)
               .cast<Map>();
-      expect(items.first['label'], 'Ares öffnen');
-      expect(items.last['label'], 'Ares beenden');
+      expect(items.first['label'], 'Odin öffnen');
+      expect(items.last['label'], 'Odin beenden');
       expect(DesktopIntegration.current, same(integration));
       await integration.dispose();
       expect(DesktopIntegration.current, isNull);

@@ -109,7 +109,7 @@ void main() {
           memberId: 'ares',
           profile: 'ares',
           handle: 'ares',
-          displayName: 'Ares',
+          displayName: 'Odin',
         ),
       ];
       final presentation = RoomConversationPresentation(
@@ -193,7 +193,7 @@ void main() {
       await tester.tap(find.byKey(const ValueKey('agent-mention-ares')));
       await tester.pumpAndSettle();
       expect(find.byKey(const ValueKey('agent-mention-popup')), findsOneWidget);
-      expect(find.text('Ares'), findsWidgets);
+      expect(find.text('Odin'), findsWidgets);
       expect(
         find.byKey(const ValueKey('agent-mention-status')),
         findsOneWidget,

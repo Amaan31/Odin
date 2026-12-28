@@ -1,4 +1,4 @@
-"""booster-runner.py run the way Ares runs it: `python3 - <op> <uuid>` with the script on stdin.
+"""booster-runner.py run the way Odin runs it: `python3 - <op> <uuid>` with the script on stdin.
 
 A disposable HOME holds a minimal ~/.hermes, stub `hermes`, `launchctl` and `systemctl` record
 what they are asked to do, and the Hermes Python is this interpreter (it needs PyYAML or

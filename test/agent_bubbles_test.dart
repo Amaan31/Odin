@@ -259,7 +259,7 @@ void main() {
       expect(sentAgent, 'researchbot');
       expect(sentText, 'Check latest logs');
 
-      // Tap Open in Ares.
+      // Tap Open in Odin.
       await tester.tap(find.byKey(const Key('agent-bubble-open-main')));
       await tester.pump();
       expect(openedMain, 'researchbot');
@@ -299,7 +299,7 @@ void main() {
       expect(platform.lastShown, hasLength(1));
       expect(platform.lastShown!.single.name, 'researchbot');
 
-      // Restore Ares -> bubbles dismissed.
+      // Restore Odin -> bubbles dismissed.
       await controller.setMinimised(false);
       expect(platform.lastShown, isNull);
       expect(platform.dismissCount, greaterThan(0));

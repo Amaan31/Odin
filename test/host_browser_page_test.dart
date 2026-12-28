@@ -697,7 +697,7 @@ void main() {
     test('the pinned commit is the plugin this build ships', () {
       // The server installs [hostBrowserPluginRef], not a branch. Whoever
       // changes the plugin must commit it, point the pin at that commit and
-      // update this digest, so Ares never installs a plugin it was not
+      // update this digest, so Odin never installs a plugin it was not
       // tested with.
       final root = Directory('hermes_plugins/ares_browser_view');
       final files =

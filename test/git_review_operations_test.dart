@@ -21,7 +21,7 @@ void main() {
         final bare = Directory('${root.path}/bare.git')..createSync();
         final config = File('${root.path}/empty-gitconfig')..createSync();
         await _git(repo, ['init', '-b', 'main'], config);
-        await _git(repo, ['config', 'user.name', 'Ares Fixture'], config);
+        await _git(repo, ['config', 'user.name', 'Odin Fixture'], config);
         await _git(repo, ['config', 'user.email', 'ares@localhost'], config);
         await _git(repo, ['config', 'commit.gpgsign', 'false'], config);
         File('${repo.path}/README.md').writeAsStringSync('hello\n');
@@ -183,9 +183,9 @@ Future<void> _git(Directory dir, List<String> args, File config) async {
       'PATH': Platform.environment['PATH'] ?? '/usr/bin:/bin',
       'GIT_CONFIG_GLOBAL': config.path,
       'GIT_CONFIG_NOSYSTEM': '1',
-      'GIT_AUTHOR_NAME': 'Ares Fixture',
+      'GIT_AUTHOR_NAME': 'Odin Fixture',
       'GIT_AUTHOR_EMAIL': 'ares@localhost',
-      'GIT_COMMITTER_NAME': 'Ares Fixture',
+      'GIT_COMMITTER_NAME': 'Odin Fixture',
       'GIT_COMMITTER_EMAIL': 'ares@localhost',
     },
   );

@@ -185,7 +185,7 @@ void main() {
   group('DesktopHermesPaths & install argv', () {
     test('macOS/Linux build exact bash argv with no shell interpolation', () {
       const root =
-          "/Users/Sam O'Connor/Library/Application Support/Ares;rm -rf /local-hermes/";
+          "/Users/Sam O'Connor/Library/Application Support/Odin;rm -rf /local-hermes/";
       final paths = DesktopHermesPaths(root: root, os: HermesHostOs.macos);
       final script = '/tmp/ares dir/hermes-install.sh';
       final cmd = paths.installCommand(script);
@@ -202,7 +202,7 @@ void main() {
         '${paths.root}/agent',
         '--hermes-home',
         '${paths.root}/home',
-        // Hermes 1.0's install.sh can register a login service; Ares runs
+        // Hermes 1.0's install.sh can register a login service; Odin runs
         // this private copy itself, so the opt-out is saved.
         '--no-gateway-service',
       ]);
@@ -226,7 +226,7 @@ void main() {
     });
 
     test('Windows builds hidden PowerShell argv with no interpolation', () {
-      final root = r'C:\Users\First Last\AppData\Roaming\Ares\local-hermes\';
+      final root = r'C:\Users\First Last\AppData\Roaming\Odin\local-hermes\';
       final paths = DesktopHermesPaths(root: root, os: HermesHostOs.windows);
       final script = r'C:\Temp\a b\hermes-install.ps1';
       final cmd = paths.installCommand(script);
@@ -247,9 +247,9 @@ void main() {
         '-Channel',
         'stable',
         '-InstallDir',
-        r'C:\Users\First Last\AppData\Roaming\Ares\local-hermes\agent',
+        r'C:\Users\First Last\AppData\Roaming\Odin\local-hermes\agent',
         '-HermesHome',
-        r'C:\Users\First Last\AppData\Roaming\Ares\local-hermes\home',
+        r'C:\Users\First Last\AppData\Roaming\Odin\local-hermes\home',
         '-NoGatewayService',
       ]);
       expect(

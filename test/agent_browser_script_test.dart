@@ -62,7 +62,7 @@ void main() {
         expect(res.uri, isNull, reason: 'should refuse $raw');
         expect(
           res.error,
-          contains('Ares can only open web pages'),
+          contains('Odin can only open web pages'),
           reason: raw,
         );
         expect(
@@ -345,8 +345,8 @@ const inpOtp = new FakeEl('input', { type: 'text', autocomplete: 'one-time-code'
 const inpCard = new FakeEl('input', { type: 'text', autocomplete: 'cc-number', placeholder: 'Card', value: '4111' });
 const btnHelp1 = new FakeEl('button', {}, 'Help');
 const btnHelp2 = new FakeEl('button', {}, 'Help');
-const bodyEl = new FakeEl('body', {}, 'Hello world from Ares');
-bodyEl.innerText = 'Hello world from Ares';
+const bodyEl = new FakeEl('body', {}, 'Hello world from Odin');
+bodyEl.innerText = 'Hello world from Odin';
 
 let liveList = [btnSignIn, inpEmail, inpPass, inpOtp, inpCard, btnHelp1, btnHelp2];
 const doc = {

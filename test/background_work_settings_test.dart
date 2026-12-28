@@ -79,7 +79,7 @@ void main() {
       host(pushSettings: BackgroundPushSettings.connector),
     );
     expect(find.byKey(shortcut), findsOneWidget);
-    expect(find.text('Notifications when Ares is closed'), findsOneWidget);
+    expect(find.text('Notifications when Odin is closed'), findsOneWidget);
     expect(
       find.textContaining('only keeps a reply you started running'),
       findsOneWidget,
@@ -90,7 +90,7 @@ void main() {
     );
     await tester.pumpWidget(host());
     expect(find.byKey(shortcut), findsNothing);
-    expect(find.text('Notifications when Ares is closed'), findsNothing);
+    expect(find.text('Notifications when Odin is closed'), findsNothing);
   });
 
   for (final push in BackgroundPushSettings.values) {

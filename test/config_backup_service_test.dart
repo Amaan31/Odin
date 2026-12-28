@@ -268,7 +268,7 @@ void main() {
     test(
       'a future backup restores what it knows and defaults the rest',
       () async {
-        // Forward compatibility: a backup written by a newer Ares may carry
+        // Forward compatibility: a backup written by a newer Odin may carry
         // keys this build never heard of and enum values it cannot parse. The
         // restore must apply everything it understands and fall back to the
         // defaults for the rest — never reject the whole file.

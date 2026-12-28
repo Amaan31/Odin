@@ -1,6 +1,6 @@
 """model-booster dashboard routes, mounted at /api/plugins/model-booster/ behind dashboard auth.
 
-GET  /status  -> status.json + paused flag + recent events (read-only; Ares monitor)
+GET  /status  -> status.json + paused flag + recent events (read-only; Odin monitor)
 POST /pause   -> pause; an active boost is reverted by an immediate background tick
 POST /resume  -> resume; the next tick may start a boost
 """

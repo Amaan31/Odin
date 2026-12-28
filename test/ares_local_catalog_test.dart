@@ -1,4 +1,4 @@
-// Ares's local-model catalogue for the Hermes it manages: the shipped list,
+// Odin's local-model catalogue for the Hermes it manages: the shipped list,
 // the block it adds to Hermes's catalog.py, and when the desktop runtime adds
 // and removes it.
 import 'dart:async';

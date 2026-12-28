@@ -679,9 +679,9 @@ Future<void> _git(Directory dir, List<String> args, File config) async {
       'PATH': Platform.environment['PATH'] ?? '/usr/bin:/bin',
       'GIT_CONFIG_GLOBAL': config.path,
       'GIT_CONFIG_NOSYSTEM': '1',
-      'GIT_AUTHOR_NAME': 'Ares Fixture',
+      'GIT_AUTHOR_NAME': 'Odin Fixture',
       'GIT_AUTHOR_EMAIL': 'ares@localhost',
-      'GIT_COMMITTER_NAME': 'Ares Fixture',
+      'GIT_COMMITTER_NAME': 'Odin Fixture',
       'GIT_COMMITTER_EMAIL': 'ares@localhost',
     },
   );

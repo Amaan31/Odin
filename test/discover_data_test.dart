@@ -570,7 +570,7 @@ void main() {
             expect(keys, isNot(contains('x-api-key')));
             expect(keys, isNot(contains('x-session-id')));
             expect(keys, isNot(contains('x-device-id')));
-            expect(req.headers['User-Agent'], 'Ares');
+            expect(req.headers['User-Agent'], 'Odin');
             if (req.url.host == 'hermes-agent.nousresearch.com') {
               return _jsonResponse({'entries': []});
             }

@@ -471,7 +471,7 @@ void main() {
         expect(chat.agentBrowser.isOpen, isFalse);
         expect(chat.agentBrowserConsentPrompt, isNull);
         expect(fakeEngine.loadedUrls, isEmpty);
-        expect(find.textContaining('Ares can only open web pages'), findsNothing);
+        expect(find.textContaining('Odin can only open web pages'), findsNothing);
 
         // Source toggle exposes exact source without re-downloading.
         await tester.tap(find.byKey(const Key('html-preview-source-toggle')));

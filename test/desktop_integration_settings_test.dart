@@ -169,7 +169,7 @@ void _expectOnlyHonestRows() {
     );
   }
   expect(
-    find.text('This desktop has no system tray Ares can use.'),
+    find.text('This desktop has no system tray Odin can use.'),
     findsOneWidget,
   );
   expect(
@@ -194,7 +194,7 @@ void main() {
     _runner(tray: true, hotkey: true);
     SharedPreferences.setMockInitialValues({});
     PackageInfo.setMockInitialValues(
-      appName: 'Ares',
+      appName: 'Odin',
       packageName: 'com.hermesagent.hermes_android',
       version: '5.0.0-test',
       buildNumber: '5000',
