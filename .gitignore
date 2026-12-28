@@ -62,3 +62,6 @@ mutation-test-report/
 review-evidence/
 # F17 test TMPDIR
 .tmp-tests/
+
+# Aset prefix Odin dibuat lokal oleh tools/odin-prefix/build_prefix_assets.py
+android/app/src/main/assets/odin-prefix/

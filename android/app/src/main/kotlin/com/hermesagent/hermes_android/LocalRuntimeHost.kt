@@ -27,6 +27,8 @@ internal object LocalRuntimeHost {
     const val METHOD_CHANNEL = "com.hermesagent.ares/local_runtime"
     const val EVENT_CHANNEL = "com.hermesagent.ares/local_runtime_events"
     private const val BRIDGE_CLASS = "com.hermesagent.ares.localruntime.LocalRuntimeBridge"
+    private const val PREFIX_BRIDGE_CLASS =
+        "com.hermesagent.hermes_android.PrefixRuntimeBridge"
 
     @Volatile
     private var sharedBridge: Any? = null
@@ -37,7 +39,7 @@ internal object LocalRuntimeHost {
             return installUnsupportedStub(messenger)
         }
         return try {
-            val clazz = Class.forName(BRIDGE_CLASS)
+            val clazz = Class.forName(if (BuildConfig.ODIN_PREFIX_ENABLED) PREFIX_BRIDGE_CLASS else BRIDGE_CLASS)
             val bridge = synchronized(this) {
                 sharedBridge ?: clazz.getConstructor(Context::class.java)
                     .newInstance(activity.applicationContext)

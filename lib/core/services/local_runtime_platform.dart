@@ -13,6 +13,7 @@ import 'desktop_local_runtime/desktop_local_runtime_platform.dart';
 /// ARES_LOCAL_RUNTIME (matching Gradle); desktop and remote paths are unchanged.
 bool get isLocalRuntimeBuild =>
     const bool.fromEnvironment('ARES_LOCAL_RUNTIME') ||
+    const bool.fromEnvironment('ODIN_PREFIX') ||
     (!kIsWeb && defaultTargetPlatform == TargetPlatform.iOS);
 
 /// True when either the Android embedded runtime or the desktop managed

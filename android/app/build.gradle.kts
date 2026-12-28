@@ -51,6 +51,19 @@ val embeddedTailscaleDart = dartDefines.none { it.startsWith("ARES_EMBEDDED_TAIL
 require(embeddedTailscale == embeddedTailscaleDart) {
     "ARES_EMBEDDED_TAILSCALE environment and Dart define must agree (both default true)"
 }
+val odinPrefixEnvironment = providers.environmentVariable("ODIN_PREFIX").orNull
+require(odinPrefixEnvironment in setOf(null, "false", "true")) {
+    "ODIN_PREFIX must be true or false"
+}
+// Odin prefix build: Hermes asli di prefix Termux-style Odin sendiri
+// (applicationId odin.agent, targetSdk 28). Pengganti arsip local-runtime Ares.
+val odinPrefix = odinPrefixEnvironment == "true"
+require(odinPrefix == dartFlag("ODIN_PREFIX")) {
+    "ODIN_PREFIX environment and Dart define must agree; set both for an Odin prefix build"
+}
+require(!(odinPrefix && (localRuntime || playBuild || parked))) {
+    "ODIN_PREFIX cannot be combined with ARES_LOCAL_RUNTIME, ARES_PLAY_BUILD or ARES_PARKED_AUTOMOTIVE"
+}
 val githubUpgrade = providers.environmentVariable("ARES_GITHUB_UPGRADE").orNull == "true"
 require(!githubUpgrade || localRuntime) {
     "ARES_GITHUB_UPGRADE is only for the on-phone Hermes build that replaces the GitHub app"
@@ -110,17 +123,22 @@ android {
            "versionCode ${flutter.versionCode} must be greater than " +
                "$minimumInstalledVersionCode to upgrade the accepted Hermes APK"
        }
-       applicationId = if (localRuntime && !githubUpgrade) "com.hermesagent.ares.localdebug" else "com.hermesagent.hermes_android"
+       applicationId = when {
+           odinPrefix -> "odin.agent"
+           localRuntime && !githubUpgrade -> "com.hermesagent.ares.localdebug"
+           else -> "com.hermesagent.hermes_android"
+       }
        minSdk = if (parked) 33 else 24
-       targetSdk = 36
+       targetSdk = if (odinPrefix) 28 else 36
        versionCode = if (parkedPlay) automotiveCodeOffset + flutter.versionCode else flutter.versionCode
        versionName = flutter.versionName
        manifestPlaceholders["appLabel"] = if (localRuntime && !githubUpgrade) "Odin Local Test" else "Odin"
        buildConfigField("boolean", "PLAY_BUILD", playBuild.toString())
        buildConfigField("boolean", "PARKED_AUTOMOTIVE", parked.toString())
-       buildConfigField("boolean", "LOCAL_RUNTIME_ENABLED", localRuntime.toString())
+       buildConfigField("boolean", "LOCAL_RUNTIME_ENABLED", (localRuntime || odinPrefix).toString())
+       buildConfigField("boolean", "ODIN_PREFIX_ENABLED", odinPrefix.toString())
        buildConfigField("boolean", "EMBEDDED_TAILSCALE_ENABLED", embeddedTailscale.toString())
-       if (localRuntime) {
+       if (localRuntime || odinPrefix) {
            ndk {
                abiFilters += listOf("arm64-v8a")
            }
@@ -147,15 +165,17 @@ android {
            // The guarded Flutter versionCode is the base. The F-Droid ABI-split
            // block below derives per-ABI codes as base * 10 + ABI code; CI
            // verifies the packaged arm64 code against that scheme.
-           if (!localRuntime) {
+           if (!localRuntime && !odinPrefix) {
                applicationIdSuffix = if (parkedPreview) ".automotive.preview" else ".dev"
            }
            versionNameSuffix = when {
+               odinPrefix -> "-prefix"
                localRuntime -> "-local-debug"
                parkedPreview -> "-parked-preview"
                else -> "-dev"
            }
            manifestPlaceholders["appLabel"] = when {
+               odinPrefix -> "Odin"
                localRuntime -> "Odin Local Test"
                parkedPreview -> "Odin Parked"
                else -> "Odin Dev"
@@ -187,7 +207,7 @@ android {
       // Local-runtime builds must extract native libraries to nativeLibraryDir on install: Android's
       // W^X policy only lets the app execve files there (libhermes_python.so, the python3 launcher).
       jniLibs.useLegacyPackaging = localRuntime
-      if (localRuntime) {
+      if (localRuntime || odinPrefix) {
           // Flutter's plugin can widen the NDK ABI filter for transitive AARs.
           // This opt-in runtime ships only ARM64; never advertise partial
           // secondary-ABI closures lacking CPython and the inference engine.
