@@ -154,7 +154,7 @@ void DesktopOs::HandleShell(
       method == "togglePanel") {
     if (mode_ == PanelMode::kPanel) {
       if (method == "showPanel") ShowMain();
-      if (method == "hidePanel") HidePanel();
+      if (method == "hidePanel") DismissPanel();
       if (method == "togglePanel") TogglePanel();
     }
     result->Success();
@@ -583,9 +583,36 @@ void DesktopOs::HidePanel() {
   ::ShowWindow(window_, SW_HIDE);
 }
 
+// Closed by hand rather than by a click elsewhere.
+void DesktopOs::DismissPanel() {
+  PanelVisible(false);
+  ReturnFocus();
+  HidePanel();
+}
+
+// The icon click made the taskbar or the tray overflow the previous window,
+// and hiding would leave the keyboard there: give it to the app beneath.
+void DesktopOs::ReturnFocus() {
+  if (::GetForegroundWindow() != window_) return;
+  for (HWND next = ::GetWindow(window_, GW_HWNDFIRST); next;
+       next = ::GetWindow(next, GW_HWNDNEXT)) {
+    if (next == window_) continue;
+    DWORD cloaked = 0;
+    ::DwmGetWindowAttribute(next, DWMWA_CLOAKED, &cloaked, sizeof(cloaked));
+    const LONG_PTR style = ::GetWindowLongPtrW(next, GWL_EXSTYLE);
+    if (ares::desktop::TakesFocusBack(
+            ::IsWindowVisible(next) != FALSE, ::IsIconic(next) != FALSE,
+            cloaked != 0, (style & WS_EX_TOOLWINDOW) != 0,
+            (style & WS_EX_NOACTIVATE) != 0)) {
+      ::SetForegroundWindow(next);
+      return;
+    }
+  }
+}
+
 void DesktopOs::TogglePanel() {
   if (ares::desktop::SuppressToggle(blur_ms_, ::GetTickCount64())) return;
-  if (panel_visible_) HidePanel();
+  if (panel_visible_) DismissPanel();
   else ShowMain();
 }
 
@@ -760,7 +787,7 @@ std::optional<LRESULT> DesktopOs::HandleMessage(HWND, UINT message,
     const auto action = ares::desktop::PanelClose(
         mode_, quitting_, close_to_tray_ && tray_installed_);
     if (action == ares::desktop::CloseAction::kExit) return std::nullopt;
-    HidePanel();
+    DismissPanel();
     if (action == ares::desktop::CloseAction::kCollapse) {
       shell_->InvokeMethod("onPanelCollapse", nullptr);
     }

@@ -70,6 +70,8 @@ class DesktopOs {
   bool SetPanel(const flutter::EncodableMap& args);
   void PlacePanel(UINT dpi = 0, bool resize_only = false);
   void HidePanel();
+  void DismissPanel();
+  void ReturnFocus();
   void TogglePanel();
   void PanelVisible(bool visible);
   void CheckBlur(HWND next);

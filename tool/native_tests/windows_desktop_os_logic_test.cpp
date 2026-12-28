@@ -161,6 +161,13 @@ void TestPanel() {
   CHECK(HideOnBlur(PanelMode::kPanel, true, false, false));
   CHECK(!HideOnBlur(PanelMode::kPanel, true, true, false));
   CHECK(!HideOnBlur(PanelMode::kPanel, true, false, true));
+  using ares::desktop::TakesFocusBack;
+  CHECK(TakesFocusBack(true, false, false, false, false));
+  CHECK(!TakesFocusBack(false, false, false, false, false));
+  CHECK(!TakesFocusBack(true, true, false, false, false));
+  CHECK(!TakesFocusBack(true, false, true, false, false));
+  CHECK(!TakesFocusBack(true, false, false, true, false));
+  CHECK(!TakesFocusBack(true, false, false, false, true));
   CHECK(!SuppressToggle(std::nullopt, 20));
   CHECK(SuppressToggle(0, 299));
   CHECK(!SuppressToggle(0, 300));

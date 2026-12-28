@@ -43,6 +43,14 @@ inline bool HideOnBlur(PanelMode mode, bool visible, bool pinned, bool ours) {
   return mode == PanelMode::kPanel && visible && !pinned && !ours;
 }
 
+// Whether a window is an app someone was working in, so that it gets the
+// keyboard back when the panel goes away. The taskbar, the tray overflow and
+// overlays are tool windows or refuse activation.
+inline bool TakesFocusBack(bool visible, bool minimized, bool cloaked,
+                           bool tool_window, bool no_activate) {
+  return visible && !minimized && !cloaked && !tool_window && !no_activate;
+}
+
 struct PanelRect {
   int x, y, width, height;
 };
