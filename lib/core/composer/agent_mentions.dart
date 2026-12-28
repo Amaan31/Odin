@@ -14,7 +14,7 @@ String publicAgentMentionText(String text) {
       'If this session has no message_agent tool, agent messaging is unavailable here — say so.]';
   final start = text.lastIndexOf(marker);
   if (start >= 0 && text.endsWith(ending)) return text.substring(0, start);
-  const explicitMarker = '\n\n[Ares inline bot turns: ';
+  const explicitMarker = '\n\n[Odin inline bot turns: ';
   const explicitEnd = 'Their replies appear separately in this chat.]';
   final explicitStart = text.lastIndexOf(explicitMarker);
   return explicitStart >= 0 && text.endsWith(explicitEnd)

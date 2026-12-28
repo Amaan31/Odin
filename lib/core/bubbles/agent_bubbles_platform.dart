@@ -136,7 +136,7 @@ class AgentBubblesPlatform {
     }
   }
 
-  /// Opens Android's system notification bubble settings for Ares.
+  /// Opens Android's system notification bubble settings for Odin.
   Future<bool> openAndroidBubbleSettings() async {
     if (!_isAndroid) return false;
     try {
@@ -194,7 +194,7 @@ class AgentBubblesPlatform {
     }
   }
 
-  /// Hides/closes all active floating bubbles (e.g. when Ares is restored).
+  /// Hides/closes all active floating bubbles (e.g. when Odin is restored).
   Future<void> dismissBubbles() async {
     if (_isAndroid) {
       try {

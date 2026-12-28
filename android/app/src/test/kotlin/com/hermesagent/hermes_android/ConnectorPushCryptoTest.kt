@@ -27,7 +27,7 @@ class ConnectorPushCryptoTest {
     fun opensTheConnectorsRealSealedPreview() {
         val preview = ConnectorPush.decryptPreview(key, sealed, installId)!!
         assertEquals("Fix the flaky test", preview.getString("title"))
-        assertEquals("Ares", preview.getString("subtitle"))
+        assertEquals("Odin", preview.getString("subtitle"))
         assertEquals("Done — all 18 tests pass. ✓", preview.getString("body"))
         assertEquals("sess-42", preview.getString("thread_id"))
         val meta: JSONObject = preview.getJSONObject("hermes")

@@ -1,7 +1,7 @@
-"""ares_browser_view — live view of the host's Camofox browser for the Ares app.
+"""ares_browser_view — live view of the host's Camofox browser for the Odin app.
 
 Mounted by the Hermes dashboard at ``/api/plugins/ares_browser_view/`` (behind the dashboard's own
-authentication). Ares polls ``/tabs`` and ``/tabs/<id>/frame`` to draw what the agent's host browser
+authentication). Odin polls ``/tabs`` and ``/tabs/<id>/frame`` to draw what the agent's host browser
 shows, and may send pointer/keyboard input back with ``/tabs/<id>/input`` when the user asks to
 control the page.
 
@@ -14,7 +14,7 @@ the same one the Hermes ``camofox`` plugin drives. This router is a narrow proxy
 * Nothing is stored: frames are fetched per request and not written to disk.
 
 Camofox has no takeover lease, so input sent here can interleave with the agent's own actions. The
-Ares viewer is watch-only until the user switches control on.
+Odin viewer is watch-only until the user switches control on.
 
 Standard library only (plus FastAPI, which the dashboard provides). Pillow is used to shrink frames
 when it is importable; otherwise the PNG from Camofox is passed through.
@@ -256,7 +256,7 @@ async def frame(tab_id: str, request: Request, owner: str = Query("profile", max
                 w: int = Query(1280, ge=240, le=1920)) -> Response:
     """The tab's current picture. ``ETag`` + ``If-None-Match`` answer 304 for an unchanged page.
 
-    ``X-Ares-Frame-Size`` is the page's own pixel size (what ``/input`` fractions refer to).
+    ``X-Odin-Frame-Size`` is the page's own pixel size (what ``/input`` fractions refer to).
     """
     user = _user_for(owner)
     png = await _camofox("GET", f"/tabs/{_check_tab_id(tab_id)}/screenshot", query={"userId": user}, raw=True)
@@ -264,7 +264,7 @@ async def frame(tab_id: str, request: Request, owner: str = Query("profile", max
     if size is None:
         raise HTTPException(status_code=502, detail="Camofox did not answer a picture.")
     etag = '"' + hashlib.sha256(png).hexdigest()[:32] + f'-{w}"'
-    headers = {"ETag": etag, "Cache-Control": "no-store", "X-Ares-Frame-Size": f"{size[0]}x{size[1]}"}
+    headers = {"ETag": etag, "Cache-Control": "no-store", "X-Odin-Frame-Size": f"{size[0]}x{size[1]}"}
     if request.headers.get("if-none-match") == etag:
         return Response(status_code=304, headers=headers)
     body, media_type = await asyncio.to_thread(shrink_frame, png, w)

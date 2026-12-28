@@ -8,7 +8,7 @@ Security invariants enforced at the mobile loopback boundary:
    behind constant-time session token verification via ``X-Hermes-Session-Token`` or
    ``Authorization: Bearer <token>``.
 3. Implements ``POST /api/auth/ws-ticket`` (authenticated by header) minting single-use,
-   30-second TTL WebSocket tickets so Ares's existing ``WsClient`` authenticates ``/api/ws``
+   30-second TTL WebSocket tickets so Odin's existing ``WsClient`` authenticates ``/api/ws``
    using ``Sec-WebSocket-Protocol: hermes-gateway-v1, hermes-gateway-ticket.<ticket>``
    without putting any secret token in a WebSocket URL query string.
 4. Rejects query-string ``?token=`` on ``/api/ws`` and blocks desktop terminal sockets

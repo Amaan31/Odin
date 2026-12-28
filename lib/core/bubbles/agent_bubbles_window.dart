@@ -1,10 +1,10 @@
 /// Desktop floating Agent Bubbles child window (`--ares-agent-bubbles-v1`).
 ///
 /// Runs as a credential-free, always-on-top child process on macOS, Windows
-/// and Linux when Ares is minimised and Agent Bubbles is enabled with at least
+/// and Linux when Odin is minimised and Agent Bubbles is enabled with at least
 /// one pinned agent. Clicking a bubble pops up a compact mini-chat window on
 /// top of whatever is currently on screen; prompts and replies relay over
-/// stdin/stdout JSON frames to the primary Ares process.
+/// stdin/stdout JSON frames to the primary Odin process.
 library;
 
 import 'dart:async';
@@ -218,7 +218,7 @@ class _AgentBubblesWindowApp extends StatelessWidget {
         );
         return MaterialApp(
           debugShowCheckedModeBanner: false,
-          // Its own window and engine: the system language, like Ares.
+          // Its own window and engine: the system language, like Odin.
           localizationsDelegates: AppLocalizations.localizationsDelegates,
           supportedLocales: AppLocalizations.supportedLocales,
           themeMode: look.themeMode,
@@ -650,6 +650,6 @@ class _MiniChatPopup extends StatelessWidget {
 }
 
 /// The bubble window's strings: its own Localizations when it has them,
-/// else Ares's current ones.
+/// else Odin's current ones.
 AppLocalizations _bubbleL10n(BuildContext context) =>
     Localizations.of<AppLocalizations>(context, AppLocalizations) ?? ngL;

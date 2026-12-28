@@ -15,7 +15,7 @@ import org.json.JSONObject
 import java.io.File
 
 /**
- * Main-process API behind Ares → Settings → Phone use. Called directly by
+ * Main-process API behind Odin → Settings → Phone use. Called directly by
  * [com.hermesagent.hermes_android.PhoneUseHost] in `:app`.
  * Returns only plain Map/List/primitive values for StandardMessageCodec.
  *
@@ -97,7 +97,7 @@ class PhoneUseHostApi(context: Context) {
     /**
      * Runs one phone tool (wire name, e.g. "tap") for an approved `client.tool` request.
      * Blocking; call it off the main thread. The engine re-checks every toggle and the
-     * Ares/password/protected-app rules itself.
+     * Odin/password/protected-app rules itself.
      */
     fun execute(method: String, args: Map<String, Any?>?, timeoutMs: Long): Map<String, Any?> {
         PhoneUseBridge.attach(app)

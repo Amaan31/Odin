@@ -44,15 +44,15 @@ class PhoneUseEngine(
             if (tool in screenTools && !screenAvailable) {
                 throw Refusal(
                     "phone_unavailable",
-                    "Reading and controlling the screen are not included in this version of Ares.",
+                    "Reading and controlling the screen are not included in this version of Odin.",
                 )
             }
             refuseIf(PhonePolicy.decide(tool, s, ownPackage))
             if (tool in screenTools && !device.accessibilityConnected()) {
                 throw Refusal(
                     "accessibility_not_enabled",
-                    "The Ares phone-use accessibility service is not enabled. Ask the user to turn on " +
-                        "Ares Local Test in Android Settings → Accessibility (Ares → Settings → Phone use explains how).",
+                    "The Odin phone-use accessibility service is not enabled. Ask the user to turn on " +
+                        "Odin Local Test in Android Settings → Accessibility (Odin → Settings → Phone use explains how).",
                 )
             }
             execute(tool, s, args, detail) { targetPackage = it }
@@ -267,7 +267,7 @@ class PhoneUseEngine(
                 if (!device.notificationListenerConnected()) {
                     throw Refusal(
                         "notification_access_not_granted",
-                        "Notification access is not granted to Ares. The user can grant it from Ares → Settings → Phone use.",
+                        "Notification access is not granted to Odin. The user can grant it from Odin → Settings → Phone use.",
                     )
                 }
                 passthrough(device.notifications(args.optInt("limit", 20).coerceIn(1, 50)))

@@ -18,7 +18,7 @@ import android.widget.TextView
  * Embedded mini-chat popup rendered inside an Android 11+ Chat Bubble.
  *
  * Displays live messages for the pinned agent and relays new prompts back to
- * the primary Ares Flutter engine via [AgentBubblesPlugin].
+ * the primary Odin Flutter engine via [AgentBubblesPlugin].
  */
 class BubbleChatActivity : Activity() {
     companion object {
@@ -80,7 +80,7 @@ class BubbleChatActivity : Activity() {
             paint.isFakeBoldText = true
         }
         statusView = TextView(this).apply {
-            text = "Ares bubble"
+            text = "Odin bubble"
             setTextColor(Color.parseColor("#9BA3B4"))
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f)
         }
@@ -177,7 +177,7 @@ class BubbleChatActivity : Activity() {
         statusView.text = when {
             state.error != null -> state.error
             state.busy -> "Working…"
-            else -> "Ares bubble"
+            else -> "Odin bubble"
         }
         sendButton.isEnabled = !state.busy
         messagesContainer.removeAllViews()

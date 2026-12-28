@@ -6,7 +6,7 @@ import java.io.FileOutputStream
 import java.io.RandomAccessFile
 
 /**
- * Append-only JSON-lines audit of phone actions, shared across Ares processes:
+ * Append-only JSON-lines audit of phone actions, shared across Odin processes:
  * the `:local_hermes` bridge appends, and the main-process Settings page reads/clears.
  * Cross-process safety uses an OS file lock on a sidecar lock file.
  * Entries never contain typed text, message bodies or clipboard contents —

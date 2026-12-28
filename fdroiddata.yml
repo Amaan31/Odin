@@ -1,14 +1,13 @@
 Categories:
   - Internet
 License: MIT
-AuthorName: Sam Russell
-AuthorWebSite: https://samrusselltech.net
-SourceCode: https://github.com/rusty4444/hermes-android
-IssueTracker: https://github.com/rusty4444/hermes-android/issues
-Changelog: https://github.com/rusty4444/hermes-android/blob/main/CHANGELOG.md
+AuthorName: Amaan31
+SourceCode: https://github.com/Amaan31/Odin
+IssueTracker: https://github.com/Amaan31/Odin/issues
+Changelog: https://github.com/Amaan31/Odin/blob/main/CHANGELOG.md
 
 RepoType: git
-Repo: https://github.com/rusty4444/hermes-android
+Repo: https://github.com/Amaan31/Odin
 
 Builds:
   - versionName: '2.0.1'

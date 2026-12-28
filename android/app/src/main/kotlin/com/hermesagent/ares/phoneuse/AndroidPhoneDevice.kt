@@ -26,7 +26,7 @@ import java.util.concurrent.atomic.AtomicReference
 /**
  * Real [PhoneDevice]: screen operations go through [PhoneAccessibilityService];
  * integrations use intents/content providers gated by runtime permissions the
- * user grants from Ares → Settings → Phone use. No permission is ever requested
+ * user grants from Odin → Settings → Phone use. No permission is ever requested
  * from here (this runs in the background `:local_hermes` process).
  */
 class AndroidPhoneDevice(private val context: Context) : PhoneDevice {
@@ -114,7 +114,7 @@ class AndroidPhoneDevice(private val context: Context) : PhoneDevice {
 
     override fun calendarEvents(fromMs: Long, toMs: Long, limit: Int): DeviceResult {
         if (!granted(Manifest.permission.READ_CALENDAR)) {
-            return DeviceResult.fail("permission_missing", "Calendar permission not granted. Grant it in Ares → Settings → Phone use.")
+            return DeviceResult.fail("permission_missing", "Calendar permission not granted. Grant it in Odin → Settings → Phone use.")
         }
         val uri = CalendarContract.Instances.CONTENT_URI.buildUpon().also {
             ContentUris.appendId(it, fromMs)
@@ -147,7 +147,7 @@ class AndroidPhoneDevice(private val context: Context) : PhoneDevice {
 
     override fun contacts(query: String, limit: Int): DeviceResult {
         if (!granted(Manifest.permission.READ_CONTACTS)) {
-            return DeviceResult.fail("permission_missing", "Contacts permission not granted. Grant it in Ares → Settings → Phone use.")
+            return DeviceResult.fail("permission_missing", "Contacts permission not granted. Grant it in Odin → Settings → Phone use.")
         }
         val byName = LinkedHashMap<String, JSONObject>()
         val phoneUri = Uri.withAppendedPath(ContactsContract.CommonDataKinds.Phone.CONTENT_FILTER_URI, Uri.encode(query))
@@ -182,7 +182,7 @@ class AndroidPhoneDevice(private val context: Context) : PhoneDevice {
         val fine = granted(Manifest.permission.ACCESS_FINE_LOCATION)
         val coarse = granted(Manifest.permission.ACCESS_COARSE_LOCATION)
         if (!fine && !coarse) {
-            return DeviceResult.fail("permission_missing", "Location permission not granted. Grant it in Ares → Settings → Phone use.")
+            return DeviceResult.fail("permission_missing", "Location permission not granted. Grant it in Odin → Settings → Phone use.")
         }
         val lm = context.getSystemService(Context.LOCATION_SERVICE) as LocationManager
         var best: Location? = null
@@ -254,7 +254,7 @@ class AndroidPhoneDevice(private val context: Context) : PhoneDevice {
             DeviceResult.ok(
                 JSONObject().put("text", JSONObject.NULL).put(
                     "note",
-                    "Clipboard is empty or unreadable: Android 10+ only lets the foreground app read it, so open Ares first.",
+                    "Clipboard is empty or unreadable: Android 10+ only lets the foreground app read it, so open Odin first.",
                 ),
             )
         } else {
@@ -265,7 +265,7 @@ class AndroidPhoneDevice(private val context: Context) : PhoneDevice {
     override fun clipboardWrite(text: String): DeviceResult {
         val done = onMain {
             val cm = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-            cm.setPrimaryClip(ClipData.newPlainText("Ares", text))
+            cm.setPrimaryClip(ClipData.newPlainText("Odin", text))
             true
         }
         return if (done == true) DeviceResult.ok(JSONObject().put("length", text.length)) else DeviceResult.fail("clipboard_failed", "Could not write the clipboard.")

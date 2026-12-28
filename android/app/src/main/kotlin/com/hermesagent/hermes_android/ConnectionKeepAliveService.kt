@@ -93,7 +93,7 @@ class ConnectionKeepAliveService : Service() {
         }
         return builder
             .setSmallIcon(R.drawable.ic_stat_mobile_push)
-            .setContentTitle("Ares")
+            .setContentTitle("Odin")
             .setContentText("Staying connected while your agent works")
             .setContentIntent(pendingIntent)
             .setOngoing(true)

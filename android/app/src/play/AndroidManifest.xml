@@ -6,7 +6,7 @@
         android:name="android.permission.REQUEST_INSTALL_PACKAGES"
         tools:node="remove" />
     <application>
-        <!-- Ares is not a permitted Android Auto category on Play. Keep the
+        <!-- Odin is not a permitted Android Auto category on Play. Keep the
              default/GitHub projection declarations out of this phone bundle. -->
         <meta-data android:name="com.google.android.gms.car.application"
             tools:node="remove" />

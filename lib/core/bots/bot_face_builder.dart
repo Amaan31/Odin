@@ -54,7 +54,7 @@ PantheonLook botPantheonLook(
     localPantheon[bot.name] ??
     PantheonLook(god: defaultPantheonGod(bot.name, title: bot.title).id);
 
-/// A picture wins over the god unless it is the copy Ares itself published for
+/// A picture wins over the god unless it is the copy Odin itself published for
 /// other apps (its hash is in the record): then someone uploading a different
 /// picture elsewhere shows up here too.
 bool botShowsPicture(BotRosterProfile bot, Uint8List? picture) {
@@ -84,7 +84,7 @@ String botAgentLine(BotRosterProfile bot, {required String noModelLabel}) {
 }
 
 /// Renders [bot]'s face at [size] with its live [AgentActivityHalo]: uploaded
-/// picture when present (and not Ares's own published medallion copy), else its
+/// picture when present (and not Odin's own published medallion copy), else its
 /// Pantheon medallion.
 Widget buildBotFace(
   BotRosterProfile bot,

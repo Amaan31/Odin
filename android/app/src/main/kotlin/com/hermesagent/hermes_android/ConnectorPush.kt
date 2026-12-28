@@ -24,7 +24,7 @@ import javax.crypto.spec.GCMParameterSpec
 import javax.crypto.spec.SecretKeySpec
 
 /**
- * hermes-mobile-app-connector notifications, delivered by the Ares push relay over
+ * hermes-mobile-app-connector notifications, delivered by the Odin push relay over
  * UnifiedPush. Runs with no Flutter engine: the connector seals each preview with
  * AES-256-GCM (AAD "hermes-preview-v1:<install_id>") and only this process holds the
  * preview key, wrapped by an Android Keystore key. The relay never sees plaintext.
@@ -132,7 +132,7 @@ object ConnectorPush {
         val envelope = wire.optJSONObject("e") ?: return
         val kind = envelope.optString("kind", "delivery")
         if (!kindAllowed(context, kind)) return
-        // Ares on screen already shows replies and requests in-app.
+        // Odin on screen already shows replies and requests in-app.
         if (inForeground()) return
 
         // Opened for routing (session/thread) even when its text must not be shown.
@@ -141,7 +141,7 @@ object ConnectorPush {
         val shown = opened?.takeIf { policy.show }
         val title = shown?.optString("title")?.takeIf { it.isNotBlank() } ?: "Hermes Agent"
         val subtitle = shown?.optString("subtitle")?.takeIf { it.isNotBlank() }
-        val body = shown?.optString("body")?.takeIf { it.isNotBlank() } ?: "New activity. Open Ares to view."
+        val body = shown?.optString("body")?.takeIf { it.isNotBlank() } ?: "New activity. Open Odin to view."
         val meta = opened?.optJSONObject("hermes")
         val thread = opened?.optString("thread_id")?.takeIf { it.isNotBlank() }
             ?: envelope.optString("thread_id").takeIf { it.isNotBlank() }
@@ -198,7 +198,7 @@ object ConnectorPush {
             .getString("flutter.hermes_notification_prefs", null)
 
     private fun kindAllowed(context: Context, kind: String): Boolean {
-        // Same switches as Ares's own notification settings (shared_preferences legacy store).
+        // Same switches as Odin's own notification settings (shared_preferences legacy store).
         val raw = notificationPrefs(context) ?: return true
         val prefs = runCatching { JSONObject(raw) }.getOrNull() ?: return true
         if (!prefs.optBoolean("enabled", true)) return false

@@ -16,9 +16,9 @@ import 'agent_bubbles_platform.dart';
 import 'agent_bubbles_prefs.dart';
 import 'agent_bubbles_protocol.dart';
 
-/// Coordinates Agent Bubbles in the primary Ares process:
+/// Coordinates Agent Bubbles in the primary Odin process:
 /// - Tracks pinned agents and their Pantheon avatars + latest chat snippets
-/// - Shows floating bubbles when Ares is minimised and hides them on restore
+/// - Shows floating bubbles when Odin is minimised and hides them on restore
 /// - Relays messages sent from a bubble popup through the active gateway
 ///   without ever exposing credentials to the bubble window.
 class AgentBubblesController {
@@ -45,7 +45,7 @@ class AgentBubblesController {
   final Map<String, BubbleAgent> _agents = {};
   final Map<String, String> _agentSessions = {};
 
-  /// Optional callback invoked when the user clicks "Open in Ares" from a
+  /// Optional callback invoked when the user clicks "Open in Odin" from a
   /// bubble popup (e.g. brings the main window forward and opens that chat).
   void Function(String agentName)? onRequestOpenAgent;
 
@@ -85,7 +85,7 @@ class AgentBubblesController {
     }
   }
 
-  /// Called when the primary Ares window is minimised/backgrounded or restored.
+  /// Called when the primary Odin window is minimised/backgrounded or restored.
   Future<void> setMinimised(bool minimised) async {
     if (!supportsAgentBubbles) return;
     if (_minimised == minimised) return;

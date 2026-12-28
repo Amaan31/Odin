@@ -32,7 +32,7 @@ data class BubbleAgentState(
 )
 
 /**
- * Android 11+ (API 30+) native Bubbles API bridge for Ares Agent Bubbles.
+ * Android 11+ (API 30+) native Bubbles API bridge for Odin Agent Bubbles.
  *
  * Play Store safe: uses system-managed Notification.BubbleMetadata +
  * ShortcutManagerCompat + an embedded BubbleChatActivity (no draw-over-other-apps permission).
@@ -192,7 +192,7 @@ object AgentBubblesPlugin {
             "Agent bubbles",
             NotificationManager.IMPORTANCE_HIGH,
         ).apply {
-            description = "Floating chat bubbles for pinned Ares agents"
+            description = "Floating chat bubbles for pinned Odin agents"
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
                 setAllowBubbles(true)
             }

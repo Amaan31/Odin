@@ -44,7 +44,7 @@ enum AresLocalRuntimeContract {
       "ok": false,
       "enabled": false,
       "errorCode": "unavailable",
-      "error": "iOS suspends the app in the background; Local Hermes runs while Ares is open.",
+      "error": "iOS suspends the app in the background; Local Hermes runs while Odin is open.",
     ]) { _, new in new }
   }
 

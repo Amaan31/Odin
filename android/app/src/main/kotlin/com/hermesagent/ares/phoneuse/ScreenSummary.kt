@@ -7,7 +7,7 @@ import org.json.JSONObject
  * Turns an accessibility snapshot into a compact, model-friendly JSON summary:
  * current app, visible text, and actionable elements with ids/bounds/centres.
  *
- * Safety: password-node text is never emitted, and nodes belonging to Ares
+ * Safety: password-node text is never emitted, and nodes belonging to Odin
  * itself (e.g. a floating approval prompt) are dropped entirely.
  */
 object ScreenSummary {

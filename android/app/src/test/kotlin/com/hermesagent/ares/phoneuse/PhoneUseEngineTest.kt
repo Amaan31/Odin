@@ -111,12 +111,12 @@ class PhoneUseEngineTest {
         val e = engine(dev)
         for (wire in listOf("screen_read", "screenshot", "tap", "swipe", "scroll")) {
             val r = e.handle(wire, args("element_id" to "e1", "x1" to 1, "y1" to 1, "x2" to 5, "y2" to 5, "direction" to "down"))
-            assertEquals("$wire inside Ares", "self_app_blocked", r.optString("error"))
+            assertEquals("$wire inside Odin", "self_app_blocked", r.optString("error"))
         }
         assertEquals("self_app_blocked", e.handle("navigate", args("action" to "back")).getString("error"))
         assertEquals("self_app_blocked", e.handle("type", args("text" to "yes")).getString("error"))
         assertTrue(dev.calls.toString(), dev.calls.isEmpty())
-        // Leaving Ares (home) is allowed.
+        // Leaving Odin (home) is allowed.
         assertTrue(e.handle("navigate", args("action" to "home")).getBoolean("ok"))
         assertEquals(listOf("global:home"), dev.calls)
     }
@@ -143,13 +143,13 @@ class PhoneUseEngineTest {
     fun openAppRefusesAresAndPermissionControllerButOpensOthers() {
         val dev = FakePhoneDevice().apply {
             apps = mapOf(
-                "Ares" to AppTarget(own, "Ares Local Test"),
+                "Odin" to AppTarget(own, "Odin Local Test"),
                 "Permissions" to AppTarget("com.google.android.permissioncontroller", "Permission controller"),
                 "Clock" to AppTarget("com.google.android.deskclock", "Clock"),
             )
         }
         val e = engine(dev)
-        assertEquals("self_app_blocked", e.handle("open_app", args("app" to "Ares")).getString("error"))
+        assertEquals("self_app_blocked", e.handle("open_app", args("app" to "Odin")).getString("error"))
         assertEquals("protected_app_blocked", e.handle("open_app", args("app" to "Permissions")).getString("error"))
         val ok = e.handle("open_app", args("app" to "Clock"))
         assertTrue(ok.toString(), ok.getBoolean("ok"))

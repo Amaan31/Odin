@@ -1,6 +1,6 @@
 """Authoritative, non-secret active-work projection for the embedded Android runtime.
 
-Ares owns this adapter, not the parent Hermes fork.  It reads the same live
+Odin owns this adapter, not the parent Hermes fork.  It reads the same live
 registries Hermes uses for shutdown drains and adds a small wrapper for the
 standalone dashboard's ``prompt.background`` side-agent body.  Only work whose
 route is known not to be the on-device llama.cpp provider is exported.

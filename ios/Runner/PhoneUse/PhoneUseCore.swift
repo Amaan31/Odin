@@ -224,7 +224,7 @@ enum PhonePolicy {
     if !settings.masterEnabled {
       return .refuse(
         "phone_use_disabled",
-        "Phone use is turned off. The user can enable it in Ares → Settings → Phone use."
+        "Phone use is turned off. The user can enable it in Odin → Settings → Phone use."
       )
     }
     if !tool.isSupportedOnIOS {
@@ -233,7 +233,7 @@ enum PhonePolicy {
     if !settings.enabled.contains(category) {
       return .refuse(
         "category_disabled",
-        "The '\(category.rawValue)' phone-use category is turned off in Ares → Settings → Phone use."
+        "The '\(category.rawValue)' phone-use category is turned off in Odin → Settings → Phone use."
       )
     }
     return .allow
@@ -255,7 +255,7 @@ enum IntArgResult: Equatable {
 
 enum PhoneValidation {
   /// Disallowed schemes for `open_app` (web URLs belong to `open_url`; dangerous
-  /// or Ares's own scheme `hermes` are always blocked).
+  /// or Odin's own scheme `hermes` are always blocked).
   private static let blockedAppSchemes: Set<String> = [
     "http", "https", "file", "javascript", "data", "about", "blob", "hermes",
   ]
@@ -305,7 +305,7 @@ enum PhoneValidation {
   }
 
   /// Bare URL scheme only (e.g. `"maps:"`, `"music:"`, `"shortcuts://"`).
-  /// Rejects plain app names, bundle IDs, web URLs, Ares's own scheme, and
+  /// Rejects plain app names, bundle IDs, web URLs, Odin's own scheme, and
   /// URLs with paths/queries/numbers.
   static func validateAppScheme(_ raw: String) -> (url: URL, scheme: String, normalized: String)? {
     let trimmed = raw.trimmingCharacters(in: .whitespacesAndNewlines)

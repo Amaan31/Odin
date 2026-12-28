@@ -1,7 +1,7 @@
 /// URL normalisation and validation for the in-app Agent Browser.
 ///
 /// Mirrors stock Hermes `tools/open_preview_tool.py::_normalize_target` for
-/// bare hosts/domains, while strictly enforcing that Ares only loads `http:`
+/// bare hosts/domains, while strictly enforcing that Odin only loads `http:`
 /// and `https:` top-level URLs.
 abstract final class AgentBrowserUrl {
   static final _loopbackHost = RegExp(
@@ -51,7 +51,7 @@ abstract final class AgentBrowserUrl {
   static ({Uri? uri, String? error}) validate(String raw) {
     final normalized = normalize(raw);
     if (normalized.isEmpty) {
-      return (uri: null, error: 'Ares can only open web pages: URL is empty.');
+      return (uri: null, error: 'Odin can only open web pages: URL is empty.');
     }
     if (normalized.startsWith('/') ||
         normalized.startsWith('./') ||
@@ -61,7 +61,7 @@ abstract final class AgentBrowserUrl {
       return (
         uri: null,
         error:
-            'Ares can only open web pages (http or https URLs); local file paths are not supported.',
+            'Odin can only open web pages (http or https URLs); local file paths are not supported.',
       );
     }
     final parsed = Uri.tryParse(normalized);
@@ -69,7 +69,7 @@ abstract final class AgentBrowserUrl {
       return (
         uri: null,
         error:
-            'Ares can only open web pages: "$normalized" is not a valid URL.',
+            'Odin can only open web pages: "$normalized" is not a valid URL.',
       );
     }
     final scheme = parsed.scheme.toLowerCase();
@@ -77,14 +77,14 @@ abstract final class AgentBrowserUrl {
       return (
         uri: null,
         error: scheme.isEmpty
-            ? 'Ares can only open web pages (http or https URLs).'
-            : 'Ares can only open web pages; "$scheme:" URLs are blocked.',
+            ? 'Odin can only open web pages (http or https URLs).'
+            : 'Odin can only open web pages; "$scheme:" URLs are blocked.',
       );
     }
     if (parsed.host.trim().isEmpty) {
       return (
         uri: null,
-        error: 'Ares can only open web pages: missing host in URL.',
+        error: 'Odin can only open web pages: missing host in URL.',
       );
     }
     return (uri: parsed, error: null);

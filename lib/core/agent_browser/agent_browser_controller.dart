@@ -161,8 +161,8 @@ class AgentBrowserController extends ChangeNotifier {
   ///   foreground (`appForeground && viewMounted`).
   /// - Narrow/phone layout: the WebView host stays mounted (in an `Offstage`
   ///   layer while the sheet is collapsed to the chip) so Hermes can continue
-  ///   working while the chat itself is on screen and Ares is foreground.
-  ///   Navigating away from the chat or backgrounding Ares sets `viewMounted`
+  ///   working while the chat itself is on screen and Odin is foreground.
+  ///   Navigating away from the chat or backgrounding Odin sets `viewMounted`
   ///   or `appForeground` to false, which immediately refuses actions with
   ///   `app_backgrounded` and stops Annotate polling/capture.
   void setViewMounted(bool mounted) {
@@ -203,7 +203,7 @@ class AgentBrowserController extends ChangeNotifier {
     }
     final check = AgentBrowserUrl.validate(rawUrl);
     if (check.uri == null) {
-      _lastError = check.error ?? 'Ares can only open web pages.';
+      _lastError = check.error ?? 'Odin can only open web pages.';
       _notify();
       return _lastError;
     }
@@ -1045,7 +1045,7 @@ class AgentBrowserController extends ChangeNotifier {
         'success': false,
         'error': 'vault_unsupported',
         'message':
-            'Automatic vault fill is not supported in Ares. Ask the user to take over the page and enter credentials themselves.',
+            'Automatic vault fill is not supported in Odin. Ask the user to take over the page and enter credentials themselves.',
       };
     }
 
@@ -1070,7 +1070,7 @@ class AgentBrowserController extends ChangeNotifier {
         'success': false,
         'error': 'app_backgrounded',
         'message':
-            'Ares is in the background or this chat is not visible on screen. Wait until the user returns to the chat.',
+            'Odin is in the background or this chat is not visible on screen. Wait until the user returns to the chat.',
       };
     }
 
@@ -1231,15 +1231,15 @@ class AgentBrowserController extends ChangeNotifier {
     'success': false,
     'error': 'agent_browser_disabled',
     'message':
-        'The in-app Agent browser is switched off in Ares settings. Ask the user to enable it or open the link themselves.',
+        'The in-app Agent browser is switched off in Odin settings. Ask the user to enable it or open the link themselves.',
   };
 
   static Map<String, Object?> unsupportedError({required bool isLinux}) => {
     'success': false,
     'error': 'agent_browser_unsupported',
     'message': isLinux
-        ? 'The in-app Agent browser is not available on Linux in Ares.'
-        : 'The in-app Agent browser is not available on this device or Ares build.',
+        ? 'The in-app Agent browser is not available on Linux in Odin.'
+        : 'The in-app Agent browser is not available on this device or Odin build.',
   };
 
   // ── Internals ─────────────────────────────────────────────────────────────

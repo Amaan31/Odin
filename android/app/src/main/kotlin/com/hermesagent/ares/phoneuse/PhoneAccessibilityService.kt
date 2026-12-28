@@ -20,8 +20,8 @@ import java.util.concurrent.atomic.AtomicBoolean
 import java.util.concurrent.atomic.AtomicReference
 
 /**
- * Ares phone-use AccessibilityService. The user must enable it explicitly in
- * Android Settings → Accessibility; Ares never enables it for them.
+ * Odin phone-use AccessibilityService. The user must enable it explicitly in
+ * Android Settings → Accessibility; Odin never enables it for them.
  *
  * Declared in the `:local_hermes` process (the one hosting embedded Hermes) so
  * the Python plugin reaches it in-process through [PhoneUseBridge]. It performs

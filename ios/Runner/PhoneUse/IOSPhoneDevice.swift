@@ -212,7 +212,7 @@ final class IOSPhoneDevice: NSObject, PhoneDeviceProtocol {
       guard self.isCalendarGranted() else {
         completion(.fail(
           "permission_missing",
-          "Calendar permission not granted. Grant it in Ares → Settings → Phone use."
+          "Calendar permission not granted. Grant it in Odin → Settings → Phone use."
         ))
         return
       }
@@ -271,13 +271,13 @@ final class IOSPhoneDevice: NSObject, PhoneDeviceProtocol {
         if status != .authorized {
           completion(.fail(
             "permission_missing",
-            "Calendar permission not granted. Grant it in Ares → Settings → Phone use."
+            "Calendar permission not granted. Grant it in Odin → Settings → Phone use."
           ))
           return
         }
       }
       guard let presenter = self.topViewController() else {
-        completion(.fail("no_view_controller", "Ares is not visible to present the Calendar sheet."))
+        completion(.fail("no_view_controller", "Odin is not visible to present the Calendar sheet."))
         return
       }
       if presenter is EKEventEditViewController || presenter is MFMessageComposeViewController {
@@ -334,7 +334,7 @@ final class IOSPhoneDevice: NSObject, PhoneDeviceProtocol {
       guard self.isContactsGranted() else {
         completion(.fail(
           "permission_missing",
-          "Contacts permission not granted. Grant it in Ares → Settings → Phone use."
+          "Contacts permission not granted. Grant it in Odin → Settings → Phone use."
         ))
         return
       }
@@ -424,7 +424,7 @@ final class IOSPhoneDevice: NSObject, PhoneDeviceProtocol {
         return
       }
       guard let presenter = self.topViewController() else {
-        completion(.fail("no_view_controller", "Ares is not visible to present the Messages sheet."))
+        completion(.fail("no_view_controller", "Odin is not visible to present the Messages sheet."))
         return
       }
       if presenter is EKEventEditViewController || presenter is MFMessageComposeViewController {
@@ -482,7 +482,7 @@ final class IOSPhoneDevice: NSObject, PhoneDeviceProtocol {
       guard perm.granted else {
         completion(.fail(
           "permission_missing",
-          "Location permission not granted. Grant it in Ares → Settings → Phone use."
+          "Location permission not granted. Grant it in Odin → Settings → Phone use."
         ))
         return
       }
@@ -822,7 +822,7 @@ private final class OneShotLocationRequester: NSObject, CLLocationManagerDelegat
     if let clErr = error as? CLError, clErr.code == .denied {
       finish(.fail(
         "permission_missing",
-        "Location permission not granted. Grant it in Ares → Settings → Phone use."
+        "Location permission not granted. Grant it in Odin → Settings → Phone use."
       ))
       return
     }

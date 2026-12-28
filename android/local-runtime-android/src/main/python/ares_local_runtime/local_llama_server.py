@@ -387,7 +387,7 @@ class LocalLlamaHttpServer:
                         400,
                         {
                             "error": {
-                                "message": f"Requested model '{requested_model}' is not loaded; select {owner.model_id} in Ares.",
+                                "message": f"Requested model '{requested_model}' is not loaded; select {owner.model_id} in Odin.",
                                 "type": "invalid_request_error",
                                 "code": "model_not_loaded",
                             }

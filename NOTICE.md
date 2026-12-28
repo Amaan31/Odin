@@ -1,3 +1,14 @@
+# Odin attribution
+
+Odin is a fork of [Ares](https://github.com/rusty4444/ares) by Sam Russell
+and contributors, used under the MIT License. The original copyright and
+licence notices are retained in [LICENSE](LICENSE) and below. Odin adds a
+built-in Hermes Agent runtime and a friendlier, agent-first interface; it is
+maintained by Amaan31 and is not an official Ares, Hermes Agent, or Nous
+Research release.
+
+---
+
 # Attribution and status
 
 This repository is a community derivative of

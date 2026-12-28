@@ -18,7 +18,7 @@ enum AgentActivity { idle, working, waiting, error }
 /// * Hermes's `session.active_list`: every live session in the gateway
 ///   process with its status (`working`, `waiting` on an approval or
 ///   question, `starting`, `idle`), keyed by stored session id.
-/// * What Ares sees itself: an agent's chat open here (running, waiting on
+/// * What Odin sees itself: an agent's chat open here (running, waiting on
 ///   you, last turn failed) and Agent Bubbles replies. Hermes keeps no
 ///   "last turn failed" record, so red comes only from failures seen here.
 class AgentActivityBoard extends ChangeNotifier {
@@ -29,7 +29,7 @@ class AgentActivityBoard extends ChangeNotifier {
   /// Stored session id → live status from the gateway.
   Map<String, AgentActivity> _live = const {};
 
-  /// Agent → activity of its chat open in Ares.
+  /// Agent → activity of its chat open in Odin.
   final Map<String, AgentActivity> _chats = {};
   final Map<String, Map<Object, AgentActivity>> _sources = {};
 
@@ -69,7 +69,7 @@ class AgentActivityBoard extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// Agents whose last turn seen in Ares failed.
+  /// Agents whose last turn seen in Odin failed.
   final Set<String> _failed = {};
 
   static String _key(String agent) => agent.trim().toLowerCase();
@@ -101,7 +101,7 @@ class AgentActivityBoard extends ChangeNotifier {
     return out;
   }
 
-  /// The state of [agent]'s chat open in Ares.
+  /// The state of [agent]'s chat open in Odin.
   void reportChat(
     String agent, {
     required bool running,

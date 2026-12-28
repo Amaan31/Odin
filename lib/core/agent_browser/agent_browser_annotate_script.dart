@@ -7,13 +7,13 @@ import 'agent_browser_annotate_models.dart';
 ///
 /// Mirrors Hermes Desktop's guest overlay
 /// (`hermes-agent/apps/desktop/src/lib/preview-annotate/in-page.ts`, MIT
-/// licence; see `NOTICE.md`), adapted for Ares's pull-only WebView boundary:
-/// - No JavaScript channels, no Ares bridge object, no app credentials.
+/// licence; see `NOTICE.md`), adapted for Odin's pull-only WebView boundary:
+/// - No JavaScript channels, no Odin bridge object, no app credentials.
 /// - Closed Shadow DOM overlay (`ares-annotate`) with CSP-safe `setProperty`
 ///   styles so page scripts cannot tamper with pin markers.
 /// - Supports mouse click/drag, touch tap/drag, wheel scrolling, and Escape to
 ///   exit Annotate mode.
-/// - Queues bounded pick events internally; Ares pulls them via `drain()` only
+/// - Queues bounded pick events internally; Odin pulls them via `drain()` only
 ///   while Annotate mode is active.
 abstract final class AgentBrowserAnnotateScript {
   /// Builds the install expression stamped with a Dart-owned [sessionId].

@@ -3,7 +3,7 @@ package com.hermesagent.ares.phoneuse
 import java.io.File
 
 /**
- * File-backed settings shared between Ares processes. The main process (Flutter
+ * File-backed settings shared between Odin processes. The main process (Flutter
  * Settings page) writes; the `:local_hermes` bridge re-reads on every call, so a
  * toggle takes effect immediately with no IPC. Writes are atomic (temp+rename).
  * SharedPreferences is deliberately avoided because it is not multi-process safe.

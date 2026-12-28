@@ -90,7 +90,7 @@ List<MentionBot> matchMentionBots(List<MentionBot> bots, String query) {
 }
 
 /// Whether Agents shows [picture] for [profile] rather than its god: a
-/// picture wins unless it is the copy Ares itself published (its hash is
+/// picture wins unless it is the copy Odin itself published (its hash is
 /// on the profile).
 bool mentionShowsPicture(BotRosterProfile profile, Uint8List? picture) {
   if (picture == null) return false;

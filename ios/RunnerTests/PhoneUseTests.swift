@@ -147,7 +147,7 @@ final class PhoneUseTests: XCTestCase {
     XCTAssertEqual(PhoneValidation.validateAppScheme("X-Apple-ReminderKit:")?.scheme, "x-apple-reminderkit")
     XCTAssertEqual(PhoneValidation.validateAppScheme("shortcuts:")?.scheme, "shortcuts")
 
-    // Reject non-schemes, payloads, web schemes, and Ares's own scheme.
+    // Reject non-schemes, payloads, web schemes, and Odin's own scheme.
     XCTAssertNil(PhoneValidation.validateAppScheme("Maps"))
     XCTAssertNil(PhoneValidation.validateAppScheme("com.apple.Maps"))
     XCTAssertNil(PhoneValidation.validateAppScheme("http://"))

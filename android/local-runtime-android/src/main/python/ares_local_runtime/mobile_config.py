@@ -1,7 +1,7 @@
 """Persistent, merge-only Hermes ``config.yaml`` management for the embedded Android runtime.
 
 The mobile V1 profile rewrote ``config.yaml`` on every start (text-only, zero tools, local only).
-The full runtime instead creates the file once and afterwards only refreshes the keys Ares owns:
+The full runtime instead creates the file once and afterwards only refreshes the keys Odin owns:
 
 * ``providers.ares-local`` — the on-device llama.cpp server (loopback URL/port and per-start bearer
   change every start, so this entry is replaced wholesale);
@@ -49,7 +49,7 @@ def _is_loopback_url(url: Any) -> bool:
 def is_legacy_v1_profile(cfg: MutableMapping[str, Any], model_id: str) -> bool:
     """True only for the exact shape the V1 runtime rewrote on every start.
 
-    That file was wholly Ares-owned (custom provider at a loopback port that no longer exists,
+    That file was wholly Odin-owned (custom provider at a loopback port that no longer exists,
     ``platform_toolsets.cli: []``). A user's own custom loopback endpoint or tool choice is not it.
     """
     model = cfg.get("model")
@@ -82,7 +82,7 @@ def _merge_local_model_gate(cfg: MutableMapping[str, Any], *, model_id: str, con
     Qwen4 carries ``supports_tools: true`` with its 64K tool-capable window. Cloud
     models retain the profile's normal tool surface in either case.
     ``model.context_length`` describes the *default* model only, so it is pinned
-    while the default is the on-device model, and a stale value Ares wrote earlier
+    while the default is the on-device model, and a stale value Odin wrote earlier
     (equal to the previous managed window) is removed once the user picks a cloud default.
     """
     overrides = _ensure_map(cfg, "model_overrides", map_factory)
@@ -143,7 +143,7 @@ def merge_managed_config(cfg: MutableMapping[str, Any] | None, *, local_base_url
     if (not created and isinstance(raw_existing_model, MutableMapping)
             and str(raw_existing_model.get("provider") or "") == MANAGED_PROVIDER_KEY):
         # The single managed local provider exposes whichever allow-listed model
-        # the user selected in Ares. Cloud defaults remain untouched.
+        # the user selected in Odin. Cloud defaults remain untouched.
         raw_existing_model["default"] = model_id
     if local_model_available and not created and is_legacy_v1_profile(cfg, model_id):
         model = map_factory()

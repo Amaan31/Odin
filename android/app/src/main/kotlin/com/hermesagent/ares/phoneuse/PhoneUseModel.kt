@@ -5,7 +5,7 @@ import org.json.JSONObject
 
 /**
  * Phone-use capability categories. Each is individually toggled by the user in
- * Ares Settings → Phone use; all are OFF by default, behind a master toggle
+ * Odin Settings → Phone use; all are OFF by default, behind a master toggle
  * that is also OFF by default.
  */
 enum class PhoneCategory(val key: String) {

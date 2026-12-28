@@ -1,11 +1,11 @@
-"""ares_phone — Hermes plugin providing the client-executed ``phone`` toolset for the Ares Android app.
+"""ares_phone — Hermes plugin providing the client-executed ``phone`` toolset for the Odin Android app.
 
 Install (any Hermes: on-device runtime or remote server): copy this directory to
 ``~/.hermes/plugins/ares_phone`` and add ``ares_phone`` to ``plugins.enabled`` (docs/phone-use-remote-setup.md).
 Requires a Hermes with the ``agent.client_tools`` seam (docs/patches/hermes-client-toolsets.patch); on an
 older Hermes the tools stay hidden (check_fn False) instead of failing.
 
-The toolset is session-scoped by core: only a session whose connected Ares client sent
+The toolset is session-scoped by core: only a session whose connected Odin client sent
 ``client.capabilities {client_toolsets: ["phone"]}`` gets it; TUI, Desktop and messaging sessions never do.
 """
 from __future__ import annotations

@@ -1,10 +1,10 @@
 import 'dart:convert';
 
-/// Self-contained, ES5-compatible injected script for the Ares Agent Browser.
+/// Self-contained, ES5-compatible injected script for the Odin Agent Browser.
 ///
 /// Design invariants:
 /// - No network access, no `eval` / `Function` of server-supplied code.
-/// - Exposes NO Ares bridge object, credentials, gateway handles, or cookies;
+/// - Exposes NO Odin bridge object, credentials, gateway handles, or cookies;
 ///   only keeps the per-document element ref book in a non-enumerable property
 ///   on `document` (automatically retired on navigation).
 /// - Closed Shadow DOM overlay for visual pointer flashes and persistent

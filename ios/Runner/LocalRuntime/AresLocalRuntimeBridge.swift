@@ -572,7 +572,7 @@ final class AresLocalRuntimeBridge {
     let foreground = snapshot.appForeground
     stateLock.unlock()
     guard foreground else {
-      completion(["ok": false, "errorCode": "foreground_required", "error": "Keep Ares open to load the local model."])
+      completion(["ok": false, "errorCode": "foreground_required", "error": "Keep Odin open to load the local model."])
       return
     }
     if !isRunning {

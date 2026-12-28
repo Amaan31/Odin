@@ -19,12 +19,12 @@ data class TargetContext(val targetPackage: String? = null, val targetIsPassword
  * bridge for every call, independently of the Hermes approval gate, so a
  * model or plugin bug in Python can never bypass it.
  *
- * Order: master toggle → category toggle → Ares self-protection → protected
+ * Order: master toggle → category toggle → Odin self-protection → protected
  * system apps (permission controller / package installer, so the agent cannot
  * grant itself permissions) → password fields.
  */
 object PhonePolicy {
-    /** Every Ares build (store, F-Droid, localdebug) and its private processes. */
+    /** Every Odin build (store, F-Droid, localdebug) and its private processes. */
     private const val ARES_PREFIX = "com.hermesagent."
 
     val PROTECTED_PACKAGES: Set<String> = setOf(
@@ -61,20 +61,20 @@ object PhonePolicy {
         if (!settings.masterEnabled) {
             return PolicyDecision.refuse(
                 "phone_use_disabled",
-                "Phone use is turned off. The user can enable it in Ares → Settings → Phone use.",
+                "Phone use is turned off. The user can enable it in Odin → Settings → Phone use.",
             )
         }
         if (category !in settings.enabled) {
             return PolicyDecision.refuse(
                 "category_disabled",
-                "The '${category.key}' phone-use category is turned off in Ares → Settings → Phone use.",
+                "The '${category.key}' phone-use category is turned off in Odin → Settings → Phone use.",
             )
         }
         if (tool in TARGETED_TOOLS) {
             if (isSelfPackage(target.targetPackage, ownPackage)) {
                 return PolicyDecision.refuse(
                     "self_app_blocked",
-                    "Phone use never reads or acts inside Ares itself (including its approval prompts). " +
+                    "Phone use never reads or acts inside Odin itself (including its approval prompts). " +
                         "Open another app first.",
                 )
             }

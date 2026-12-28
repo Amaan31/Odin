@@ -15,7 +15,7 @@ typedef GatewayRpc =
 /// `confirm_truncate` states that this submit really is a rewind, edit or
 /// regenerate; the cut is the user [ordinal] and/or the durable [rowId].
 /// Only an ordinal-0 cut (an empty transcript) adds `confirm_empty_truncate`.
-/// The builder for a truncating action that is not a retry; Ares's only
+/// The builder for a truncating action that is not a retry; Odin's only
 /// truncating action today is retry/regenerate ([regenerateSubmitParams]).
 Map<String, Object> truncateSubmitParams({int? ordinal, int? rowId}) {
   final hasOrdinal = ordinal != null && ordinal >= 0;

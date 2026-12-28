@@ -594,7 +594,7 @@ def start_local_hermes(
             local_base_url = f"http://127.0.0.1:{llama_port}/v1" if llama_srv is not None else ""
             os.environ["HERMES_DASHBOARD_SESSION_TOKEN"] = hermes_token
 
-            # Create on first run, then merge only Ares-managed keys; the user's model/provider,
+            # Create on first run, then merge only Odin-managed keys; the user's model/provider,
             # toolsets and other providers persist. Fresh installs default to the local model.
             # Plugins shipped inside the runtime archive (ares_plugins/, e.g. ares_phone) are
             # installed under $HERMES_HOME/plugins and enabled through plugins.enabled.
@@ -619,7 +619,7 @@ def start_local_hermes(
             import uvicorn
             import hermes_cli.web_server as web_server
 
-            # Ares-owned instrumentation of the standalone /bg worker body.
+            # Odin-owned instrumentation of the standalone /bg worker body.
             # It reads the route already captured on the parent session and
             # settles in finally; the parent-owned Hermes fork is not modified.
             clear_side_agent_work()
@@ -769,7 +769,7 @@ def start_local_hermes(
 
 
 def _stop_locked() -> dict[str, Any]:
-    # A runtime incarnation must not leave its Ares-owned side-agent ledger
+    # A runtime incarnation must not leave its Odin-owned side-agent ledger
     # behind for the next token/port incarnation, even after an unclean stop.
     clear_side_agent_work()
     server = _RUNTIME_STATE.get("server")

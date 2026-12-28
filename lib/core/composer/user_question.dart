@@ -7,7 +7,7 @@
 /// A sentence that tags another agent with `@` is for that agent, so it
 /// does not count. "I made the decision for you" and "no action needed
 /// from you" do not count. Code spans are ignored, and so are the legacy
-/// mention annotations Ares used to append to saved prompts.
+/// mention annotations Odin used to append to saved prompts.
 library;
 
 import 'agent_mentions.dart';

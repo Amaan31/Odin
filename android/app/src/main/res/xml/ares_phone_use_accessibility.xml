@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Ares phone use. No event types are subscribed for recording: the service only
+<!-- Odin phone use. No event types are subscribed for recording: the service only
      answers explicit, policy-checked requests from the Hermes `phone` toolset
      (on-device or remote). canTakeScreenshot is used only by phone_screenshot (API 30+). -->
 <accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"

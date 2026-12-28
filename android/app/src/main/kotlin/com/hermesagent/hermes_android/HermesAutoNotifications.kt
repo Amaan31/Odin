@@ -43,7 +43,7 @@ internal object HermesAutoNotifications {
     fun ensureChannel(c: Context, label: String?): Boolean {
         if (!carEnabled(c)) return false
         if (Build.VERSION.SDK_INT >= 26) manager(c).createNotificationChannel(NotificationChannel(
-            CHANNEL, label?.takeIf { it.isNotBlank() } ?: "Ares conversations", NotificationManager.IMPORTANCE_DEFAULT))
+            CHANNEL, label?.takeIf { it.isNotBlank() } ?: "Odin conversations", NotificationManager.IMPORTANCE_DEFAULT))
         return true
     }
     private fun records(state: JSONObject) = state.optJSONObject(RECORDS) ?: JSONObject().also { state.put(RECORDS, it) }
@@ -109,7 +109,7 @@ internal object HermesAutoNotifications {
         ensureChannel(c, args["channelLabel"] as? String)
         val style = NotificationCompat.MessagingStyle(Person.Builder().setName(userLabel).build())
             .setConversationTitle(title).setGroupConversation(false)
-            .addMessage(body, System.currentTimeMillis(), Person.Builder().setName("Ares").setKey("assistant").build())
+            .addMessage(body, System.currentTimeMillis(), Person.Builder().setName("Odin").setKey("assistant").build())
         val replyAction = NotificationCompat.Action.Builder(android.R.drawable.ic_btn_speak_now, replyLabel, reply)
             .addRemoteInput(remote).setAllowGeneratedReplies(true).setShowsUserInterface(false)
             .setSemanticAction(NotificationCompat.Action.SEMANTIC_ACTION_REPLY).build()
@@ -121,7 +121,7 @@ internal object HermesAutoNotifications {
             .setAutoCancel(true).addAction(replyAction).addAction(readAction)
         // Play keeps ordinary phone conversations/actions, never car extensions.
         if (!BuildConfig.PLAY_BUILD) {
-            val car = NotificationCompat.CarExtender.UnreadConversation.Builder("Ares").addMessage(body)
+            val car = NotificationCompat.CarExtender.UnreadConversation.Builder("Odin").addMessage(body)
                 .setReadPendingIntent(read).setReplyAction(reply, remote).setLatestTimestamp(System.currentTimeMillis()).build()
             notification.extend(NotificationCompat.CarExtender().setUnreadConversation(car))
         }

@@ -1,10 +1,10 @@
 """Tool specs, JSON schemas and handlers for the Hermes ``phone`` toolset (plugin ``ares_phone``).
 
-Every tool is CLIENT-EXECUTED: the handler sends one ``client.tool`` request to the Ares app attached
-to the calling session (core seam ``agent.client_tools``) and returns its JSON answer. Ares then checks
+Every tool is CLIENT-EXECUTED: the handler sends one ``client.tool`` request to the Odin app attached
+to the calling session (core seam ``agent.client_tools``) and returns its JSON answer. Odin then checks
 its in-app toggles, asks the user to approve state-changing actions (unless they allowed that category
-without asking), and runs the action through its Android AccessibilityService / intents. Ares's Kotlin
-policy is authoritative for safety (password fields, Ares itself, draft-only SMS/calls). The same plugin
+without asking), and runs the action through its Android AccessibilityService / intents. Odin's Kotlin
+policy is authoritative for safety (password fields, Odin itself, draft-only SMS/calls). The same plugin
 serves the on-device runtime and any remote Hermes server.
 """
 from __future__ import annotations
@@ -103,14 +103,14 @@ _INT = {"type": "integer"}
 
 TOOL_SPECS: tuple[ToolSpec, ...] = (
     ToolSpec("phone_status", "status", None, False,
-             "Report phone-use state on this Android phone: master switch, enabled categories, whether the Ares "
+             "Report phone-use state on this Android phone: master switch, enabled categories, whether the Odin "
              "accessibility service and notification access are on, Android version and the foreground app.",
              timeout_ms=3000),
     ToolSpec("phone_screen_read", "screen_read", "screen_read", False,
              "Read the phone's current screen through accessibility: foreground app package, visible text and "
              "actionable elements with ids (e.g. 'e12'), bounds and centre coordinates. Call it before phone_tap or "
              "phone_type and again after the screen changes; ids are only valid for the latest read. Password "
-             "fields are hidden and Ares itself cannot be read.",
+             "fields are hidden and Odin itself cannot be read.",
              {"max_elements": {"type": "integer", "description": "Cap on listed elements (10-300, default 120)."}},
              timeout_ms=8000),
     ToolSpec("phone_screenshot", "screenshot", "screen_read", False,
@@ -120,8 +120,8 @@ TOOL_SPECS: tuple[ToolSpec, ...] = (
              timeout_ms=10000),
     ToolSpec("phone_tap", "tap", "screen_control", True,
              "Tap (or long-press) an element by element_id from the latest phone_screen_read, or at screen "
-             "coordinates x,y. The user approves it in Ares unless they allowed screen control without asking. "
-             "Refused on password fields and on Ares's own windows.",
+             "coordinates x,y. The user approves it in Odin unless they allowed screen control without asking. "
+             "Refused on password fields and on Odin's own windows.",
              {"element_id": _ELEMENT, "x": _INT, "y": _INT,
               "long_press": {"type": "boolean", "description": "Long-press instead of tap."}},
              timeout_ms=6000),
@@ -151,7 +151,7 @@ TOOL_SPECS: tuple[ToolSpec, ...] = (
              {"url": {"type": "string", "description": "http:// or https:// URL."}}, ("url",), timeout_ms=5000),
     ToolSpec("phone_calendar_read", "calendar_read", "calendar", False,
              "List the phone's calendar events from now for the next days_ahead days (default 7). Needs the "
-             "Calendar permission granted in Ares settings.",
+             "Calendar permission granted in Odin settings.",
              {"days_ahead": {"type": "integer", "description": "1-366, default 7."},
               "limit": {"type": "integer", "description": "Max events (1-100, default 25)."}},
              timeout_ms=8000),
@@ -164,7 +164,7 @@ TOOL_SPECS: tuple[ToolSpec, ...] = (
              ("title", "start"), timeout_ms=6000, prepare=_prepare_calendar_create),
     ToolSpec("phone_contacts_search", "contacts_search", "contacts", False,
              "Search the phone's contacts by name, number or email; returns names with phone numbers and emails. "
-             "Needs the Contacts permission granted in Ares settings.",
+             "Needs the Contacts permission granted in Odin settings.",
              {"query": {"type": "string"}, "limit": {"type": "integer", "description": "1-25, default 10."}},
              ("query",), timeout_ms=8000),
     ToolSpec("phone_sms_draft", "sms_draft", "messaging", True,
@@ -188,10 +188,10 @@ TOOL_SPECS: tuple[ToolSpec, ...] = (
              timeout_ms=5000),
     ToolSpec("phone_notifications_read", "notifications_read", "notifications", False,
              "Read current notifications from other apps (app, title, text). Requires notification access "
-             "granted to Ares.",
+             "granted to Odin.",
              {"limit": {"type": "integer", "description": "1-50, default 20."}}, timeout_ms=5000),
     ToolSpec("phone_clipboard_read", "clipboard_read", "clipboard", False,
-             "Read the phone clipboard text. Android only allows this while Ares is in the foreground.",
+             "Read the phone clipboard text. Android only allows this while Odin is in the foreground.",
              timeout_ms=4000),
     ToolSpec("phone_clipboard_write", "clipboard_write", "clipboard", True,
              "Put text on the phone clipboard.",
@@ -248,10 +248,10 @@ def make_handler(spec: ToolSpec):
         except Exception as exc:  # ClientToolUnavailable, or anything else: never raise into the agent loop
             name = type(exc).__name__
             if name == "ClientToolUnavailable":
-                return _err("phone_unavailable", f"The Ares phone app did not run this: {exc}")
+                return _err("phone_unavailable", f"The Odin phone app did not run this: {exc}")
             return _err("phone_bridge_error", name)
         if not isinstance(result, dict):
-            return _err("phone_bad_answer", "The Ares app returned an unexpected answer.")
+            return _err("phone_bad_answer", "The Odin app returned an unexpected answer.")
         if spec.name == "phone_screenshot" and result.get("ok") and result.get("image_base64"):
             return _screenshot_envelope(result)
         return json.dumps(result, ensure_ascii=False)

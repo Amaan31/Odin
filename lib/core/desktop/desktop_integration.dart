@@ -171,7 +171,7 @@ class DesktopIntegration {
   TrayLabels _trayLabels() {
     final l = strings();
     return TrayLabels(
-      tooltip: 'Ares',
+      tooltip: 'Odin',
       open: panel.isOn ? l.desktop_panel_open_window : l.desktop_tray_open,
       newChat: l.desktop_tray_new_chat,
       quickEntry: l.desktop_tray_quick_entry,

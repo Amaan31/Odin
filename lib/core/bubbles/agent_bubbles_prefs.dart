@@ -8,7 +8,7 @@ const int maxPinnedAgentBubbles = 8;
 @visibleForTesting
 bool? debugSupportsAgentBubblesOverride;
 
-/// Whether this platform supports floating agent bubbles when Ares is
+/// Whether this platform supports floating agent bubbles when Odin is
 /// minimised.
 ///
 /// Supported on Android (native Bubbles API), macOS, Windows and Linux
@@ -28,7 +28,7 @@ bool get supportsAgentBubbles {
 }
 
 /// Persistent preferences for Agent Bubbles: master toggle and which agents
-/// the user has pinned to appear as bubbles when Ares is minimised.
+/// the user has pinned to appear as bubbles when Odin is minimised.
 class AgentBubblesPrefs extends ChangeNotifier {
   AgentBubblesPrefs([this._prefs]);
 

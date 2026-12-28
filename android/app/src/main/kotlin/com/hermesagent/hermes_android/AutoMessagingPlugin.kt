@@ -40,7 +40,7 @@ internal class AutoMessagingPlugin : FlutterPlugin {
                         "finish" -> { HermesAutoNotifications.finish(c, args["token"] as String); null }
                         else -> { result.notImplemented(); return@setMethodCallHandler }
                     })
-                } catch (_: Exception) { result.error("auto_unavailable", "Conversation action unavailable. Open Ares to review; do not resend an uncertain reply.", null) }
+                } catch (_: Exception) { result.error("auto_unavailable", "Conversation action unavailable. Open Odin to review; do not resend an uncertain reply.", null) }
             }
         }
         // Projection changes reach this engine's Dart owner (#252).
