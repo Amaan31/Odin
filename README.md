@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/odin-icon.svg" alt="Odin logo" width="180">
+  <img src="assets/odin-logo.svg" alt="Odin logo" width="320">
 </p>
 
 # Odin
