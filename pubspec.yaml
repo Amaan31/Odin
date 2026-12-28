@@ -157,7 +157,7 @@ flutter:
 #   --publisher <Package/Identity/Publisher> --publisher-display-name <name>
 # See the Windows section of README.md.
 msix_config:
-  display_name: Ares
+  display_name: Odin
   publisher_display_name: Sam Russell
   identity_name: com.hermesagent.ares
   publisher: CN=Sam Russell
@@ -172,4 +172,4 @@ msix_config:
   sign_msix: false
   install_certificate: false
   output_path: build/windows/msix
-  output_name: Ares-windows-x64
+  output_name: Odin-windows-x64
