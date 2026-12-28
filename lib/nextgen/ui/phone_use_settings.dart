@@ -18,13 +18,13 @@ class _DisclosureCopy {
   final String dataAccessed;
 }
 
-/// Ares → Settings → Phone use.
+/// Odin → Settings → Phone use.
 ///
 /// Explains what phone use does, holds the master and per-category switches
 /// (all off by default), shows a prominent in-app disclosure before any
 /// sensitive Android access or runtime permission request, links the
 /// remote-server setup guide, and shows the action log. Toggles take effect for
-/// new chats (Ares declares phone support when it connects).
+/// new chats (Odin declares phone support when it connects).
 class PhoneUseSettingsPage extends StatefulWidget {
   const PhoneUseSettingsPage({super.key, this.platform});
 

@@ -39,7 +39,7 @@ String buildDiscoverVideoHtml(String videoUrl) {
       '</body></html>';
 }
 
-/// Streams a single HTTPS demo video inside Ares via platform WebView.
+/// Streams a single HTTPS demo video inside Odin via platform WebView.
 class DiscoverVideoPlayer extends StatelessWidget {
   const DiscoverVideoPlayer({
     super.key,

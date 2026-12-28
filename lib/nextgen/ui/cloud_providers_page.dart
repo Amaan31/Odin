@@ -3,7 +3,7 @@
 // model and named routes. Everything is read from and written to the
 // authenticated dashboard the [DashboardClient] points at — for the device
 // account that is the private loopback Hermes. Secrets the user types exist
-// only in a disposed-on-close text field and the single request body; Ares
+// only in a disposed-on-close text field and the single request body; Odin
 // never logs, caches or persists them.
 import 'dart:async';
 import 'dart:convert';

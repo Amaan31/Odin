@@ -1,7 +1,7 @@
 [Desktop Entry]
 Type=Application
-Name=Ares
-Comment=Client for Hermes Agent
+Name=Odin
+Comment=Hermes Agent app that lives on your device
 Exec=ares %u
 Icon=com.hermesagent.ares
 Terminal=false

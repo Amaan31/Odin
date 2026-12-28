@@ -540,7 +540,7 @@ void ShowXEmbedTray(AresDesktopOs* self) {
                      G_CALLBACK(TrayEmbeddedCb), self);
   }
   gtk_status_icon_set_tooltip_text(self->tray, self->tray_tooltip.c_str());
-  gtk_status_icon_set_title(self->tray, "Ares");
+  gtk_status_icon_set_title(self->tray, "Odin");
   BuildXEmbedMenu(self);
   gtk_status_icon_set_visible(self->tray, TRUE);
 }
@@ -600,7 +600,7 @@ void ShowSniTray(AresDesktopOs* self) {
     };
     callbacks.shown_changed = [self](bool) { SniShownChanged(self); };
     self->sni = new ares::tray::StatusNotifier(
-        self->session_bus, APPLICATION_ID, "Ares", TrayPixmaps(),
+        self->session_bus, APPLICATION_ID, "Odin", TrayPixmaps(),
         std::move(callbacks));
   }
   self->sni->SetTooltip(self->tray_tooltip);
@@ -627,7 +627,7 @@ void ApplyTray(AresDesktopOs* self, FlMethodCall* call) {
   self->close_to_tray = BoolArg(args, "closeToTray");
   self->tray_tooltip =
       ares::desktop::CleanLabel(StringArg(args, "tooltip"), 127);
-  if (self->tray_tooltip.empty()) self->tray_tooltip = "Ares";
+  if (self->tray_tooltip.empty()) self->tray_tooltip = "Odin";
   self->tray_entries = ParseTrayMenu(args);
   ShowSniTray(self);
   ShowXEmbedTray(self);
@@ -1181,7 +1181,7 @@ void TakeScreenSaverInhibit(AresDesktopOs* self) {
   g_dbus_connection_call(
       self->session_bus, "org.freedesktop.ScreenSaver",
       "/org/freedesktop/ScreenSaver", "org.freedesktop.ScreenSaver", "Inhibit",
-      g_variant_new("(ss)", "Ares", "Ares is working on a reply"),
+      g_variant_new("(ss)", "Odin", "Odin is working on a reply"),
       G_VARIANT_TYPE("(u)"), G_DBUS_CALL_FLAGS_NONE, 5000, self->cancellable,
       ScreenSaverInhibitCb, NewInhibitCall(self));
 }
@@ -1221,7 +1221,7 @@ void TakeInhibit(AresDesktopOs* self) {
   GVariantBuilder options;
   g_variant_builder_init(&options, G_VARIANT_TYPE_VARDICT);
   g_variant_builder_add(&options, "{sv}", "reason",
-                        g_variant_new_string("Ares is working on a reply"));
+                        g_variant_new_string("Odin is working on a reply"));
   g_dbus_connection_call(
       self->session_bus, "org.freedesktop.portal.Desktop",
       "/org/freedesktop/portal/desktop", "org.freedesktop.portal.Inhibit",
@@ -1346,7 +1346,7 @@ void CaptureResponseCb(GDBusConnection*, const gchar*, const gchar* path,
     FailCapture(self, "failed");
     return;
   }
-  // Copy into Ares' private folder; the portal's file stays where the
+  // Copy into Odin' private folder; the portal's file stays where the
   // desktop saved it.
   g_autofree gchar* name = g_strdup_printf(
       "screenshot-%" G_GINT64_FORMAT ".png", g_get_real_time() / 1000);

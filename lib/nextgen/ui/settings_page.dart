@@ -1635,7 +1635,7 @@ class NgNotificationSettings extends StatelessWidget {
                 ],
               ),
             ),
-            // Server push via Nous's connector plugin and the Ares relay. Not
+            // Server push via Nous's connector plugin and the Odin relay. Not
             // for the on-device loopback: there is no second device to push to.
             if (!scope.connection.isLocalDevice) ...[
               NgSectionLabel(
@@ -1678,7 +1678,7 @@ class NgNotificationSettings extends StatelessWidget {
   }
 }
 
-/// What Ares tried to post lately and what came of it, so a notification
+/// What Odin tried to post lately and what came of it, so a notification
 /// that never showed can be explained on the device. Earlier runs' entries
 /// keep only kind, id, outcome and error class.
 class NgRecentNotificationsSheet extends StatelessWidget {

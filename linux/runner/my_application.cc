@@ -126,11 +126,11 @@ static void my_application_activate(GApplication* application) {
   if (use_header_bar) {
     GtkHeaderBar* header_bar = GTK_HEADER_BAR(gtk_header_bar_new());
     gtk_widget_show(GTK_WIDGET(header_bar));
-    gtk_header_bar_set_title(header_bar, "Ares");
+    gtk_header_bar_set_title(header_bar, "Odin");
     gtk_header_bar_set_show_close_button(header_bar, TRUE);
     gtk_window_set_titlebar(window, GTK_WIDGET(header_bar));
   } else {
-    gtk_window_set_title(window, "Ares");
+    gtk_window_set_title(window, "Odin");
   }
 
   gtk_window_set_default_size(window, 1280, 720);
@@ -148,7 +148,7 @@ static void my_application_activate(GApplication* application) {
         gtk_window_set_default_size(window, 640, 220);
         gtk_window_set_position(window, GTK_WIN_POS_CENTER);
         gtk_window_set_skip_taskbar_hint(window, TRUE);
-        gtk_window_set_title(window, "Ares \u2014 Quick entry");
+        gtk_window_set_title(window, "Odin \u2014 Quick entry");
         break;
       }
       if (g_strcmp0(*arg, "--ares-agent-bubbles-v1") == 0) {
@@ -157,7 +157,7 @@ static void my_application_activate(GApplication* application) {
         gtk_window_stick(window);
         gtk_window_set_default_size(window, 420, 500);
         gtk_window_set_skip_taskbar_hint(window, TRUE);
-        gtk_window_set_title(window, "Ares \u2014 Agent bubbles");
+        gtk_window_set_title(window, "Odin \u2014 Agent bubbles");
         break;
       }
     }

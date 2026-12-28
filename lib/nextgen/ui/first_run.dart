@@ -4,7 +4,7 @@
 //
 // Modelled on the official Hermes Mobile flow (one decision per screen, sign
 // in before settings, narrated waits, plain-language first agent), with what
-// Ares adds: Hermes on this phone, and installing Hermes on a computer from
+// Odin adds: Hermes on this phone, and installing Hermes on a computer from
 // the phone. Every connection still goes through NgConnectScreen /
 // NgLocalRuntimeScreen, so sign-in and saving are unchanged.
 import 'dart:async';
@@ -39,7 +39,7 @@ import 'provider_logos.dart';
 import 'widgets.dart';
 
 /// Set once first-run setup has finished or been bypassed. While it is unset
-/// and nothing is saved, Ares opens on [NgFirstRunFlow].
+/// and nothing is saved, Odin opens on [NgFirstRunFlow].
 const ngFirstRunDoneKey = 'ng_first_run_done';
 
 const hermesInstallCommandPosix =
@@ -419,7 +419,7 @@ class _NgWherePage extends StatelessWidget {
   }
 }
 
-/// [fresh] is false for a Hermes that was already installed: Ares then
+/// [fresh] is false for a Hermes that was already installed: Odin then
 /// skips the setup steps that would change it.
 typedef NgInstallFound =
     void Function(
@@ -431,7 +431,7 @@ typedef NgInstallFound =
 
 enum _InstallTab { ssh, command, qr }
 
-/// Install Hermes on a computer: over SSH from Ares, by command, or by QR.
+/// Install Hermes on a computer: over SSH from Odin, by command, or by QR.
 class NgInstallHermesPage extends StatefulWidget {
   const NgInstallHermesPage({
     super.key,
@@ -1213,7 +1213,7 @@ class _NgFirstRunAfterConnectState extends State<NgFirstRunAfterConnect> {
     super.dispose();
   }
 
-  /// Ares only runs provider sign-in over HTTPS or on this device.
+  /// Odin only runs provider sign-in over HTTPS or on this device.
   bool get _signInOnComputer => _client.providerOAuthUnavailableReason != null;
 
   String get _profile {

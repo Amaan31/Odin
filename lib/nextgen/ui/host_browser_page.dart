@@ -24,7 +24,7 @@ const hostBrowserGuideUrl =
     'https://github.com/rusty4444/ares/blob/$aresHostBrowserPluginRef/docs/host-browser-view.md';
 
 /// Where the server downloads the plugin from: this repository, the plugin's
-/// folder, at the one commit this build of Ares was tested with. A moving
+/// folder, at the one commit this build of Odin was tested with. A moving
 /// branch is never installed.
 const hostBrowserPluginSource =
     'rusty4444/ares#hermes_plugins/ares_browser_view';

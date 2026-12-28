@@ -1,4 +1,4 @@
-// Desktop Local Hermes view: manages the Ares-owned official Hermes install
+// Desktop Local Hermes view: manages the Odin-owned official Hermes install
 // and drives Hermes's own local-models REST API (hardware, catalog, downloads,
 // server start/stop, Hugging Face GGUF browser, and local GGUF import).
 import 'dart:async';
@@ -935,7 +935,7 @@ class _DesktopLocalRuntimeViewState extends State<DesktopLocalRuntimeView> {
         if (engineReady && !e.needsEngine) e,
     ];
     final waitingForEngine = _catalog.length - ready.length;
-    // Small models that Ares's catalogue carries (drafter, vision) show as
+    // Small models that Odin's catalogue carries (drafter, vision) show as
     // that catalogue row under Small models, not in the catalogue list.
     final smallCatalogIds = {
       for (final m in phoneLocalModels)

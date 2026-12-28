@@ -1,4 +1,4 @@
-// Server plugins: the Hermes plugins Ares features rely on, whether the
+// Server plugins: the Hermes plugins Odin features rely on, whether the
 // connected server has them, and a button that asks Hermes to install one.
 // Nothing is installed or switched on without a confirmation.
 import 'dart:async';

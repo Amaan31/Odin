@@ -249,7 +249,7 @@ class NgChatView extends StatefulWidget {
     this.panel,
   });
 
-  /// Set while Ares is the menu bar message box: a slim header instead of
+  /// Set while Odin is the menu bar message box: a slim header instead of
   /// the app bar, and just the composer until there is a conversation.
   final DesktopPanelController? panel;
 

@@ -10,10 +10,10 @@ import '../../l10n/app_localizations.dart';
 import '../theme/nextgen_theme.dart';
 import 'widgets.dart';
 
-/// Nous's official `hermes-mobile-app-connector` plugin, delivered to Ares by
-/// the Ares push relay (server/ares-push-relay): push alerts when Hermes
+/// Nous's official `hermes-mobile-app-connector` plugin, delivered to Odin by
+/// the Odin push relay (server/ares-push-relay): push alerts when Hermes
 /// replies, needs an approval, asks a question or a cron job delivers, even
-/// while Ares is closed. The card combines three facts: the connector's
+/// while Odin is closed. The card combines three facts: the connector's
 /// server pairing, the relay's health, and whether this phone holds the keys.
 class NgMobileConnectorCard extends StatefulWidget {
   const NgMobileConnectorCard({
