@@ -1,4 +1,4 @@
-"""Loopback push relay for hermes-mobile-app-connector -> Ares (UnifiedPush / Web Push).
+"""Loopback push relay for hermes-mobile-app-connector -> Odin (UnifiedPush / Web Push).
 
 Implements the three endpoints the connector POSTs to:
     POST /notify                 sealed notification envelope
@@ -91,7 +91,7 @@ def compact_notify(install_id: str, envelope: dict) -> bytes:
     kind = envelope.get("kind")
     fallback = {
         "title": "Hermes Agent",
-        "body": "New activity. Open Ares to view.",
+        "body": "New activity. Open Odin to view.",
         "kind": kind[:64] if isinstance(kind, str) and kind else "delivery",
         "hermes": {
             k: hermes[k] for k in ("session_id", "event_id")
@@ -274,7 +274,7 @@ def serve(port: int = DEFAULT_PORT, store: DeviceStore | None = None, sender: Se
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description=(__doc__ or "Ares push relay").splitlines()[0])
+    parser = argparse.ArgumentParser(description=(__doc__ or "Odin push relay").splitlines()[0])
     parser.add_argument("--port", type=int, default=DEFAULT_PORT)
     parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args(argv)

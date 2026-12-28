@@ -1,12 +1,12 @@
-# Ares push relay
+# Odin push relay
 
 Delivers notifications from Nous's official
 [`hermes-mobile-app-connector`](https://github.com/NousResearch/hermes-official-plugins/tree/main/hermes-mobile-app-connector)
-to Ares over UnifiedPush / Web Push, so replies, approvals, questions and cron deliveries arrive
-even while Ares is closed.
+to Odin over UnifiedPush / Web Push, so replies, approvals, questions and cron deliveries arrive
+even while Odin is closed.
 
 ```
-connector (Hermes)  --POST /notify-->  relay 127.0.0.1:8651  --Web Push (VAPID)-->  distributor  -->  Ares
+connector (Hermes)  --POST /notify-->  relay 127.0.0.1:8651  --Web Push (VAPID)-->  distributor  -->  Odin
    seals preview                         forwards sealed           RFC 8291 aes128gcm               opens preview
    AES-256-GCM                           envelope unchanged                                         (Keystore key)
 ```
@@ -24,7 +24,7 @@ server/ares-push-relay/install.sh          # plugin copy, private venv, launchd 
 hermes plugins enable ares-push-relay      # authenticated dashboard routes for phone registration
 ```
 
-Then in Ares: **Settings → Notifications → Hermes Mobile connector → Pair this phone**.
+Then in Odin: **Settings → Notifications → Hermes Mobile connector → Pair this phone**.
 
 The relay runs from its own venv under `~/.hermes/plugin-data/ares-push-relay/venv`, so Hermes
 runtime updates do not break it. Log: `~/.hermes/logs/ares-push-relay.log`.

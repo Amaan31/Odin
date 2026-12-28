@@ -55,7 +55,7 @@ class AppDelegate: FlutterAppDelegate {
 
   override func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool {
     // With the menu-bar item on and "keep running" chosen, or in menu bar
-    // mode, closing the window hides Ares; the menu-bar item or the Dock
+    // mode, closing the window hides Odin; the menu-bar item or the Dock
     // brings it back.
     return !(desktopOS?.keepsRunning ?? false)
   }

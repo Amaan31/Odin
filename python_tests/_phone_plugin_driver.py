@@ -4,7 +4,7 @@ Runs under an interpreter with Hermes's dependencies, ``--source`` = a Hermes tr
 OpenAI-compatible model (no inference) asks for ``phone_screen_read`` whenever that tool is offered;
 real ``hermes_cli.web_server.app`` /api/ws (legacy tui_gateway path, as on the phone and on a remote
 ``hermes dashboard``), real plugin discovery from ``$HERMES_HOME/plugins/ares_phone``, a real AIAgent
-turn, and a fake Ares client answering the ``client.tool`` server request. Writes observations to
+turn, and a fake Odin client answering the ``client.tool`` server request. Writes observations to
 ``--out``; asserts nothing.
 """
 from __future__ import annotations
@@ -220,7 +220,7 @@ def main() -> int:
     screen = {"ok": True, "package": "com.android.settings", "elements": [{"id": "e1", "text": "Network & internet"}]}
     try:
         with TestClient(guarded, base_url="http://127.0.0.1") as client:
-            # 1) Ares-like client: answers server requests and declares the phone toolset (separate call).
+            # 1) Odin-like client: answers server requests and declares the phone toolset (separate call).
             ares = Peer(client, token, answer=lambda p: ("result", json.dumps(screen)))
             out["caps_server_requests"] = ares.call("client.capabilities", server_requests=True).get("result")
             decl = ares.call("client.capabilities", client_toolsets=["phone"])

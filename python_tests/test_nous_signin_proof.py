@@ -45,7 +45,7 @@ class NousSigninProofServerTest(unittest.TestCase):
         })
         self.assertEqual((status, pending["error"]), (400, "authorization_pending"))
         with urllib.request.urlopen(self.origin + "/approve") as response:
-            self.assertIn(b"Return to Ares", response.read())
+            self.assertIn(b"Return to Odin", response.read())
         status, grant = self.request("/api/oauth/token", form={
             "grant_type": DEVICE_GRANT, "device_code": "scripted-device-code",
         })

@@ -1,4 +1,4 @@
-// Ares desktop integration for the primary macOS window
+// Odin desktop integration for the primary macOS window
 // (docs/desktop-os-native.md):
 //
 //   com.hermesagent.ares/shell   setTray, showWindow, quit; onTrayAction;
@@ -59,7 +59,7 @@ final class AresDesktopOS: NSObject {
   /// Closing the main window hides it while the menu-bar item is shown.
   private(set) var closeToTray = false
 
-  /// Closing a window hides it, and Ares keeps running.
+  /// Closing a window hides it, and Odin keeps running.
   var keepsRunning: Bool { closeToTray || (panel?.mode ?? .off) != .off }
 
   init(messenger: FlutterBinaryMessenger, window: NSWindow?) {
@@ -252,7 +252,7 @@ final class AresDesktopOS: NSObject {
     let status = IOPMAssertionCreateWithName(
       kIOPMAssertionTypePreventUserIdleSystemSleep as CFString,
       IOPMAssertionLevel(kIOPMAssertionLevelOn),
-      "Ares is working on a reply" as CFString,
+      "Odin is working on a reply" as CFString,
       &id
     )
     if status == kIOReturnSuccess { awakeAssertion = id }
@@ -413,10 +413,10 @@ final class AresDesktopOS: NSObject {
     let item = statusItem ?? NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
     statusItem = item
     if let button = item.button {
-      let image = NSImage(systemSymbolName: "bubble.left.and.bubble.right", accessibilityDescription: "Ares")
+      let image = NSImage(systemSymbolName: "bubble.left.and.bubble.right", accessibilityDescription: "Odin")
       image?.isTemplate = true
       button.image = image
-      button.toolTip = AresDesktopText.clean(args["tooltip"] as? String ?? "Ares", limit: 127)
+      button.toolTip = AresDesktopText.clean(args["tooltip"] as? String ?? "Odin", limit: 127)
     }
     let menu = NSMenu()
     menu.autoenablesItems = false
@@ -452,7 +452,7 @@ final class AresDesktopOS: NSObject {
     trayItemIds = []
   }
 
-  /// Off: any click opens the menu. Menu bar mode: a click opens Ares, and a
+  /// Off: any click opens the menu. Menu bar mode: a click opens Odin, and a
   /// secondary (or Control) click the menu.
   private func updateTrayClick() {
     guard let item = statusItem, let button = item.button else { return }
@@ -596,7 +596,7 @@ final class AresPanel {
         guard let self = self, self.mode == .panel else { return }
         self.foldIntoPanel()
         // Opened by hand (Finder, Spotlight), not at login: show where
-        // Ares is.
+        // Odin is.
         if launching, NSApp.isActive { self.show() }
       }
     } else {
@@ -739,7 +739,7 @@ final class AresPanel {
     setVisible(false)
   }
 
-  /// Something other than the icon brought Ares forward (a notification):
+  /// Something other than the icon brought Odin forward (a notification):
   /// with no window of its own open, that means the box.
   private func appGotFocus() {
     guard mode == .panel, !visible else { return }
@@ -791,9 +791,9 @@ enum AresPanelPlacement {
   }
 }
 
-/// Captures the frontmost window that does not belong to Ares (any Ares
+/// Captures the frontmost window that does not belong to Odin (any Odin
 /// process: main, pop-out, companion, quick entry), or the main display
-/// without Ares' windows when there is none.
+/// without Odin' windows when there is none.
 @available(macOS 14.0, *)
 enum AresWindowCapture {
   enum Failure: Error { case noContent, encode }

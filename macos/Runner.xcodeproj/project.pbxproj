@@ -512,7 +512,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.hermesagent.ares.RunnerTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Ares.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Ares";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Odin.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Odin";
 			};
 			name = Debug;
 		};
@@ -527,7 +527,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.hermesagent.ares.RunnerTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Ares.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Ares";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Odin.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Odin";
 			};
 			name = Release;
 		};
@@ -542,7 +542,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.hermesagent.ares.RunnerTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Ares.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Ares";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Odin.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Odin";
 			};
 			name = Profile;
 		};

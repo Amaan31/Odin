@@ -1,5 +1,5 @@
 #!/bin/sh
-# Install the Ares push relay on a macOS Hermes host.
+# Install the Odin push relay on a macOS Hermes host.
 #   1. copy this plugin to $HERMES_ROOT/plugins/ares-push-relay (dashboard routes)
 #   2. create a private venv for the relay (independent of Hermes runtime updates)
 #   3. install + start the launchd agent ai.hermes.ares-push-relay on 127.0.0.1:8651

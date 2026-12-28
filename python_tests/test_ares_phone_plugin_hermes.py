@@ -1,7 +1,7 @@
 """ares_phone plugin through REAL Hermes: discovery, session-scoped toolset, client.tool round trip.
 
 Drives ``_phone_plugin_driver.py`` (real hermes_cli.web_server /api/ws, real AIAgent turn, scripted
-model, fake Ares client). Needs a Hermes tree WITH the client-toolsets seam
+model, fake Odin client). Needs a Hermes tree WITH the client-toolsets seam
 (docs/patches/hermes-client-toolsets.patch) and an interpreter with Hermes's dependencies:
   ARES_HERMES_SOURCE=<patched Hermes tree>   ARES_HERMES_PYTHON=<python with Hermes deps>
 Skipped without both (a skip is not a pass). Against an UNPATCHED Hermes it fails (the RED).

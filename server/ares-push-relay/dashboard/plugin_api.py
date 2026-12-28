@@ -1,7 +1,7 @@
-"""Authenticated dashboard routes for the Ares push relay.
+"""Authenticated dashboard routes for the Odin push relay.
 
 Served under /api/plugins/ares-push-relay/ behind the dashboard's own auth, so
-only a signed-in Ares can register where its notifications go.
+only a signed-in Odin can register where its notifications go.
 
     GET    /status               relay reachability, VAPID public key, device count
     PUT    /devices/{device_id}  register this phone's UnifiedPush endpoint

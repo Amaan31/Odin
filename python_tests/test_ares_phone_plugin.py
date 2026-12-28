@@ -118,7 +118,7 @@ class AresPhonePluginTest(unittest.TestCase):
     def test_client_refusals_pass_through(self):
         self.client.responses["tap"] = {"ok": False, "error": "password_field_blocked", "message": "x"}
         self.assertEqual(json.loads(self.call("phone_tap", {"element_id": "e3"}))["error"], "password_field_blocked")
-        self.client.responses["type"] = {"ok": False, "error": "user_denied", "message": "Denied in Ares"}
+        self.client.responses["type"] = {"ok": False, "error": "user_denied", "message": "Denied in Odin"}
         self.assertEqual(json.loads(self.call("phone_type", {"text": "hi"}))["error"], "user_denied")
 
     def test_unavailable_client_becomes_json_error_never_raises(self):

@@ -71,7 +71,7 @@ store.put(device_id, {"install_id": install_id, "endpoint": endpoint, "p256dh": 
 try:
     # The connector's own sealing + POST to /notify (adapter._post_notify -> privacy.protect).
     sys.path.insert(0, str(CONNECTOR))
-    payload = {"title": "Relay E2E", "subtitle": "Ares", "body": "Sealed reply from the real connector code.",
+    payload = {"title": "Relay E2E", "subtitle": "Odin", "body": "Sealed reply from the real connector code.",
                "kind": "reply", "thread_id": "sess-e2e",
                "hermes": {"session_id": "sess-e2e", "profile": "default", "source": "desktop"}}
     sealed = privacy.protect(payload, install_key)

@@ -1,4 +1,4 @@
-"""Shared on-disk state for the Ares push relay.
+"""Shared on-disk state for the Odin push relay.
 
 The dashboard process writes phone registrations; the loopback relay process
 reads them. Nothing here ever holds notification plaintext: the connector seals
@@ -95,7 +95,7 @@ def validate_registration(device_id: str, body: dict) -> dict:
                 raise StoreError(name)
         except (ValueError, TypeError):
             raise StoreError(name) from None
-    name = body.get("name") or "Ares"
+    name = body.get("name") or "Odin"
     if not isinstance(name, str):
         raise StoreError("name")
     return {

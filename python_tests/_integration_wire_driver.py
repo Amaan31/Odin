@@ -3,7 +3,7 @@
 Runs under an interpreter with Hermes's dependencies, ``--source`` = the integrated fork tree. The home
 is produced by the production ``ares_local_runtime.mobile_config.write_runtime_config`` (with the
 ``ares_phone`` plugin installed from an ``ares_plugins`` bundle exactly as the runtime archive ships it),
-then one Ares-like client drives a real ``hermes_cli.web_server`` ``/api/ws`` session:
+then one Odin-like client drives a real ``hermes_cli.web_server`` ``/api/ws`` session:
 
 1. a turn on the on-device model (``providers.ares-local``, a 2048-token loopback stub) with every
    toolset enabled globally;

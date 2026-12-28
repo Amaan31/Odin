@@ -27,8 +27,8 @@ class MainFlutterWindow: NSWindow {
       let quickEntry = arguments.contains("--ares-quick-entry-v1")
       let agentBubbles = arguments.contains("--ares-agent-bubbles-v1")
       self.title = agentBubbles
-        ? "Ares — Agent bubbles"
-        : quickEntry ? "Ares — Quick entry" : companion ? "Ares — Companion" : "Ares — Chat"
+        ? "Odin — Agent bubbles"
+        : quickEntry ? "Odin — Quick entry" : companion ? "Odin — Companion" : "Odin — Chat"
       self.isRestorable = false
       if companion {
         self.level = .floating

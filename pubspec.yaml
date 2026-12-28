@@ -1,5 +1,5 @@
 name: hermes_android
-description: "Hermes Agent — chat with your Hermes Gateway API Server over LAN. SSE streaming, Bearer auth, session management."
+description: "Odin: one free, open-source Hermes Agent app that lives on your Android phone. Chat, tasks, schedules and memory, built in, no server to connect."
 publish_to: 'none'
 version: 5.5.9+6071
 
