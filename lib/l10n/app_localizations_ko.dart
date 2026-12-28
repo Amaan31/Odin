@@ -22443,6 +22443,14 @@ class AppLocalizationsKo extends AppLocalizations {
       '내장 Tailscale: 서버의 첫 확인이 실패해도 Ares가 tailnet에서 이 기기의 자리를 유지하므로 다시 시도할 때 새 인증 키가 필요하지 않습니다. Ares가 백그라운드에 있을 때도 연결이 유지되며, 인증 키가 거부되면 그렇게 알려 줍니다.';
 
   @override
+  String get whats_new_559_menu_bar =>
+      '메뉴 막대나 시스템 트레이에서 바로 입력: 설정 → 데스크톱 통합에서 켠 다음 Ares 아이콘을 클릭해 입력하세요. 작은 상자가 답변에 맞춰 커지고, 버튼 하나로 전체 창을 열 수 있습니다.';
+
+  @override
+  String get whats_new_559_connections =>
+      '연결 업데이트: Ares가 SSH 연결과 실시간 음성에 사용하는 구성 요소를 더 새로운 버전으로 업데이트했습니다.';
+
+  @override
   String get whats_new_558_task_refresh =>
       '룸 작업 새로고침: 다시 연결된 후 룸 작업 보드와 작업 목록이 깔끔하게 복구되고, 놓친 작업 업데이트를 따라잡으며, 오래된 스냅샷 없이 차단된 작업 수를 정확하게 표시합니다.';
 

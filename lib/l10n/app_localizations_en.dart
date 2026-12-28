@@ -23093,6 +23093,14 @@ class AppLocalizationsEn extends AppLocalizations {
       'Built-in Tailscale: if the first check of your server fails, Ares keeps this device\'s place in your tailnet, so trying again no longer needs a new auth key. The connection also stays up while Ares is in the background, and a refused auth key now says so.';
 
   @override
+  String get whats_new_559_menu_bar =>
+      'Write from the menu bar or system tray: turn it on in Settings → Desktop integration, then click the Ares icon and type. The small box grows to show the reply, and one button opens the full window.';
+
+  @override
+  String get whats_new_559_connections =>
+      'Connection updates: SSH connections and live voice now run on newer versions of the components Ares uses for them.';
+
+  @override
   String get whats_new_558_task_refresh =>
       'Room task refresh: room task boards and task lists recover cleanly after reconnecting, catch up on missed task updates, and show accurate blocked-task counts without stale old snapshots.';
 

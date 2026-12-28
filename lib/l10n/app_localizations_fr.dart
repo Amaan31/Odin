@@ -23504,6 +23504,14 @@ class AppLocalizationsFr extends AppLocalizations {
       'Tailscale intégré : si la première vérification de votre serveur échoue, Ares conserve la place de cet appareil dans votre tailnet ; réessayer ne demande donc plus de nouvelle clé d’authentification. La connexion reste aussi active quand Ares est en arrière-plan, et une clé refusée est maintenant signalée.';
 
   @override
+  String get whats_new_559_menu_bar =>
+      'Écrivez depuis la barre des menus ou la zone de notification : activez l’option dans Paramètres → Intégration au bureau, puis cliquez sur l’icône d’Ares et écrivez. La petite zone s’agrandit pour afficher la réponse, et un bouton ouvre la fenêtre complète.';
+
+  @override
+  String get whats_new_559_connections =>
+      'Connexions mises à jour : les connexions SSH et la voix en direct utilisent désormais des versions plus récentes des composants dont Ares se sert.';
+
+  @override
   String get whats_new_558_task_refresh =>
       'Actualisation des tâches de salle : les tableaux et listes de tâches de salle se rétablissent proprement après une reconnexion, rattrapent les mises à jour manquées et affichent des compteurs exacts de tâches bloquées sans anciens instantanés obsolètes.';
 

@@ -23406,6 +23406,14 @@ class AppLocalizationsDe extends AppLocalizations {
       'Integriertes Tailscale: Schlägt die erste Prüfung Ihres Servers fehl, behält Ares den Platz dieses Geräts in Ihrem Tailnet, sodass ein neuer Versuch keinen neuen Auth-Schlüssel mehr braucht. Die Verbindung bleibt auch bestehen, während Ares im Hintergrund läuft, und ein abgelehnter Auth-Schlüssel wird jetzt klar gemeldet.';
 
   @override
+  String get whats_new_559_menu_bar =>
+      'Schreiben über die Menüleiste oder den Infobereich: Schalte es unter Einstellungen → Desktop-Integration ein, klicke auf das Ares-Symbol und schreibe los. Das kleine Feld wächst mit der Antwort, und eine Taste öffnet das ganze Fenster.';
+
+  @override
+  String get whats_new_559_connections =>
+      'Aktualisierte Verbindungen: SSH-Verbindungen und Live-Sprache laufen jetzt mit neueren Versionen der Komponenten, die Ares dafür verwendet.';
+
+  @override
   String get whats_new_558_task_refresh =>
       'Aktualisierung der Raumaufgaben: Aufgabenboards und Aufgabenlisten in Räumen erholen sich nach dem Wiederverbinden sauber, holen verpasste Aufgabenänderungen nach und zeigen genaue Zahlen blockierter Aufgaben ohne veraltete Momentaufnahmen.';
 

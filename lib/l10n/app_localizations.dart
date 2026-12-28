@@ -37679,6 +37679,18 @@ abstract class AppLocalizations {
   /// **'Built-in Tailscale: if the first check of your server fails, Ares keeps this device\'s place in your tailnet, so trying again no longer needs a new auth key. The connection also stays up while Ares is in the background, and a refused auth key now says so.'**
   String get whats_new_551_tailscale;
 
+  /// What is new in 5.5.9 (desktop computers only): Ares can work as a small message box opened from its menu bar or system tray icon. Use the same words as desktop_integration_title and desktop_panel_setting_*. Do not name an operating system or store.
+  ///
+  /// In en, this message translates to:
+  /// **'Write from the menu bar or system tray: turn it on in Settings → Desktop integration, then click the Ares icon and type. The small box grows to show the reply, and one button opens the full window.'**
+  String get whats_new_559_menu_bar;
+
+  /// What is new in 5.5.9 (every platform): updated SSH and live voice (WebRTC) components. Do not name an operating system or store, and do not promise a speed or reliability gain.
+  ///
+  /// In en, this message translates to:
+  /// **'Connection updates: SSH connections and live voice now run on newer versions of the components Ares uses for them.'**
+  String get whats_new_559_connections;
+
   /// What is new in 5.5.8 (every platform): room task boards and task lists recover cleanly after reconnecting, catch up on missed task updates, and show accurate blocked-task counts without stale old snapshots. Do not name an operating system or store, and do not claim a server update or historical task repair ships automatically.
   ///
   /// In en, this message translates to:
