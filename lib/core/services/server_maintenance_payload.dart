@@ -1296,7 +1296,7 @@ class Lifecycle:
             )
             service_text = (
                 "[Unit]\n"
-                "Description=Ares Server Maintenance Idle Queue Tick\n\n"
+                "Description=Odin Server Maintenance Idle Queue Tick\n\n"
                 "[Service]\n"
                 "Type=oneshot\n"
                 f"Environment={_systemd_quote('HOME=' + str(Path.home()))}\n"
@@ -1306,7 +1306,7 @@ class Lifecycle:
             )
             timer_text = (
                 "[Unit]\n"
-                "Description=Ares Server Maintenance Idle Queue Timer\n\n"
+                "Description=Odin Server Maintenance Idle Queue Timer\n\n"
                 "[Timer]\n"
                 f"OnBootSec={QUEUE_INTERVAL_SECONDS}\n"
                 f"OnUnitActiveSec={QUEUE_INTERVAL_SECONDS}\n"
