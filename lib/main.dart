@@ -534,7 +534,7 @@ class HermesAppState extends State<HermesApp> with WidgetsBindingObserver {
       _onMobilePushChanged();
       _resumeNormalNotificationResponses();
       unawaited(_initializeForegroundNotifications());
-      // After the handler is set: a connector tap that cold-started Ares.
+      // After the handler is set: a connector tap that cold-started Odin.
       unawaited(ConnectorPush.instance.initialize().catchError((Object _) {}));
       final initial = await _notifications.takeInitialNotificationResponse();
       if (initial != null &&
