@@ -184,7 +184,7 @@
   "setup_interface_title": "Wybierz interfejs",
   "setup_interface_classic": "Klasyczny",
   "setup_interface_nextgen": "NextGen",
-  "setup_interface_classic_description": "Oryginalny workspace Ares, z pełnymi kontrolkami połączenia i wszystkimi ustawieniami trybu klasycznego.",
+  "setup_interface_classic_description": "Oryginalny workspace Odin, z pełnymi kontrolkami połączenia i wszystkimi ustawieniami trybu klasycznego.",
   "setup_interface_nextgen_description": "Nowy wygląd z jednym logowaniem do dashboardu, planami na żywo, podagentami i powiadomieniami.",
   "setup_interface_switch_later": "Możesz przełączyć się w każdej chwili w Ustawieniach.",
   "ng_confirm_model_switch": "Przełączyć model?",
@@ -639,14 +639,14 @@
   "gateway_connected_but_the_dashboard_could_not_be_reached_or": "Gateway połączony, ale nie udało się połączyć z dashboardem ani go uwierzytelnić. Sprawdź dane dashboardu albo wyczyść je, aby pominąć.",
   "gateway_path_prefix": "Prefiks ścieżki gatewaya",
   "go_to_end": "Przejdź do końca",
-  "hermes_agent": "Ares – dawniej Hermes Android",
-  "hermes_agent_for_android": "Ares – dawniej Hermes Android",
+  "hermes_agent": "Odin – dawniej Hermes Android",
+  "hermes_agent_for_android": "Odin – dawniej Hermes Android",
   "hermes_could_not_accept_the_answer_please_try_again": "Hermes nie mógł przyjąć odpowiedzi. Spróbuj ponownie.",
   "hermes_could_not_load_your_saved_connections": "Hermes nie mógł wczytać twoich zapisanych połączeń",
   "hermes_did_not_accept_the_response_please_try_again": "Hermes nie przyjął odpowiedzi. Spróbuj ponownie.",
   "hermes_is_responding": "Hermes odpowiada…",
   "hermes_is_waiting_for_input": "Hermes czeka na dane…",
-  "hermes_keeps_android_accessibility_text_scaling_active": "Ares utrzymuje aktywne skalowanie tekstu dostępności w Androidzie.",
+  "hermes_keeps_android_accessibility_text_scaling_active": "Odin utrzymuje aktywne skalowanie tekstu dostępności w Androidzie.",
   "hermes_needs_your_input": "Hermes potrzebuje twojej odpowiedzi",
   "hermes_profile_optional": "Profil Hermesa (opcjonalny)",
   "hermes_profile_must_be_a_plain_profile_name_such_as": "Nazwa profilu Hermesa musi być prostą nazwą profilu, np. „sol”, a nie ścieżką.",
@@ -762,8 +762,8 @@
   "nothing_needs_you": "Nic nie wymaga ciebie",
   "nothing_to_migrate": "Nie ma czego migrować",
   "notifications": "Powiadomienia",
-  "windows_notifications_blocked": "Powiadomienia są niedostępne. Użyj zainstalowanej aplikacji Ares i sprawdź Ustawienia → System → Powiadomienia w Windows.",
-  "windows_notification_diagnostics": "Co Ares przekazał systemowi Windows",
+  "windows_notifications_blocked": "Powiadomienia są niedostępne. Użyj zainstalowanej aplikacji Odin i sprawdź Ustawienia → System → Powiadomienia w Windows.",
+  "windows_notification_diagnostics": "Co Odin przekazał systemowi Windows",
   "chat_activity_share": "Udostępniaj aktywność czatu",
   "chat_activity_share_hint": "Informuj zgodny podłączony gateway, gdy używasz tego czatu, aby jego wtyczka powiadomień na telefon mogła unikać duplikatów alertów. Klucze ani treść wiadomości nie są wysyłane.",
   "completion_sound": "Dźwięk zakończenia",
@@ -775,7 +775,7 @@
   "completion_sound_scope_android": "Odgrywa się przy zakończonych odpowiedziach, w powiadomieniu testowym i w aplikacji. Zatwierdzenia, inne alerty, powiadomienia w tle z serwera i wiadomości Android Auto zachowują dotychczasowy dźwięk.",
   "notification_open_action": "Otwórz",
   "app_sounds_mute": "Wycisz dźwięki aplikacji",
-  "app_sounds_mute_hint": "Zatrzymuje dźwięk zakończenia odtwarzany przez Ares, gdy jest otwarty. Powiadomienia zachowują własny dźwięk.",
+  "app_sounds_mute_hint": "Zatrzymuje dźwięk zakończenia odtwarzany przez Odin, gdy jest otwarty. Powiadomienia zachowują własny dźwięk.",
   "notifications_permission_denied": "Powiadomienia są zablokowane na poziomie systemu. Włącz je dla tej aplikacji w ustawieniach Androida.",
   "off_no_thinking": "Wyłączone (bez myślenia)",
   "offline_showing_the_last_known_activity": "Offline – pokazywana jest ostatnia znana aktywność.",
@@ -1165,7 +1165,7 @@
   "tailnet_retry": "Ponów uruchomienie",
   "tailnet_forget": "Zapomnij węzeł",
   "tailnet_forget_title": "Zapomnieć ten węzeł Tailscale?",
-  "tailnet_forget_body": "Ares wyloguje węzeł, zamknie jego proxy, wyłączy zgodę dla tego połączenia i usunie zapisany klucz uwierzytelniający. Po udanym wylogowaniu nie można przywrócić stanu węzła do ponownego użycia.",
+  "tailnet_forget_body": "Odin wyloguje węzeł, zamknie jego proxy, wyłączy zgodę dla tego połączenia i usunie zapisany klucz uwierzytelniający. Po udanym wylogowaniu nie można przywrócić stanu węzła do ponownego użycia.",
   "tailnet_forget_confirm": "Zapomnij węzeł",
   "tailnet_cancel": "Anuluj",
   "tailnet_acl_guidance": "Użyj klucza uwierzytelniania z tagiem, wielokrotnego użytku, ograniczonego do tego urządzenia. ACL tailnetu musi zezwalać temu węzłowi na połączenie wyłącznie z hostem i portem Hermesa. Zewnętrzne adresy URL, logowanie w przeglądarce, WebRTC i radio nie są kierowane.",
@@ -1342,7 +1342,7 @@
   "provider_oauth_more_subtitle": "Zarządzaj logowaniem do providerów na swoim hoście Hermesa",
   "provider_oauth_settings_subtitle": "Zaloguj się na hoście Hermesa; tokeny providera pozostają poza tym urządzeniem",
   "provider_oauth_intro": "Zaloguj się u swojego providera w zewnętrznej przeglądarce. Tokeny są przechowywane tylko na hoście Hermesa, nie na tym urządzeniu. Zalogowanie się nie wybiera modelu czatu w tej aplikacji.",
-  "provider_oauth_browser_instruction": "Zautoryzuj {provider} w przeglądarce. Jeśli Ares nie otworzy się ponownie automatycznie, skopiuj pełny adres URL przekierowania lub kod autoryzacji i wklej go poniżej.",
+  "provider_oauth_browser_instruction": "Zautoryzuj {provider} w przeglądarce. Jeśli Odin nie otworzy się ponownie automatycznie, skopiuj pełny adres URL przekierowania lub kod autoryzacji i wklej go poniżej.",
   "@provider_oauth_browser_instruction": {
     "placeholders": {
       "provider": {
@@ -1806,7 +1806,7 @@
   "ng_check_the_address_and_that_the": "Sprawdź adres i to, czy proxy przekazuje ruch do dashboardu.",
   "ng_use_the_same_network_as_the": "Użyj tej samej sieci co serwer i uruchom dashboard z opcją --host 0.0.0.0, aby inne urządzenia mogły się z nim połączyć.",
   "ng_check_the_address_vpn_or_tailscale": "Sprawdź adres, VPN lub połączenie Tailscale.",
-  "ng_misc_tailnet_not_running": "Wbudowany Tailscale nie działa dla tego połączenia, więc Ares nie próbował zwykłej sieci. Uruchom go ponownie w Ustawienia → Połączenia.",
+  "ng_misc_tailnet_not_running": "Wbudowany Tailscale nie działa dla tego połączenia, więc Odin nie próbował zwykłej sieci. Uruchom go ponownie w Ustawienia → Połączenia.",
   "ng_not_checked_yet": "Jeszcze nie sprawdzono.",
   "ng_checking": "Sprawdzanie…",
   "ng_hermes_answers_at": "Hermes {version} odpowiada pod adresem {address}.",
@@ -2176,7 +2176,7 @@
   },
   "ng_wrong_username_or_password": "Nieprawidłowa nazwa użytkownika lub hasło.",
   "ng_too_many_attempts_wait_a_moment": "Zbyt wiele prób. Odczekaj chwilę i spróbuj ponownie.",
-  "ng_welcome_to_hermes": "Witaj w Ares",
+  "ng_welcome_to_hermes": "Witaj w Odin",
   "ng_add_a_gateway": "Dodaj gateway",
   "ng_connect_to_your_hermes_agent_dashboard": "Połącz się z dashboardem swojego Hermes Agent. Jeden adres i jedno logowanie dają dostęp do czatów, narzędzi i ustawień. Nic nie jest wysyłane, dopóki się nie zalogujesz.",
   "ng_connect_to_another_hermes_agent_dashboard": "Połącz się z innym dashboardem Hermes Agent. W zapisanych pozostajesz zalogowany.",
@@ -2369,7 +2369,7 @@
   "ng_scroll_reply_start_title": "Pokazuj początek nowych odpowiedzi",
   "ng_scroll_reply_start_hint": "Gdy odpowiedź napływa, widok przestaje za nią podążać, gdy jej pierwszy wiersz dotrze do góry, aby czytać ją od początku. Wyłączone: widok podąża do końca odpowiedzi.",
   "ng_bubbles_title": "Bąbelki agentów",
-  "ng_bubbles_subtitle": "Pokazuj pływające bąbelki przypiętych agentów, gdy Ares jest zminimalizowany. Dotknij bąbelka, aby otworzyć szybki czat nad innymi aplikacjami.",
+  "ng_bubbles_subtitle": "Pokazuj pływające bąbelki przypiętych agentów, gdy Odin jest zminimalizowany. Dotknij bąbelka, aby otworzyć szybki czat nad innymi aplikacjami.",
   "ng_bubbles_none_pinned": "Nie przypięto jeszcze żadnych agentów. Przypnij agentów w menu Agentów, aby pokazywać ich jako bąbelki.",
   "ng_bubbles_pinned_count": "Przypięte bąbelki ({count}/{max})",
   "@ng_bubbles_pinned_count": {
@@ -2382,12 +2382,12 @@
       }
     }
   },
-  "ng_bubbles_android_allowed": "Bąbelki Androida są dozwolone dla Ares.",
+  "ng_bubbles_android_allowed": "Bąbelki Androida są dozwolone dla Odin.",
   "ng_bubbles_android_allow": "Zezwól na bąbelki w ustawieniach powiadomień Androida, aby przypięci agenci mogli unosić się nad innymi aplikacjami.",
   "ng_bubbles_android_settings": "Ustawienia bąbelków",
   "ng_bubbles_hide": "Ukryj bąbelki",
   "ng_bubbles_working": "Pracuje…",
-  "ng_bubbles_open_in_ares": "Otwórz w Ares",
+  "ng_bubbles_open_in_ares": "Otwórz w Odin",
   "ng_bubbles_collapse": "Zwiń",
   "ng_bubbles_start_chat": "Zacznij szybki czat z {name}",
   "@ng_bubbles_start_chat": {
@@ -2957,23 +2957,23 @@
   "ng_unread_finished": "Zakończono, nieprzeczytana odpowiedź",
   "ng_unread_updates": "Działa, nieprzeczytane aktualizacje",
   "ng_notifications": "Powiadomienia",
-  "ng_notifications_hint": "Odpowiedzi i prośby, gdy Ares działa w tle",
+  "ng_notifications_hint": "Odpowiedzi i prośby, gdy Odin działa w tle",
   "ng_notify_replies": "Odpowiedzi",
   "ng_notify_replies_hint": "Gdy tura w otwartym czacie zakończy się lub nie powiedzie",
   "ng_notify_requests": "Zatwierdzenia i pytania",
   "ng_notify_requests_hint": "Sygnał, gdy agent czeka na ciebie, z „Zezwól raz” i „Odmów”",
   "ng_keep_running": "Pozostań połączony, gdy trwa odpowiedź",
   "ng_keep_running_hint": "Utrzymuje połączenie w tle do końca odpowiedzi, z cichym powiadomieniem",
-  "ng_misc_push_shortcut_title": "Powiadomienia, gdy Ares jest zamknięty",
-  "ng_misc_push_shortcut_hint": "Przełącznik powyżej tylko podtrzymuje rozpoczętą przez Ciebie odpowiedź. Aby dostawać powiadomienia po zamknięciu Ares, skonfiguruj push z serwera w sekcji Powiadomienia.",
+  "ng_misc_push_shortcut_title": "Powiadomienia, gdy Odin jest zamknięty",
+  "ng_misc_push_shortcut_hint": "Przełącznik powyżej tylko podtrzymuje rozpoczętą przez Ciebie odpowiedź. Aby dostawać powiadomienia po zamknięciu Odin, skonfiguruj push z serwera w sekcji Powiadomienia.",
   "ng_battery_settings": "Optymalizacja baterii",
-  "ng_battery_settings_hint": "Pozwól Aresowi działać w tle, aby powiadomienia przychodziły na czas",
+  "ng_battery_settings_hint": "Pozwól Odinowi działać w tle, aby powiadomienia przychodziły na czas",
   "ng_send_test_notification": "Wyślij testowe powiadomienie",
-  "ng_test_notification_title": "Powiadomienia Ares działają",
+  "ng_test_notification_title": "Powiadomienia Odin działają",
   "ng_test_notification_body": "Odpowiedzi i prośby będą się pojawiać w ten sposób.",
   "ng_test_notification_sent": "Wysłano testowe powiadomienie",
   "ng_notifications_blocked": "Powiadomienia są zablokowane. Zezwól na nie w ustawieniach Androida.",
-  "ng_notifications_off_hint": "Powiadomienia są wyłączone, więc nic nie pojawia się, gdy Ares działa w tle.",
+  "ng_notifications_off_hint": "Powiadomienia są wyłączone, więc nic nie pojawia się, gdy Odin działa w tle.",
   "ng_insights_building": "Budowanie raportu. Przy długim okresie pierwsze zbudowanie może zająć do minuty.",
   "ng_insights_timed_out": "Gateway zbyt długo budował ten raport. Spróbuj ponownie lub wybierz krótszy okres.",
   "ng_dock_goal_active": "Cel aktywny",
@@ -3040,7 +3040,7 @@
     }
   },
   "ng_recent_notifications": "Ostatnie powiadomienia",
-  "ng_recent_notifications_hint": "Co Ares próbował opublikować i czy Android to pokazał",
+  "ng_recent_notifications_hint": "Co Odin próbował opublikować i czy Android to pokazał",
   "ng_recent_notifications_empty": "Nic jeszcze. Próby pojawią się tutaj, gdy odpowiedź, pytanie lub błąd miałyby cię powiadomić.",
   "ng_notify_permission_granted": "Przyznano uprawnienie",
   "ng_notify_permission_denied": "Odmówiono uprawnienia",
@@ -3275,7 +3275,7 @@
   "appearance_send_to_the_open_chat": "Wyślij do otwartego czatu",
   "appearance_tour_theme_body": "Zaimportuj motyw kolorów VS Code z pliku na tym urządzeniu, a potem wybierz wariant, który chcesz zachować.",
   "appearance_tour_fonts_title": "Czcionki do czytania",
-  "appearance_tour_fonts_body": "Proza w czacie i kod w terminalu używają osobnych krojów dołączonych do Ares.",
+  "appearance_tour_fonts_body": "Proza w czacie i kod w terminalu używają osobnych krojów dołączonych do Odin.",
   "appearance_tour_direction_title": "Kierunek transkrypcji",
   "appearance_tour_direction_body": "Zostaw to na automatycznym albo wymuś kierunek transkrypcji od lewej do prawej lub od prawej do lewej.",
   "appearance_tour_pet_title": "Towarzysz",
@@ -3449,7 +3449,7 @@
   "render_widget_invalid": "Nie udało się wysłać tego żądania",
   "render_inspected_image": "Obejrzany obraz",
   "render_contributions": "Kontrybucje",
-  "render_contributions_intro": "Tylko kontrybucje wkompilowane w Ares mogą dodać coś do odpowiedzi. Tekst z czatu nie może żadnej zarejestrować, a przyznanie obowiązuje tylko w tym połączeniu.",
+  "render_contributions_intro": "Tylko kontrybucje wkompilowane w Odin mogą dodać coś do odpowiedzi. Tekst z czatu nie może żadnej zarejestrować, a przyznanie obowiązuje tylko w tym połączeniu.",
   "render_grant_plugin": "Przyznaj {name}",
   "@render_grant_plugin": {
     "placeholders": {
@@ -3484,18 +3484,18 @@
   "custom_headers_label": "Własne nagłówki (opcjonalnie)",
   "custom_headers_helper": "Po jednym w wierszu, np. X-Custom: value. Zabronione nagłówki są odrzucane.",
   "custom_headers_hint": "np. X-Custom-Header: value",
-  "desktop_tray_open": "Otwórz Ares",
+  "desktop_tray_open": "Otwórz Odin",
   "desktop_tray_new_chat": "Nowy czat",
   "desktop_tray_quick_entry": "Szybkie wprowadzanie…",
   "desktop_tray_pause_notifications": "Wstrzymaj powiadomienia",
-  "desktop_tray_quit": "Zakończ Ares",
+  "desktop_tray_quit": "Zakończ Odin",
   "desktop_integration_title": "Integracja z pulpitem",
-  "desktop_tray_setting": "Pokazuj Ares w zasobniku lub na pasku menu",
-  "desktop_tray_setting_help": "Otwórz Ares, zacznij czat, otwórz szybkie wprowadzanie, wstrzymaj powiadomienia lub zakończ z ikony.",
+  "desktop_tray_setting": "Pokazuj Odin w zasobniku lub na pasku menu",
+  "desktop_tray_setting_help": "Otwórz Odin, zacznij czat, otwórz szybkie wprowadzanie, wstrzymaj powiadomienia lub zakończ z ikony.",
   "desktop_close_to_tray_setting": "Działaj dalej w zasobniku po zamknięciu okna",
-  "desktop_tray_unsupported": "Ten pulpit nie ma zasobnika systemowego, z którego Ares może korzystać.",
+  "desktop_tray_unsupported": "Ten pulpit nie ma zasobnika systemowego, z którego Odin może korzystać.",
   "quick_entry_title": "Szybkie wprowadzanie",
-  "quick_entry_hint": "Wpisz prompt dla Aresa…",
+  "quick_entry_hint": "Wpisz prompt dla Odina…",
   "quick_entry_submit": "Wstaw do pola wiadomości",
   "quick_entry_never_sends": "Enter wstawia tekst do pola wiadomości czatu. Nic nie zostanie wysłane, dopóki nie naciśniesz Wyślij.",
   "quick_entry_unavailable": "Nie udało się otworzyć szybkiego wprowadzania. Spróbuj ponownie.",
@@ -3520,7 +3520,7 @@
   "desktop_hotkey_no_modifier": "Dodaj Cmd, Ctrl lub Alt.",
   "desktop_hotkey_super_key": "Klawisz Windows lub Super jest zarezerwowany dla systemu.",
   "desktop_hotkey_reserved": "System używa już tego skrótu.",
-  "desktop_hotkey_in_app": "Ares używa już tego skrótu do akcji „{action}”.",
+  "desktop_hotkey_in_app": "Odin używa już tego skrótu do akcji „{action}”.",
   "@desktop_hotkey_in_app": {
     "placeholders": {
       "action": {
@@ -3530,9 +3530,9 @@
   },
   "desktop_hotkey_change": "Zmień",
   "desktop_hotkey_reset": "Przywróć domyślny",
-  "desktop_panel_setting_mac": "Używaj Aresa z paska menu",
-  "desktop_panel_setting_pc": "Używaj Aresa z zasobnika systemowego",
-  "desktop_panel_setting_help": "Ares zmienia się w małe pole wiadomości. Kliknij ikonę, aby pisać, a pełne okno otwieraj tylko w razie potrzeby.",
+  "desktop_panel_setting_mac": "Używaj Odina z paska menu",
+  "desktop_panel_setting_pc": "Używaj Odina z zasobnika systemowego",
+  "desktop_panel_setting_help": "Odin zmienia się w małe pole wiadomości. Kliknij ikonę, aby pisać, a pełne okno otwieraj tylko w razie potrzeby.",
   "desktop_panel_hotkey_help": "Naciśnij {shortcut} w dowolnym miejscu, aby otworzyć pole wiadomości.",
   "desktop_panel_open_window": "Otwórz pełne okno",
   "desktop_panel_keep_open": "Nie zamykaj",
@@ -3541,7 +3541,7 @@
   "capture_screen_unavailable": "Przechwytywanie ekranu nie jest dostępne na tym pulpicie.",
   "capture_screen_failed": "Nie udało się przechwycić ekranu. Spróbuj ponownie.",
   "capture_permission_title": "Zezwól na nagrywanie ekranu",
-  "capture_permission_body": "Aby przechwycić okno, Ares potrzebuje uprawnienia do nagrywania ekranu. Włącz Ares w Ustawieniach systemowych > Prywatność i bezpieczeństwo > Nagrywanie ekranu, a potem spróbuj ponownie.",
+  "capture_permission_body": "Aby przechwycić okno, Odin potrzebuje uprawnienia do nagrywania ekranu. Włącz Odin w Ustawieniach systemowych > Prywatność i bezpieczeństwo > Nagrywanie ekranu, a potem spróbuj ponownie.",
   "capture_open_settings": "Otwórz Ustawienia systemowe",
   "keep_awake_title": "Nie pozwól komputerowi zasnąć",
   "keep_awake_title_mobile": "Nie wygaszaj ekranu",
@@ -3550,10 +3550,10 @@
   "keep_awake_mode_always": "Zawsze",
   "keep_awake_off_help": "Nigdy nie blokuj usypiania systemu (domyślnie).",
   "keep_awake_while_working_help": "Blokuj usypianie z bezczynności tylko podczas trwania tury agenta.",
-  "keep_awake_always_help": "Blokuj usypianie z bezczynności, gdy Ares jest otwarty na tym urządzeniu.",
+  "keep_awake_always_help": "Blokuj usypianie z bezczynności, gdy Odin jest otwarty na tym urządzeniu.",
   "keep_awake_off_help_mobile": "Pozwól ekranowi wygasać jak zwykle (domyślnie).",
-  "keep_awake_while_working_help_mobile": "Nie wygaszaj ekranu, gdy trwa tura agenta i Ares jest otwarty.",
-  "keep_awake_always_help_mobile": "Nie wygaszaj ekranu, gdy Ares jest otwarty.",
+  "keep_awake_while_working_help_mobile": "Nie wygaszaj ekranu, gdy trwa tura agenta i Odin jest otwarty.",
+  "keep_awake_always_help_mobile": "Nie wygaszaj ekranu, gdy Odin jest otwarty.",
   "ng_token_gateway_has_no_sign_in": "Ten gateway nie ma logowania, więc nie może sprawdzić tokenu wdrożenia. Włącz uwierzytelnianie dashboardu na hoście (lub zaktualizuj Hermesa), a potem spróbuj ponownie.",
   "palette_open": "Paleta poleceń aplikacji",
   "palette_no_matches": "Brak pasujących akcji",
@@ -4218,7 +4218,7 @@
   "ng_bots_stop_human_held": "Ktoś kontroluje ten ekran. Zatrzymanie zakończy jego sesję i zamknie wszystko, co na nim otwarto.",
   "ng_bots_stop_body": "Wszystko otwarte na ekranie bota zostanie zamknięte.",
   "ng_bots_stop_refused": "Odmowa zatrzymania",
-  "ng_bots_take_over_reason": "Przejmij od Ares",
+  "ng_bots_take_over_reason": "Przejmij od Odin",
   "ng_bots_take_over_failed": "Przejmowanie nie powiodło się: {error}",
   "@ng_bots_take_over_failed": {
     "placeholders": {
@@ -6540,9 +6540,9 @@
   "@release_core_fleet_screen_open_this_gateway_on_launch": {
     "description": "Shared fleet screen user interface: Open this gateway on launch"
   },
-  "release_core_fleet_screen_primary_for_ares_does_not_change_the_last": "Główny dla Aresa; nie zmienia ostatnio używanego gatewaya.",
+  "release_core_fleet_screen_primary_for_ares_does_not_change_the_last": "Główny dla Odina; nie zmienia ostatnio używanego gatewaya.",
   "@release_core_fleet_screen_primary_for_ares_does_not_change_the_last": {
-    "description": "Shared fleet screen user interface: Primary for Ares; does not change the last-used gateway."
+    "description": "Shared fleet screen user interface: Primary for Odin; does not change the last-used gateway."
   },
   "release_core_fleet_screen_reconnect_in_fleet_on_launch": "Połącz ponownie we flocie przy starcie",
   "@release_core_fleet_screen_reconnect_in_fleet_on_launch": {
@@ -6576,9 +6576,9 @@
   "@release_core_fleet_updates_screen_update_these_remote_gateways": {
     "description": "Shared fleet updates screen user interface: Update these remote gateways?"
   },
-  "release_core_fleet_updates_screen_this_can_restart_the_backend_and_interrupt_other": "To może uruchomić ponownie backend i przerwać pracę innym użytkownikom. Nie zaktualizuje Aresa.\n\n{gateways}",
+  "release_core_fleet_updates_screen_this_can_restart_the_backend_and_interrupt_other": "To może uruchomić ponownie backend i przerwać pracę innym użytkownikom. Nie zaktualizuje Odina.\n\n{gateways}",
   "@release_core_fleet_updates_screen_this_can_restart_the_backend_and_interrupt_other": {
-    "description": "Shared fleet updates screen user interface: This can restart the backend and interrupt other users. It will not update Ares.\n\n{value1}",
+    "description": "Shared fleet updates screen user interface: This can restart the backend and interrupt other users. It will not update Odin.\n\n{value1}",
     "placeholders": {
       "gateways": {
         "type": "String"
@@ -7911,7 +7911,7 @@
       }
     }
   },
-  "ng_release_notification_foreground": "Ares był na ekranie",
+  "ng_release_notification_foreground": "Odin był na ekranie",
   "@ng_release_notification_foreground": {
     "description": "NextGen recent-notification diagnostic explaining why a foreground reply did not notify.",
     "placeholders": {}
@@ -9159,9 +9159,9 @@
   "@rel_admin_credit_continuation_updated": {
     "description": "Release administration: Credit continuation updated."
   },
-  "rel_admin_this_plan_change_is_not_confirmed_from_ares": "Ta zmiana planu nie jest potwierdzana z Ares.",
+  "rel_admin_this_plan_change_is_not_confirmed_from_ares": "Ta zmiana planu nie jest potwierdzana z Odin.",
   "@rel_admin_this_plan_change_is_not_confirmed_from_ares": {
-    "description": "Release administration: This plan change is not confirmed from Ares."
+    "description": "Release administration: This plan change is not confirmed from Odin."
   },
   "rel_admin_this_change_is_scheduled_confirm_to_apply_it": "Ta zmiana jest zaplanowana. Potwierdź, aby ją zastosować.",
   "@rel_admin_this_change_is_scheduled_confirm_to_apply_it": {
@@ -9969,9 +9969,9 @@
       }
     }
   },
-  "rel_admin_backup_warning": "To nie jest kopia zapasowa ustawień Ares. Zapisz wszystkie profile, sesje i dane uwierzytelniające na {gateway}. Archiwum jest wrażliwe.",
+  "rel_admin_backup_warning": "To nie jest kopia zapasowa ustawień Odin. Zapisz wszystkie profile, sesje i dane uwierzytelniające na {gateway}. Archiwum jest wrażliwe.",
   "@rel_admin_backup_warning": {
-    "description": "Release administration: This is not an Ares settings backup. Save all profiles, sessions and credentials on {gateway}. The archive is sensitive.",
+    "description": "Release administration: This is not an Odin settings backup. Save all profiles, sessions and credentials on {gateway}. The archive is sensitive.",
     "placeholders": {
       "gateway": {
         "type": "String"
@@ -10370,9 +10370,9 @@
   "@rel_admin_files_restored_destination_gateway_needs_attention": {
     "description": "Release administration: Files restored; destination gateway needs attention."
   },
-  "rel_admin_transfer_sign_in": "Zaloguj się do dokładnie jednego zapisanego połączenia Ares dla {origin}, a następnie wróć tutaj.",
+  "rel_admin_transfer_sign_in": "Zaloguj się do dokładnie jednego zapisanego połączenia Odin dla {origin}, a następnie wróć tutaj.",
   "@rel_admin_transfer_sign_in": {
-    "description": "Release administration: Sign in to exactly one saved Ares connection for {origin}, then return here.",
+    "description": "Release administration: Sign in to exactly one saved Odin connection for {origin}, then return here.",
     "placeholders": {
       "origin": {
         "type": "String"
@@ -11476,7 +11476,7 @@
       }
     }
   },
-  "rel_ops_term_open_device_body": "To jest urządzenie Ares, a nie {connection}. Powłoka korzysta z uprawnień aplikacji i startuje w pamięci aplikacji.",
+  "rel_ops_term_open_device_body": "To jest urządzenie Odin, a nie {connection}. Powłoka korzysta z uprawnień aplikacji i startuje w pamięci aplikacji.",
   "@rel_ops_term_open_device_body": {
     "description": "Terminal page: open device body. Preserve server/user placeholder values.",
     "placeholders": {
@@ -11622,9 +11622,9 @@
   "@rel_ops_term_ssh_fingerprint_optional": {
     "description": "SSH terminal dialog: label for the optional host key fingerprint field. Keep SSH/SHA256 protocol notation unchanged."
   },
-  "rel_ops_term_ssh_fingerprint_auto_helper": "Zostaw puste: Ares potwierdzi serwer przez bramkę lub zapyta Cię raz.",
+  "rel_ops_term_ssh_fingerprint_auto_helper": "Zostaw puste: Odin potwierdzi serwer przez bramkę lub zapyta Cię raz.",
   "@rel_ops_term_ssh_fingerprint_auto_helper": {
-    "description": "SSH terminal dialog: helper under the optional fingerprint field explaining it can be left blank. Keep Ares and gateway product terms."
+    "description": "SSH terminal dialog: helper under the optional fingerprint field explaining it can be left blank. Keep Odin and gateway product terms."
   },
   "rel_ops_term_ssh_password": "Hasło SSH (nie jest zapisywane)",
   "@rel_ops_term_ssh_password": {
@@ -11873,9 +11873,9 @@
   },
   "rel_ops_host_update": "Zaktualizuj zdalny Hermes",
   "@rel_ops_host_update": {
-    "description": "Start an update on the remote gateway host, not the Ares client."
+    "description": "Start an update on the remote gateway host, not the Odin client."
   },
-  "rel_ops_host_update_confirmation": "To uruchamia aktualizację w miejscu na hoście gatewaya dla profilu {profile}. Nie aktualizuje Aresa na tym urządzeniu. Sukces potwierdza pasujące pokwitowanie aktualizacji, a nie to, że host pozostaje osiągalny.",
+  "rel_ops_host_update_confirmation": "To uruchamia aktualizację w miejscu na hoście gatewaya dla profilu {profile}. Nie aktualizuje Odina na tym urządzeniu. Sukces potwierdza pasujące pokwitowanie aktualizacji, a nie to, że host pozostaje osiągalny.",
   "@rel_ops_host_update_confirmation": {
     "description": "Remote Hermes update confirmation. Preserve the profile identifier verbatim.",
     "placeholders": {
@@ -11989,7 +11989,7 @@
   "@rel_ops_host_reset": {
     "description": "Remote memory file reset section and confirmation title."
   },
-  "rel_ops_host_reset_confirmation": "Usunąć plik pamięci {targetName} w profilu {profile}? Tego nie można cofnąć z Aresa.",
+  "rel_ops_host_reset_confirmation": "Usunąć plik pamięci {targetName} w profilu {profile}? Tego nie można cofnąć z Odina.",
   "@rel_ops_host_reset_confirmation": {
     "description": "Destructive remote memory reset warning. Preserve the target token (memory, user or all) and profile identifier.",
     "placeholders": {
@@ -12017,7 +12017,7 @@
   "@rel_ops_host_share_not_redacted": {
     "description": "Diagnostic sharing is blocked without server confirmation of redaction."
   },
-  "rel_ops_host_scope": "Te elementy sterują zdalnym gatewayem {connection} dla profilu {profile} — nie tym urządzeniem i nie aktualizacją klienta Ares.",
+  "rel_ops_host_scope": "Te elementy sterują zdalnym gatewayem {connection} dla profilu {profile} — nie tym urządzeniem i nie aktualizacją klienta Odin.",
   "@rel_ops_host_scope": {
     "description": "Explain that controls target the named remote connection and profile, never this device. Preserve the connection label and profile identifier.",
     "placeholders": {
@@ -12461,7 +12461,7 @@
   "@rel_svc_push_no_transport_detected": {
     "description": "Empty mobile-push transport list guidance."
   },
-  "rel_svc_push_channel_turns_name": "Ares: tury",
+  "rel_svc_push_channel_turns_name": "Odin: tury",
   "@rel_svc_push_channel_turns_name": {
     "description": "OS notification channel name for completed turns."
   },
@@ -12469,7 +12469,7 @@
   "@rel_svc_push_channel_turns_description": {
     "description": "OS notification channel description for completed turns."
   },
-  "rel_svc_push_channel_attention_name": "Ares: uwaga",
+  "rel_svc_push_channel_attention_name": "Odin: uwaga",
   "@rel_svc_push_channel_attention_name": {
     "description": "OS notification channel name for requests needing attention."
   },
@@ -12477,7 +12477,7 @@
   "@rel_svc_push_channel_attention_description": {
     "description": "OS notification channel description for attention requests."
   },
-  "rel_svc_push_channel_background_name": "Ares: tło",
+  "rel_svc_push_channel_background_name": "Odin: tło",
   "@rel_svc_push_channel_background_name": {
     "description": "OS notification channel name for background work."
   },
@@ -12485,7 +12485,7 @@
   "@rel_svc_push_channel_background_description": {
     "description": "OS notification channel description for background work."
   },
-  "rel_svc_push_channel_notices_name": "Ares: komunikaty",
+  "rel_svc_push_channel_notices_name": "Odin: komunikaty",
   "@rel_svc_push_channel_notices_name": {
     "description": "OS notification channel name for credit and plugin notices."
   },
@@ -12716,7 +12716,7 @@
   "@rel_svc_backup_search_not_supported": {
     "description": "Dashboard does not support remote session search."
   },
-  "rel_svc_backup_search_redirected": "Dashboard przekierował wyszukiwanie sesji (HTTP {statusCode}). Ares nie podąża za przekierowaniami z zapisanymi danymi logowania; sprawdź adres połączenia.",
+  "rel_svc_backup_search_redirected": "Dashboard przekierował wyszukiwanie sesji (HTTP {statusCode}). Odin nie podąża za przekierowaniami z zapisanymi danymi logowania; sprawdź adres połączenia.",
   "@rel_svc_backup_search_redirected": {
     "description": "Session search refused an HTTP redirect to protect saved credentials.",
     "placeholders": {
@@ -13238,10 +13238,10 @@
     }
   },
   "fleet_managed_ssh_title": "SSH zarządzane przez gateway",
-  "fleet_managed_ssh_intro": "Zarządzaj hostami SSH zapisanymi już na tym gatewayu, z dowolnego urządzenia. Hermes musi być już zainstalowany na zdalnym hoście. To uruchamia lub podłącza należącą do ciebie zdalną usługę, a nie połączenie czatu Ares. Zarządzane aktualizacje i odzyskiwanie są dostępne tylko w natywnej aplikacji Desktop.",
+  "fleet_managed_ssh_intro": "Zarządzaj hostami SSH zapisanymi już na tym gatewayu, z dowolnego urządzenia. Hermes musi być już zainstalowany na zdalnym hoście. To uruchamia lub podłącza należącą do ciebie zdalną usługę, a nie połączenie czatu Odin. Zarządzane aktualizacje i odzyskiwanie są dostępne tylko w natywnej aplikacji Desktop.",
   "fleet_managed_ssh_read": "Odczytaj zapisane hosty SSH",
-  "fleet_managed_ssh_trust": "Przy pierwszym połączeniu gateway zaufa kluczowi SSH tego hosta i go zapamięta. Późniejsza zmiana klucza zostanie zgłoszona i zablokowana. Gateway nie podaje odcisku klucza, więc Ares nie może go wyświetlić ani zapisać. Kontynuuj tylko wtedy, gdy ufasz temu pierwszemu połączeniu.",
-  "fleet_managed_ssh_changed": "Klucz SSH tego hosta uległ zmianie. Połączenie zablokowane. Osoba mająca dostęp do hosta gatewaya musi samodzielnie zweryfikować odcisk nowego klucza i usunąć tam stary zaufany klucz. Spróbuj ponownie dopiero po tej weryfikacji i naprawie. Ares nie zastępuje zaufanego klucza.",
+  "fleet_managed_ssh_trust": "Przy pierwszym połączeniu gateway zaufa kluczowi SSH tego hosta i go zapamięta. Późniejsza zmiana klucza zostanie zgłoszona i zablokowana. Gateway nie podaje odcisku klucza, więc Odin nie może go wyświetlić ani zapisać. Kontynuuj tylko wtedy, gdy ufasz temu pierwszemu połączeniu.",
+  "fleet_managed_ssh_changed": "Klucz SSH tego hosta uległ zmianie. Połączenie zablokowane. Osoba mająca dostęp do hosta gatewaya musi samodzielnie zweryfikować odcisk nowego klucza i usunąć tam stary zaufany klucz. Spróbuj ponownie dopiero po tej weryfikacji i naprawie. Odin nie zastępuje zaufanego klucza.",
   "fleet_managed_ssh_disconnect_warning": "Odłączyć tunel SSH i zatrzymać zdalną usługę należącą do tego gatewaya? Może to przerwać pracę innych klientów korzystających z tej usługi.",
   "fleet_managed_ssh_verify": "Zweryfikuj klucz samodzielnie",
   "fleet_managed_ssh_pending": "Czekam na gateway: {seconds} s. Opuszczenie tej strony nie anuluje bootstrapu. Jeśli żądanie się nie powiedzie, sprawdź status przed ponowną próbą.",
@@ -13321,13 +13321,13 @@
   "@git_review_scope_incomplete": {
     "description": "Git review: a whole-list action was refused because some rows could not be shown."
   },
-  "release_chat_queued_prompt_delivery_uncertain": "Połączenie zerwało się podczas wysyłania promptu z kolejki. Ares sprawdza, czy Hermes go odebrał, i nie wyśle go ponownie, dopóki to nie zostanie ustalone.",
+  "release_chat_queued_prompt_delivery_uncertain": "Połączenie zerwało się podczas wysyłania promptu z kolejki. Odin sprawdza, czy Hermes go odebrał, i nie wyśle go ponownie, dopóki to nie zostanie ustalone.",
   "@release_chat_queued_prompt_delivery_uncertain": {
     "description": "Classic chat notice when a queued prompt was sent but the connection dropped before Hermes acknowledged it; the prompt is held, not resent, until recovery shows whether it ran."
   },
   "release_core_client_held_queue_bar_delivery_uncertain": "Sprawdzanie, czy ten prompt został odebrany",
   "@release_core_client_held_queue_bar_delivery_uncertain": {
-    "description": "Queued-prompt row status and disabled send tooltip while Ares checks whether an interrupted send reached Hermes."
+    "description": "Queued-prompt row status and disabled send tooltip while Odin checks whether an interrupted send reached Hermes."
   },
   "release_chat_queued_prompt_resend_uncertain": "Ten prompt mógł już dotrzeć do Hermesa. Ponowne wysłanie może uruchomić go dwukrotnie.",
   "@release_chat_queued_prompt_resend_uncertain": {
@@ -13390,21 +13390,21 @@
   "@notification_connection_missing": {
     "description": "Snackbar when a tapped notification names a saved connection that has since been removed."
   },
-  "whats_new_title": "Co nowego w Ares",
+  "whats_new_title": "Co nowego w Odin",
   "whats_new_dismiss": "Rozumiem",
   "whats_new_501_sidebar": "Przesunięcie wstecz od lewej krawędzi otwiera teraz pasek boczny i pozostawia go otwartym.",
-  "whats_new_501_popup": "Po każdej aktualizacji Ares pokazuje teraz, co się zmieniło.",
+  "whats_new_501_popup": "Po każdej aktualizacji Odin pokazuje teraz, co się zmieniło.",
   "whats_new_520_picker": "Selektor modeli ma nowy wygląd: wypukłe klawisze wsuwają się na ekran, po pięć modeli naraz, plus wyszukiwanie dowolnego modelu.",
   "whats_new_520_widgets": "Widgety w odpowiedziach działają teraz na żywo w czacie, zamiast wyświetlać się jako zwykły tekst.",
   "whats_new_520_widgets_browser": "Widgety w odpowiedziach można teraz otwierać w przeglądarce, na żywo.",
   "whats_new_520_context": "Wskaźnik kontekstu to teraz grubszy pasek z ruchomym polem gwiazd, ze słowem Kontekst i procentem w środku.",
-  "whats_new_520_local_hermes": "Ares może teraz zainstalować i uruchomić Hermesa na tym komputerze, z lokalnymi modelami. Znajdziesz to w sekcji Uruchom Hermesa na tym komputerze przy dodawaniu połączenia lub w Ustawieniach.",
+  "whats_new_520_local_hermes": "Odin może teraz zainstalować i uruchomić Hermesa na tym komputerze, z lokalnymi modelami. Znajdziesz to w sekcji Uruchom Hermesa na tym komputerze przy dodawaniu połączenia lub w Ustawieniach.",
   "whats_new_520_install_game": "Instalacje i pobierania modeli pokazują postęp, a w oczekiwaniu można zagrać w małą grę o deskorolce.",
   "whats_new_520_agents": "Agenci mają nowe miejsce na pasku bocznym. Każdy agent nosi medalion greckiego boga, który wybierasz przy tworzeniu lub w opcji Zmień awatar, a dotknięcie otwiera jego czat.",
   "whats_new_520_skate": "Deskorolka, gra na jeden przycisk, jest w sekcji Więcej.",
   "whats_new_521_agents_status": "Awatary agentów pokazują teraz, co robi każdy agent: zielona poświata podczas pracy, żółta, gdy czeka na ciebie, i czerwona, gdy jego ostatnia tura się nie powiodła. Czat agenta pokazuje u góry jego awatar, nazwę i status.",
   "whats_new_521_agents_setup": "Wybierz model agenta na kole modeli, a jego awatar boga przy tworzeniu lub edycji.",
-  "whats_new_521_bubbles": "Bąbelki agentów: włącz je w Ustawieniach, a przypięci agenci pozostają na ekranie jako bąbelki czatu, gdy Ares jest zminimalizowany. Dotknij bąbelka, aby szybko porozmawiać, nie przerywając tego, co robisz.",
+  "whats_new_521_bubbles": "Bąbelki agentów: włącz je w Ustawieniach, a przypięci agenci pozostają na ekranie jako bąbelki czatu, gdy Odin jest zminimalizowany. Dotknij bąbelka, aby szybko porozmawiać, nie przerywając tego, co robisz.",
   "whats_new_521_local_models": "Modele lokalne: można anulować pobieranie, drugie dotknięcie informuje, że model już się pobiera, Gemma 4 E2B korzysta teraz z narzędzi, licznik prędkości działa, a Hermes aktualizuje się na miejscu z restartem trwającym tylko kilka sekund.",
   "whats_new_521_genui": "Karty z tablic GenUI Hermesa pokazują się w czacie, a odpowiedzi mogą mieć zwijane sekcje.",
   "whats_new_521_highlights": "Nowe ustawienie czatu wyłącza wyróżnianie czatów z nieprzeczytanymi odpowiedziami. Czaty czekające na twoją odpowiedź i uruchomione czaty pozostają oznaczone.",
@@ -13413,10 +13413,10 @@
   "whats_new_522_fallbacks": "Przypisz każdemu agentowi własne modele zastępcze przy tworzeniu i edycji profilu. Są próbowane kolejno, gdy model agenta jest niedostępny.",
   "whats_new_522_fixes": "Karta Pokoje ponownie wczytuje pokoje, a etykieta Klonuj z profilu nie jest już ukryta przy tworzeniu agenta.",
   "whats_new_523_mentions": "Wpisz @ na dowolnym czacie, aby oznaczyć agenta. Agenci są teraz na początku, z awatarem i stanem na żywo, a lista pokazuje więcej wierszy przy otwartej klawiaturze.",
-  "whats_new_524_questions": "Pytania agenta nie znikają już po powrocie do Ares, a długie odpowiedzi są zawijane, aby można było przeczytać każde słowo.",
+  "whats_new_524_questions": "Pytania agenta nie znikają już po powrocie do Odin, a długie odpowiedzi są zawijane, aby można było przeczytać każde słowo.",
   "whats_new_512_slider": "Przeciągnięcie suwaka wysiłku myślenia na dowolny koniec nie zastępuje już selektora modeli szarym polem.",
-  "whats_new_511_links": "Linki do plików w odpowiedziach otwierają się teraz w Ares, zamiast prosić o inną aplikację. Linki e-mail i telefoniczne też działają.",
-  "whats_new_510_nextgen": "Ares używa teraz interfejsu NextGen wszędzie. Tryb klasyczny został usunięty.",
+  "whats_new_511_links": "Linki do plików w odpowiedziach otwierają się teraz w Odin, zamiast prosić o inną aplikację. Linki e-mail i telefoniczne też działają.",
+  "whats_new_510_nextgen": "Odin używa teraz interfejsu NextGen wszędzie. Tryb klasyczny został usunięty.",
   "whats_new_510_picker": "Nowe koło wyboru modelu: obróć do providera, dotknij go, a potem wybierz model. Wstecz wraca do providerów.",
   "whats_new_510_slider": "Suwak wysiłku myślenia jest wyższy, z animowanym polem gwiazd, które przyspiesza wraz ze wzrostem wysiłku.",
   "whats_new_510_notifications": "Ustawienia powiadomień mieszczą się teraz na jednej stronie, a Android może odbierać push z serwera przez konektor Hermes Mobile.",
@@ -13462,7 +13462,7 @@
   "ng_local_run_on_device": "Uruchom Hermesa na tym urządzeniu",
   "ng_local_run_on_device_subtitle": "Eksperymentalny czat offline z modelem na urządzeniu. Bez awaryjnego przejścia do chmury.",
   "ng_local_experimental_badge": "Eksperymentalne · Czat podstawowy",
-  "ng_local_experimental_notice": "Eksperymentalny, tekstowy czat lokalny bez narzędzi agenta i trybu myślenia. Działa tylko, gdy Ares jest na pierwszym planie, i nigdy nie przechodzi awaryjnie na modele w chmurze ani zdalne.",
+  "ng_local_experimental_notice": "Eksperymentalny, tekstowy czat lokalny bez narzędzi agenta i trybu myślenia. Działa tylko, gdy Odin jest na pierwszym planie, i nigdy nie przechodzi awaryjnie na modele w chmurze ani zdalne.",
   "ng_local_single_model_notice": "Ta eksperymentalna kompilacja obsługuje tylko jeden przypięty model (bez katalogu modeli i wyszukiwania). Logowanie do Hugging Face nie jest wymagane.",
   "ng_local_runtime_section": "Runtime i pochodzenie",
   "ng_local_fork_commit": "Fork Hermesa",
@@ -13500,7 +13500,7 @@
   "ng_connector_unpair": "Rozłącz parowanie",
   "ng_connector_pairing": "Parowanie…",
   "ng_connector_relay_missing": "Przekaźnik offline",
-  "ng_connector_relay_missing_hint": "Przekaźnik push Ares nie działa na serwerze. Zainstaluj go za pomocą {command}",
+  "ng_connector_relay_missing_hint": "Przekaźnik push Odin nie działa na serwerze. Zainstaluj go za pomocą {command}",
   "@ng_connector_relay_missing_hint": {
     "placeholders": {
       "command": {
@@ -13526,7 +13526,7 @@
   "ng_connector_checking": "Sprawdzanie",
   "ng_connector_paired": "Sparowano",
   "ng_connector_not_paired": "Niesparowano",
-  "ng_connector_not_paired_hint": "Sparuj ten telefon, aby otrzymywać powiadomienia z serwera, nawet gdy Ares jest zamknięty.",
+  "ng_connector_not_paired_hint": "Sparuj ten telefon, aby otrzymywać powiadomienia z serwera, nawet gdy Odin jest zamknięty.",
   "ng_connector_missing": "Niezainstalowany",
   "ng_connector_unavailable": "Niedostępne",
   "ng_connector_plugin_page": "Strona wtyczki",
@@ -13610,10 +13610,10 @@
   "ng_local_unsupported_message": "Lokalny Hermes nie jest dostępny w tej wersji ani na tym urządzeniu.",
   "ng_local_badge_on_device": "Na urządzeniu",
   "ng_local_full_subtitle": "Uruchom Hermesa na tym telefonie. Rozmawiaj offline z modelem na urządzeniu albo podłącz providera w chmurze, aby korzystać z narzędzi.",
-  "ng_local_full_notice": "Hermes działa na tym urządzeniu wraz ze swoimi narzędziami. Model na urządzeniu obsługuje tylko tekst i działa tylko przy otwartym Aresie; modele w chmurze mogą używać narzędzi i pracować w tle.",
+  "ng_local_full_notice": "Hermes działa na tym urządzeniu wraz ze swoimi narzędziami. Model na urządzeniu obsługuje tylko tekst i działa tylko przy otwartym Odinie; modele w chmurze mogą używać narzędzi i pracować w tle.",
   "ng_local_greeting_checking": "Hermes działa na tym urządzeniu.",
   "ng_local_greeting_provider_required": "Nie skonfigurowano modelu. Podłącz providera w chmurze przed rozpoczęciem czatu albo pobierz model na urządzenie w ustawieniach lokalnego Hermesa.",
-  "ng_local_greeting_on_device": "Ten czat korzysta z modelu na urządzeniu: tylko tekst, bez narzędzi, i działa tylko przy otwartym Aresie. Wybierz model w chmurze, aby używać narzędzi.",
+  "ng_local_greeting_on_device": "Ten czat korzysta z modelu na urządzeniu: tylko tekst, bez narzędzi, i działa tylko przy otwartym Odinie. Wybierz model w chmurze, aby używać narzędzi.",
   "ng_local_greeting_tools": "{model} może tu używać narzędzi: {toolsets}.",
   "@ng_local_greeting_tools": {
     "description": "Empty-chat greeting on the on-device Hermes account. model is a model id; toolsets is a comma-separated list of enabled tool set names from the server.",
@@ -13656,7 +13656,7 @@
   "ng_model_badge_no_tools": "Brak narzędzi",
   "ng_cloud_providers": "Providerzy w chmurze",
   "ng_cloud_providers_subtitle": "Klucze API i logowanie do providerów dla Hermesa na tym urządzeniu",
-  "ng_cloud_providers_intro": "Dodaj klucz lub zaloguj się, aby Hermes na tym urządzeniu mógł korzystać z modeli w chmurze. To, co wpiszesz, trafia prosto do Hermesa na tym urządzeniu; Ares nie zachowuje kopii.",
+  "ng_cloud_providers_intro": "Dodaj klucz lub zaloguj się, aby Hermes na tym urządzeniu mógł korzystać z modeli w chmurze. To, co wpiszesz, trafia prosto do Hermesa na tym urządzeniu; Odin nie zachowuje kopii.",
   "ng_cloud_api_keys": "Klucze API",
   "ng_cloud_key_saved": "Zapisano",
   "ng_cloud_key_not_set": "Nie ustawiono",
@@ -13699,19 +13699,19 @@
   "ng_onboarding_cloud_connect": "Podłącz providera w chmurze",
   "ng_onboarding_cloud_skip": "Pomiń teraz",
   "ng_local_background_title": "Praca w tle dla modeli w chmurze",
-  "ng_local_background_subtitle": "Czaty z modelami w chmurze działają dalej i pokazują powiadomienie po opuszczeniu Aresa. Model na urządzeniu działa tylko przy otwartym Aresie.",
-  "ng_local_background_permission_denied": "Zezwól Aresowi na powiadomienia, aby mógł pracować w tle.",
+  "ng_local_background_subtitle": "Czaty z modelami w chmurze działają dalej i pokazują powiadomienie po opuszczeniu Odina. Model na urządzeniu działa tylko przy otwartym Odinie.",
+  "ng_local_background_permission_denied": "Zezwól Odinowi na powiadomienia, aby mógł pracować w tle.",
   "ng_local_background_unavailable": "Ta wersja nie potrafi jeszcze utrzymać Hermesa w tle.",
   "ng_local_background_failed": "Nie udało się zmienić działania w tle. Spróbuj ponownie.",
   "ng_phone_use_title": "Użycie telefonu",
   "ng_phone_use_settings_subtitle": "Pozwól Hermesowi (na tym telefonie lub na zdalnym serwerze) używać tego telefonu",
   "ng_phone_use_search_terms": "użycie telefonu ułatwienia dostępu ekran dotknięcie wpisywanie kalendarz kontakty zdalny serwer",
-  "ng_phone_use_unavailable": "Użycie telefonu nie jest dostępne na tym urządzeniu ani w tej wersji Aresa.",
+  "ng_phone_use_unavailable": "Użycie telefonu nie jest dostępne na tym urządzeniu ani w tej wersji Odina.",
   "ng_phone_use_save_failed": "Nie udało się zapisać ustawień użycia telefonu.",
   "ng_phone_use_intro_heading": "Pozwól Hermesowi używać tego telefonu",
-  "ng_phone_use_intro_body": "Hermes może czytać ekran, dotykać i wpisywać tekst za ciebie oraz korzystać z twojego kalendarza, kontaktów, szkiców SMS i połączeń, alarmów, lokalizacji, powiadomień i schowka: tylko gdy ta opcja jest włączona, tylko w kategoriach, na które pozwolisz, i pyta przed każdą zmianą. Nigdy nie czyta ani nie wpisuje haseł i nigdy nie działa wewnątrz Aresa.",
+  "ng_phone_use_intro_body": "Hermes może czytać ekran, dotykać i wpisywać tekst za ciebie oraz korzystać z twojego kalendarza, kontaktów, szkiców SMS i połączeń, alarmów, lokalizacji, powiadomień i schowka: tylko gdy ta opcja jest włączona, tylko w kategoriach, na które pozwolisz, i pyta przed każdą zmianą. Nigdy nie czyta ani nie wpisuje haseł i nigdy nie działa wewnątrz Odina.",
   "ng_phone_use_intro_body_ios": "Hermes może sprawdzać twój kalendarz i kontakty, używać twojej lokalizacji, otwierać linki i aplikacje, tworzyć szkice wiadomości i połączeń oraz korzystać ze schowka: tylko gdy ta opcja jest włączona, tylko w kategoriach, na które pozwolisz, i pyta przed każdą zmianą.",
-  "ng_phone_use_play_note": "Wersja Aresa z Google Play nie obejmuje czytania ani sterowania ekranem.",
+  "ng_phone_use_play_note": "Wersja Odina z Google Play nie obejmuje czytania ani sterowania ekranem.",
   "ng_phone_use_intro_servers": "Hermes na urządzeniu: działa od razu, nic nie trzeba instalować. Ma już poprawkę client-toolsets i wtyczkę ares_phone.\nZdalny serwer Hermesa: wymaga poprawki client-toolsets i wtyczki ares_phone na serwerze.",
   "ng_phone_use_intro_servers_ios": "Zdalny serwer Hermesa: wymaga poprawki client-toolsets i wtyczki ares_phone na serwerze.",
   "ng_phone_use_remote_guide_link": "Jak skonfigurować użycie telefonu na zdalnym serwerze Hermesa",
@@ -13729,7 +13729,7 @@
   "ng_phone_use_status_on": "Włączone",
   "ng_phone_use_status_granted": "Przyznano",
   "ng_phone_use_access_a11y_title": "Usługa ułatwień dostępu",
-  "ng_phone_use_access_a11y_fix": "Wymagane do czytania i sterowania ekranem. Włącz „Ares phone use”.",
+  "ng_phone_use_access_a11y_fix": "Wymagane do czytania i sterowania ekranem. Włącz „Odin phone use”.",
   "ng_phone_use_access_notifications_title": "Dostęp do powiadomień",
   "ng_phone_use_access_notifications_fix": "Opcjonalne: potrzebne tylko do czytania powiadomień.",
   "ng_phone_use_access_calendar_title": "Uprawnienie do kalendarza",
@@ -13763,17 +13763,17 @@
   "ng_phone_use_cat_clipboard_title": "Schowek",
   "ng_phone_use_cat_clipboard_desc": "Czytanie i kopiowanie tekstu",
   "ng_phone_use_disclosure_accessibility_title": "Informacja o dostępie do ułatwień dostępu",
-  "ng_phone_use_disclosure_accessibility_body": "Gdy poprosisz Hermesa o odczytanie lub sterowanie ekranem, Ares korzysta z ułatwień dostępu Androida, aby odczytać tekst na ekranie, elementy interaktywne, nazwę aplikacji na pierwszym planie oraz (na żądanie) zrzuty ekranu, a także wykonać w twoim imieniu dotknięcia, wpisywanie, przesunięcia, przewijanie i nawigację. Pola haseł i ekrany samego Aresa są zawsze blokowane.",
+  "ng_phone_use_disclosure_accessibility_body": "Gdy poprosisz Hermesa o odczytanie lub sterowanie ekranem, Odin korzysta z ułatwień dostępu Androida, aby odczytać tekst na ekranie, elementy interaktywne, nazwę aplikacji na pierwszym planie oraz (na żądanie) zrzuty ekranu, a także wykonać w twoim imieniu dotknięcia, wpisywanie, przesunięcia, przewijanie i nawigację. Pola haseł i ekrany samego Odina są zawsze blokowane.",
   "ng_phone_use_disclosure_notifications_title": "Informacja o dostępie do powiadomień",
-  "ng_phone_use_disclosure_notifications_body": "Gdy poprosisz Hermesa o sprawdzenie powiadomień, Ares odczytuje bieżące aktywne powiadomienia. Powiadomienia nigdy nie są buforowane ani zbierane w tle.",
+  "ng_phone_use_disclosure_notifications_body": "Gdy poprosisz Hermesa o sprawdzenie powiadomień, Odin odczytuje bieżące aktywne powiadomienia. Powiadomienia nigdy nie są buforowane ani zbierane w tle.",
   "ng_phone_use_disclosure_calendar_title": "Informacja o dostępie do kalendarza",
-  "ng_phone_use_disclosure_calendar_body": "Gdy poprosisz Hermesa o sprawdzenie harmonogramu, Ares odczytuje wydarzenia z kalendarza urządzenia (tylko do odczytu; utworzenie wydarzenia otwiera aplikację kalendarza, abyś zapisał je sam).",
+  "ng_phone_use_disclosure_calendar_body": "Gdy poprosisz Hermesa o sprawdzenie harmonogramu, Odin odczytuje wydarzenia z kalendarza urządzenia (tylko do odczytu; utworzenie wydarzenia otwiera aplikację kalendarza, abyś zapisał je sam).",
   "ng_phone_use_disclosure_contacts_title": "Informacja o dostępie do kontaktów",
-  "ng_phone_use_disclosure_contacts_body": "Gdy poprosisz Hermesa o znalezienie kontaktu, Ares przeszukuje nazwy kontaktów, numery telefonów i adresy e-mail na twoim urządzeniu.",
+  "ng_phone_use_disclosure_contacts_body": "Gdy poprosisz Hermesa o znalezienie kontaktu, Odin przeszukuje nazwy kontaktów, numery telefonów i adresy e-mail na twoim urządzeniu.",
   "ng_phone_use_disclosure_location_title": "Informacja o dostępie do lokalizacji",
-  "ng_phone_use_disclosure_location_body": "Gdy poprosisz Hermesa o twoją lokalizację, Ares odczytuje ostatnią znaną lokalizację urządzenia (bez włączania ciągłego śledzenia GPS).",
-  "ng_phone_use_disclosure_location_body_ios": "Gdy poprosisz Hermesa o twoją lokalizację, Ares pobiera jednorazowy odczyt lokalizacji, gdy aplikacja jest używana (bez ciągłego śledzenia i śledzenia w tle).",
-  "ng_phone_use_disclosure_usage_note": "Jak wykorzystywane są te dane: dostęp do nich następuje tylko wtedy, gdy użycie telefonu i dana kategoria są włączone, i tylko gdy jest potrzebny do wykonania twojego polecenia. Dane są wysyłane wyłącznie do serwera Hermesa, z którym się połączyłeś (albo przetwarzane na urządzeniu przez twojego lokalnego Hermesa), i Ares nie udostępnia ich podmiotom trzecim.",
+  "ng_phone_use_disclosure_location_body": "Gdy poprosisz Hermesa o twoją lokalizację, Odin odczytuje ostatnią znaną lokalizację urządzenia (bez włączania ciągłego śledzenia GPS).",
+  "ng_phone_use_disclosure_location_body_ios": "Gdy poprosisz Hermesa o twoją lokalizację, Odin pobiera jednorazowy odczyt lokalizacji, gdy aplikacja jest używana (bez ciągłego śledzenia i śledzenia w tle).",
+  "ng_phone_use_disclosure_usage_note": "Jak wykorzystywane są te dane: dostęp do nich następuje tylko wtedy, gdy użycie telefonu i dana kategoria są włączone, i tylko gdy jest potrzebny do wykonania twojego polecenia. Dane są wysyłane wyłącznie do serwera Hermesa, z którym się połączyłeś (albo przetwarzane na urządzeniu przez twojego lokalnego Hermesa), i Odin nie udostępnia ich podmiotom trzecim.",
   "ng_phone_use_disclosure_not_now": "Nie teraz",
   "ng_phone_use_disclosure_agree": "Zgadzam się i kontynuuj",
   "ng_phone_use_remote_guide_title": "Konfiguracja zdalnego serwera",
@@ -13975,10 +13975,10 @@
   "ng_desktop_local_connect_this_mac_not_found": "Nie znaleziono dashboardu Hermesa na localhost, port 9119. Najpierw uruchom Hermesa na tym komputerze, a potem spróbuj ponownie.",
   "ng_desktop_local_connect_this_mac_found": "Znaleziono Hermesa na localhost, port 9119.",
   "ng_desktop_local_hermes_section": "Hermes na tym komputerze",
-  "ng_desktop_local_notice": "Ares zarządza prywatną instalacją Hermesa we własnym folderze, oddzielnie od istniejącej konfiguracji Hermesa na tym komputerze.",
+  "ng_desktop_local_notice": "Odin zarządza prywatną instalacją Hermesa we własnym folderze, oddzielnie od istniejącej konfiguracji Hermesa na tym komputerze.",
   "ng_desktop_local_checking": "Sprawdzam instalację lokalnego Hermesa…",
   "ng_desktop_local_not_installed": "Niezainstalowany",
-  "ng_desktop_local_not_installed_body": "Pobierz i zainstaluj najnowsze oficjalne wydanie Hermesa w prywatnym folderze Aresa.",
+  "ng_desktop_local_not_installed_body": "Pobierz i zainstaluj najnowsze oficjalne wydanie Hermesa w prywatnym folderze Odina.",
   "ng_desktop_local_install": "Zainstaluj Hermesa",
   "ng_desktop_local_installing": "Instalowanie Hermesa…",
   "ng_desktop_local_updating": "Aktualizowanie Hermesa…",
@@ -14223,12 +14223,12 @@
   "ng_sidebar_agents_empty": "Nie ma jeszcze agentów",
   "ng_sidebar_agents_load_failed": "Nie udało się wczytać agentów",
   "ng_agent_browser_title": "Przeglądarka agenta",
-  "ng_agent_browser_settings_subtitle": "Pozwól Hermes otwierać i obsługiwać strony w Ares na Twoich oczach",
+  "ng_agent_browser_settings_subtitle": "Pozwól Hermes otwierać i obsługiwać strony w Odin na Twoich oczach",
   "ng_agent_browser_search_terms": "agent przeglądarka webview podgląd kliknij wpisz automatyzacja",
   "ng_auto_notifications_title": "Powiadomienia o wiadomościach w Android Auto",
-  "ng_auto_notifications_hint": "Gdy Android Auto jest połączone, odpowiedzi trafiają do samochodu, są odczytywane na głos i można na nie odpowiedzieć głosem — nawet gdy Ares jest otwarty na tym telefonie.",
+  "ng_auto_notifications_hint": "Gdy Android Auto jest połączone, odpowiedzi trafiają do samochodu, są odczytywane na głos i można na nie odpowiedzieć głosem — nawet gdy Odin jest otwarty na tym telefonie.",
   "ng_auto_notifications_search_terms": "android auto samochód jazda wiadomości czytanie na głos odpowiedź głosowa powiadomienia",
-  "ng_agent_browser_settings_desc": "Hermes może otwierać strony w Ares, czytać je oraz klikać i pisać na nich na Twoich oczach. Strony korzystają z własnej pamięci przeglądarki Ares na tym urządzeniu. Hermes nigdy nie widzi haseł ani pól kart płatniczych, a Ty możesz przejąć sterowanie w dowolnej chwili.",
+  "ng_agent_browser_settings_desc": "Hermes może otwierać strony w Odin, czytać je oraz klikać i pisać na nich na Twoich oczach. Strony korzystają z własnej pamięci przeglądarki Odin na tym urządzeniu. Hermes nigdy nie widzi haseł ani pól kart płatniczych, a Ty możesz przejąć sterowanie w dowolnej chwili.",
   "ng_agent_browser_not_available_linux": "Niedostępne w systemie Linux",
   "ng_agent_browser_clear_data": "Wyczyść dane przeglądania",
   "ng_agent_browser_clear_data_subtitle": "Usuń pliki cookie i dane witryn zapisane przez przeglądarkę agenta na tym urządzeniu",
@@ -14252,7 +14252,7 @@
   "ng_agent_browser_edit_url": "Edytuj adres",
   "ng_agent_browser_activity_title": "Aktywność agenta",
   "ng_agent_browser_activity_empty": "Brak działań agenta na tej stronie.",
-  "ng_agent_browser_consent_title": "Hermes chce otworzyć stronę w Ares",
+  "ng_agent_browser_consent_title": "Hermes chce otworzyć stronę w Odin",
   "ng_agent_browser_consent_body": "Włącz przeglądarkę agenta, aby Hermes mógł otwierać i obsługiwać strony obok czatu. Hasła i pola kart płatniczych pozostają ukryte, a Ty możesz przejąć sterowanie w dowolnej chwili.",
   "ng_agent_browser_consent_turn_on": "Włącz przeglądarkę agenta",
   "ng_agent_browser_consent_not_now": "Nie teraz",
@@ -14302,7 +14302,7 @@
   "ng_host_browser_dock_using": "Hermes używa swojej przeglądarki",
   "ng_host_browser_install": "Zainstaluj na tym serwerze",
   "ng_host_browser_install_confirm_title": "Zainstalować wtyczkę przeglądarki hosta?",
-  "ng_host_browser_install_confirm_body": "Ares poprosi ten serwer Hermes o pobranie wtyczki ares_browser_view z github.com/rusty4444/ares i jej włączenie. Wtyczka dodaje strony, z których Ares odczytuje obraz przeglądarki, chronione logowaniem panelu. Nie dodaje narzędzi i niczego nie zmienia dla modelu.",
+  "ng_host_browser_install_confirm_body": "Odin poprosi ten serwer Hermes o pobranie wtyczki ares_browser_view z github.com/Amaan31/Odin i jej włączenie. Wtyczka dodaje strony, z których Odin odczytuje obraz przeglądarki, chronione logowaniem panelu. Nie dodaje narzędzi i niczego nie zmienia dla modelu.",
   "ng_host_browser_installing": "Instalowanie…",
   "ng_host_browser_install_failed": "Wtyczka nie została zainstalowana.",
   "ng_host_browser_restart_title": "Zainstalowano. Uruchom ponownie, aby zakończyć",
@@ -14311,11 +14311,11 @@
   "ng_host_browser_setup_link": "Skonfiguruj na serwerze",
   "ng_core_handoff_title": "Kończenie zadań grupowych",
   "ng_core_handoff_supported": "Ten połączony serwer obsługuje przekazywanie ukończenia zadań grupowych.",
-  "ng_core_handoff_update": "Wymagana jest aktualizacja Core. Instalacja wtyczki nie doda tej funkcji. Ares nie może jeszcze bezpiecznie zaktualizować tego istniejącego serwera; żadne grupy ani dane nie zostały przeniesione.",
+  "ng_core_handoff_update": "Wymagana jest aktualizacja Core. Instalacja wtyczki nie doda tej funkcji. Odin nie może jeszcze bezpiecznie zaktualizować tego istniejącego serwera; żadne grupy ani dane nie zostały przeniesione.",
   "ng_core_handoff_unknown": "Nie udało się zweryfikować funkcji Core tego serwera. Nie podjęto próby aktualizacji.",
   "ng_server_plugins_title": "Wtyczki serwera",
-  "ng_server_plugins_more_subtitle": "Zainstaluj na swoim Hermes składniki wymagane przez funkcje Ares",
-  "ng_server_plugins_intro": "Te wtyczki działają na Twoim serwerze Hermes. Ares prosi Hermes o pobranie i włączenie wtyczki; nic nie jest instalowane bez potwierdzenia.",
+  "ng_server_plugins_more_subtitle": "Zainstaluj na swoim Hermes składniki wymagane przez funkcje Odin",
+  "ng_server_plugins_intro": "Te wtyczki działają na Twoim serwerze Hermes. Odin prosi Hermes o pobranie i włączenie wtyczki; nic nie jest instalowane bez potwierdzenia.",
   "ng_server_plugins_restart_note": "Jeśli wtyczka nie działa po instalacji, uruchom ponownie bramę w sekcji Host. Ponowne uruchomienie przerywa trwające czaty.",
   "ng_server_plugins_state_on": "Zainstalowana",
   "ng_server_plugins_state_off": "Zainstalowana, wyłączona",
@@ -14329,7 +14329,7 @@
       }
     }
   },
-  "ng_server_plugins_confirm_body": "Ares poprosi ten serwer Hermes o pobranie {name} ze źródła {source} i włączenie.",
+  "ng_server_plugins_confirm_body": "Odin poprosi ten serwer Hermes o pobranie {name} ze źródła {source} i włączenie.",
   "@ng_server_plugins_confirm_body": {
     "placeholders": {
       "name": {
@@ -14348,7 +14348,7 @@
       }
     }
   },
-  "ng_server_plugins_unavailable": "Ten Hermes nie może wyświetlać ani instalować wtyczek z Ares.",
+  "ng_server_plugins_unavailable": "Ten Hermes nie może wyświetlać ani instalować wtyczek z Odin.",
   "ng_server_plugins_also_needed": "Również wymagane",
   "ng_server_plugins_host_browser_for": "Przeglądarka hosta: pokazuje przeglądarkę używaną przez Hermes na swoim komputerze.",
   "ng_server_plugins_camofox_for": "Przeglądarka sterowana przez Hermes, pokazywana w przeglądarce hosta.",
@@ -14356,9 +14356,9 @@
   "ng_server_plugins_mobile_push_for": "Powiadomienia w tle przez UnifiedPush.",
   "ng_server_plugins_mobile_push_note": "Klucz podpisujący i ustawienia serwera. Zobacz instrukcję konfiguracji powiadomień push.",
   "ng_server_plugins_connector_for": "Paruje to urządzenie do powiadomień push.",
-  "ng_server_plugins_connector_note": "Przekaźnik push dostępny dla konektora, na przykład przekaźnik push Ares.",
-  "ng_server_plugins_relay_for": "Dostarcza powiadomienia konektora do Ares.",
-  "ng_server_plugins_relay_note": "Sama usługa przekaźnika, uruchamiana na serwerze przez install.sh z repozytorium Ares.",
+  "ng_server_plugins_connector_note": "Przekaźnik push dostępny dla konektora, na przykład przekaźnik push Odin.",
+  "ng_server_plugins_relay_for": "Dostarcza powiadomienia konektora do Odin.",
+  "ng_server_plugins_relay_note": "Sama usługa przekaźnika, uruchamiana na serwerze przez install.sh z repozytorium Odin.",
   "ng_server_plugins_phone_for": "Obsługa telefonu, gdy czat działa na tym serwerze zamiast na telefonie.",
   "ng_server_plugins_phone_note": "Hermes z obsługą narzędzi klienta. Starsze serwery wymagają poprawki z instrukcji obsługi telefonu.",
   "ng_sidebar_agent_sessions_show": "Pokaż sesje agenta {name}",
@@ -14417,7 +14417,7 @@
   "ng_room_disband_confirm_body": "Ta operacja jest trwała i nie można jej cofnąć. Cała trwająca praca w tym pokoju zostanie zatrzymana.",
   "ng_room_disbanded": "Pokój rozwiązany.",
   "ng_room_options": "Opcje pokoju {name}",
-  "ng_room_no_server_settings": "Ten serwer Hermes nie obsługuje zmiany ustawień pokoju z Ares.",
+  "ng_room_no_server_settings": "Ten serwer Hermes nie obsługuje zmiany ustawień pokoju z Odin.",
   "ng_h1se_inbox_title": "Skrzynka odbiorcza",
   "ng_h1se_inbox_running": "W toku",
   "ng_h1se_inbox_unread": "Nieprzeczytane",
@@ -16502,7 +16502,7 @@
   "ng_free_models_notify_unavailable_title": "Przydzielony bezpłatny model niedostępny",
   "ng_free_models_notify_unavailable_hint": "Powiadamiaj, gdy przydzielony bezpłatny model zostanie usunięty lub stanie się płatny",
   "ng_free_models_consent_title": "Bezpośrednie sprawdzanie katalogów dostawców",
-  "ng_free_models_consent_body": "Ares wysyła nieuwierzytelnione żądania GET tylko do publicznych katalogów modeli dostawców. Nie są wysyłane wiadomości czatu, zapytania, klucze API, tokeny bramy ani pliki cookie.",
+  "ng_free_models_consent_body": "Odin wysyła nieuwierzytelnione żądania GET tylko do publicznych katalogów modeli dostawców. Nie są wysyłane wiadomości czatu, zapytania, klucze API, tokeny bramy ani pliki cookie.",
   "ng_free_models_consent_accept": "Kontynuuj i wczytaj katalogi",
   "ng_free_models_consent_enable": "Zezwól i włącz",
   "ng_free_models_automotive_blocked": "Przeglądanie katalogów bezpłatnych modeli i sprawdzanie w tle są niedostępne w trybie zaparkowanego samochodu.",
@@ -16548,7 +16548,7 @@
   },
   "ng_free_models_tools": "Narzędzia",
   "ng_free_models_reasoning": "Rozumowanie",
-  "ng_free_models_allocations_heading": "Przydziały Ares",
+  "ng_free_models_allocations_heading": "Przydziały Odin",
   "ng_free_models_coverage_partial": "Częściowy wykaz: {reasons}",
   "@ng_free_models_coverage_partial": {
     "placeholders": {
@@ -16660,11 +16660,11 @@
   "ng_room_tasks_empty": "Brak potwierdzonych zadań pokoju",
   "ng_room_tasks_failed": "Nie udało się odczytać powiązań lub szczegółów zadań pokoju",
   "ng_room_tasks_blocked": "{count} zablokowanych",
-  "managed_server_title": "Osobny serwer zarządzany przez Ares",
+  "managed_server_title": "Osobny serwer zarządzany przez Odin",
   "@managed_server_title": {
     "description": "Opt-in separate managed-server installer. No migration or automatic activation."
   },
-  "managed_server_existing_core": "Aktualizator istniejącego hosta korzysta z zainstalowanego źródła. Nie może zainstalować rdzenia wspólnego kontekstu Ares. Zamiast tego możesz wybrać osobny serwer zarządzany; pierwotne połączenie zostanie zachowane.",
+  "managed_server_existing_core": "Aktualizator istniejącego hosta korzysta z zainstalowanego źródła. Nie może zainstalować rdzenia wspólnego kontekstu Odin. Zamiast tego możesz wybrać osobny serwer zarządzany; pierwotne połączenie zostanie zachowane.",
   "@managed_server_existing_core": {
     "description": "Opt-in separate managed-server installer. No migration or automatic activation."
   },
@@ -16699,7 +16699,7 @@
       }
     }
   },
-  "managed_server_start_consent": "Uruchom wyłącznie przygotowany i zweryfikowany serwer zarządzany przez Ares na uwierzytelnionej pętli zwrotnej. Nie uruchomi to ponownie pierwotnego serwera, nie otworzy publicznego ani lokalnego sieciowego punktu nasłuchu, nie skonfiguruje dostawcy, nie włączy udostępniania ani nie doda połączenia. Nowa sesja nie jest pierwotnym czatem. Po utracie odpowiedzi odczytaj potwierdzenie działania; nie uruchamiaj kolejnej kopii.",
+  "managed_server_start_consent": "Uruchom wyłącznie przygotowany i zweryfikowany serwer zarządzany przez Odin na uwierzytelnionej pętli zwrotnej. Nie uruchomi to ponownie pierwotnego serwera, nie otworzy publicznego ani lokalnego sieciowego punktu nasłuchu, nie skonfiguruje dostawcy, nie włączy udostępniania ani nie doda połączenia. Nowa sesja nie jest pierwotnym czatem. Po utracie odpowiedzi odczytaj potwierdzenie działania; nie uruchamiaj kolejnej kopii.",
   "@managed_server_start_consent": {
     "description": "Opt-in separate managed-server installer. No migration or automatic activation."
   },
@@ -16729,7 +16729,7 @@
       }
     }
   },
-  "whats_new_531_managed_server": "Opcjonalna instalacja osobnego serwera wspólnego kontekstu zarządzanego przez Ares przez zweryfikowane SSH. Istniejące serwery, dostawcy i historia pozostają bez zmian. Instalacja i aktywacja na pętli zwrotnej wymagają osobnej zgody; bez automatycznej migracji i publicznego punktu nasłuchu.",
+  "whats_new_531_managed_server": "Opcjonalna instalacja osobnego serwera wspólnego kontekstu zarządzanego przez Odin przez zweryfikowane SSH. Istniejące serwery, dostawcy i historia pozostają bez zmian. Instalacja i aktywacja na pętli zwrotnej wymagają osobnej zgody; bez automatycznej migracji i publicznego punktu nasłuchu.",
   "@whats_new_531_managed_server": {
     "description": "Opt-in separate managed-server installer. No migration or automatic activation."
   },
@@ -16792,9 +16792,9 @@
   "maintenance_activated": "Uruchomiono, ale działająca funkcja nie została jeszcze zweryfikowana z uwierzytelnieniem. Odczytaj potwierdzenie; nie uruchamiaj serwera ponownie.",
   "maintenance_unknown": "Wynik jest niepewny. Odczytaj zapisane potwierdzenie. Nie powtarzaj operacji zmieniającej stan. Po częściowym zastosowaniu zmian serwer pozostaje zatrzymany i wymaga sprawdzenia przez właściciela.",
   "maintenance_apply_consent": "Spowoduje to wyłączenie istniejącej bramy, jej własnego panelu i wszystkich obsługiwanych profili. Użyj natywnego zatrzymania bez zgody na przerywanie pracy; nie zmieniaj zasad zamykania nadzorcy procesów. Zastosuj wyłącznie sprawdzony zestaw zmian po potwierdzeniu zatrzymania wszystkich znanych procesów korzystających z instalacji. Stan zajęty, nieznany lub sprzeczny jest odrzucany. Bez automatycznego ponownego uruchamiania. Zatwierdzić zatrzymanie i zastosowanie zmian?",
-  "maintenance_activate_consent": "Uruchomić ponownie te same własne usługi ze zweryfikowanymi plikami? Ares sprawdzi rzeczywiste działające procesy oraz funkcję Core z uwierzytelnieniem. Model, dostawcy, ustawienia i pokoje pozostają bez zmian.",
+  "maintenance_activate_consent": "Uruchomić ponownie te same własne usługi ze zweryfikowanymi plikami? Odin sprawdzi rzeczywiste działające procesy oraz funkcję Core z uwierzytelnieniem. Model, dostawcy, ustawienia i pokoje pozostają bez zmian.",
   "maintenance_restart_old": "Zatwierdź ponowne uruchomienie przywróconego Core",
-  "maintenance_restart_old_consent": "Uruchomić ponownie te same własne usługi z dokładnie przywróconymi starymi plikami? Ares sprawdzi skróty starych plików i działający proces. Jest to wycofanie zmian, a nie potwierdzenie gotowości nowej funkcji Core.",
+  "maintenance_restart_old_consent": "Uruchomić ponownie te same własne usługi z dokładnie przywróconymi starymi plikami? Odin sprawdzi skróty starych plików i działający proces. Jest to wycofanie zmian, a nie potwierdzenie gotowości nowej funkcji Core.",
   "maintenance_rolled_back_running": "Przywrócone Core działa i zostało zweryfikowane. Nie jest oznaczone jako gotowe do obsługi nowej funkcji.",
   "maintenance_rolled_back_stopped": "Stare pliki zostały przywrócone i zweryfikowane. Serwer pozostaje wyłączony; ponowne uruchomienie starego Core wymaga osobnej zgody.",
   "maintenance_new_action": "Zweryfikuj zakończoną operację i zezwól na nowe żądanie",
@@ -16814,7 +16814,7 @@
   "maintenance_voice_restored": "Zweryfikowana usługa Voice została przywrócona i potwierdzona jako uruchomiona.",
   "maintenance_voice_stopped_staging": "Usługa Voice została zatrzymana, ale przygotowanie zostało odrzucone przed zmianą jakiegokolwiek pliku Core. Core jest niezmieniony; użyj Przywróć Voice, aby odzyskać.",
   "maintenance_restore_voice": "Przywróć usługę Voice",
-  "maintenance_restore_voice_consent": "Uruchomić wyłącznie zweryfikowaną niezależną usługę Voice po potwierdzeniu plików Core i działającego serwera? Ares sprawdza nowy proces Voice i jego świeżość. Bez automatycznych ponowień.",
+  "maintenance_restore_voice_consent": "Uruchomić wyłącznie zweryfikowaną niezależną usługę Voice po potwierdzeniu plików Core i działającego serwera? Odin sprawdza nowy proces Voice i jego świeżość. Bez automatycznych ponowień.",
   "maintenance_cancel_restore_voice": "Anuluj aktualizację i przywróć Voice",
   "maintenance_cancel_restore_voice_consent": "Anulować bez zmieniania Core i przywrócić wyłącznie zweryfikowaną niezależną usługę Voice? Zapisane potwierdzenie konserwacji pozostaje w rejestrze do wglądu.",
   "maintenance_cancelled_voice_restored": "Aktualizacja anulowana przed zastosowaniem w Core. Stary Core i zweryfikowana usługa Voice działają.",
@@ -16844,18 +16844,18 @@
   "maintenance_ux_step_install": "Zainstaluj",
   "maintenance_ux_step_restart": "Restart i weryfikacja",
   "maintenance_ux_step_restore_voice": "Przywróć Voice",
-  "maintenance_ux_how_it_works": "Jak to działa: Ares loguje się do serwera przez SSH i wykonuje każdy krok dopiero po Twojej zgodzie. Sprawdzenie niczego nie zmienia. Ustawienia, modele, czaty i pokoje zostają zachowane, a w razie problemu możesz przywrócić poprzednią wersję.",
+  "maintenance_ux_how_it_works": "Jak to działa: Odin loguje się do serwera przez SSH i wykonuje każdy krok dopiero po Twojej zgodzie. Sprawdzenie niczego nie zmienia. Ustawienia, modele, czaty i pokoje zostają zachowane, a w razie problemu możesz przywrócić poprzednią wersję.",
   "maintenance_ux_step_check_desc": "sprawdza serwer bez zmieniania czegokolwiek i upewnia się, że nie trwają żadne czaty ani zadania.",
   "maintenance_ux_step_prepare_desc": "pobiera aktualizację i tworzy kopię obecnych plików. Serwer dalej działa.",
   "maintenance_ux_step_install_desc": "na chwilę zatrzymuje serwer i podmienia pliki na nowe.",
   "maintenance_ux_step_restart_desc": "ponownie uruchamia serwer i sprawdza, czy aktualizacja działa.",
   "maintenance_ux_progress_step": "Krok {step} z {total}",
   "maintenance_ux_trust_title": "Zaufać temu serwerowi?",
-  "maintenance_ux_trust_body": "Ares po raz pierwszy łączy się z {host} przez SSH, a Twoja bramka nie mogła potwierdzić, który to komputer. Oto odcisk klucza SSH serwera:",
-  "maintenance_ux_trust_note": "Aby go sprawdzić, uruchom na serwerze ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub. Ares zapamięta odpowiedź i zatrzyma się, jeśli klucz tego serwera kiedykolwiek się zmieni.",
+  "maintenance_ux_trust_body": "Odin po raz pierwszy łączy się z {host} przez SSH, a Twoja bramka nie mogła potwierdzić, który to komputer. Oto odcisk klucza SSH serwera:",
+  "maintenance_ux_trust_note": "Aby go sprawdzić, uruchom na serwerze ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub. Odin zapamięta odpowiedź i zatrzyma się, jeśli klucz tego serwera kiedykolwiek się zmieni.",
   "maintenance_ux_trust_accept": "Zaufaj i kontynuuj",
-  "maintenance_ux_err_host_key_gateway_body": "Serwer pod tym adresem nie jest komputerem, na którym działa Twoja bramka: jego klucz SSH nie pasuje do kluczy zgłaszanych przez bramkę. Ares przerwał przed zalogowaniem. Jeśli łączysz się z serwerem przez inny adres lub kontener, wpisz jego odcisk w oknie SSH.",
-  "maintenance_ux_err_host_key_changed_body": "Klucz SSH tego serwera różni się od zatwierdzonego wcześniej. Może się tak zdarzyć po ponownej instalacji serwera, ale może też oznaczać, że ktoś przechwytuje połączenie. Ares przerwał przed zalogowaniem. Jeśli spodziewałeś się zmiany, wpisz nowy odcisk w oknie SSH.",
+  "maintenance_ux_err_host_key_gateway_body": "Serwer pod tym adresem nie jest komputerem, na którym działa Twoja bramka: jego klucz SSH nie pasuje do kluczy zgłaszanych przez bramkę. Odin przerwał przed zalogowaniem. Jeśli łączysz się z serwerem przez inny adres lub kontener, wpisz jego odcisk w oknie SSH.",
+  "maintenance_ux_err_host_key_changed_body": "Klucz SSH tego serwera różni się od zatwierdzonego wcześniej. Może się tak zdarzyć po ponownej instalacji serwera, ale może też oznaczać, że ktoś przechwytuje połączenie. Odin przerwał przed zalogowaniem. Jeśli spodziewałeś się zmiany, wpisz nowy odcisk w oknie SSH.",
   "maintenance_ux_phase_preparing": "Przygotowywanie zweryfikowanego sprawdzenia...",
   "maintenance_ux_phase_connecting": "Łączenie przez SSH...",
   "maintenance_ux_phase_sending": "Wysyłanie żądania do serwera...",
@@ -16894,7 +16894,7 @@
   "maintenance_ux_state_pending_local_body": "Na tym urządzeniu znaleziono wcześniejszy zapis aktualizacji. To zapis lokalny, nie bieżący stan — sprawdź stan aktualizacji przed kolejnym krokiem.",
   "maintenance_ux_state_unknown_body": "Nie udało się potwierdzić ostatniego kroku. Nie powtarzaj go. Sprawdź zapisane potwierdzenie na serwerze.",
   "maintenance_ux_state_refused_body": "Serwer odrzucił ten krok, aby chronić instalację. Sprawdź powód poniżej.",
-  "maintenance_ux_ssh_body": "Zaloguj się do {host} nazwą użytkownika i hasłem, których używasz do SSH na tym komputerze. Ares używa hasła jeden raz i nigdy go nie zapisuje.",
+  "maintenance_ux_ssh_body": "Zaloguj się do {host} nazwą użytkownika i hasłem, których używasz do SSH na tym komputerze. Odin używa hasła jeden raz i nigdy go nie zapisuje.",
   "maintenance_ux_ssh_host_helper": "Musi dokładnie odpowiadać hostowi: {host}",
   "maintenance_ux_confirm_target": "Cel: {target}",
   "maintenance_ux_confirm_inspect": "Wykonać sprawdzenie tylko do odczytu? Nic nie zostanie zatrzymane ani zmienione.",
@@ -16975,12 +16975,12 @@
   "ng_board_upload_memory_limit": "Ta przeglądarka może wysyłać w pamięci tylko pliki do {limitMb} MB.",
   "whats_new_534_free_models_deadline": "Sprawdzanie bezpłatnych modeli w tle zatrzymuje się teraz czysto po upływie limitu czasu, bez wysyłania dodatkowych zapytań do botów.",
   "whats_new_534_video_cleanup": "Podglądy wideo bezpiecznie usuwają swoje pliki tymczasowe.",
-  "whats_new_535_gateway_html_preview": "Pliki HTML utworzone przez agenta na serwerze Hermes otwierają się teraz w izolowanym podglądzie Ares zamiast wyświetlać błąd.",
+  "whats_new_535_gateway_html_preview": "Pliki HTML utworzone przez agenta na serwerze Hermes otwierają się teraz w izolowanym podglądzie Odin zamiast wyświetlać błąd.",
   "whats_new_535_status_bar_collapse": "Wyłączenie zużycia kontekstu w ustawieniach paska stanu ukrywa teraz wskaźnik i jego szczegóły. Gdy wszystkie elementy stanu są wyłączone, pasek stanu nie zajmuje miejsca.",
   "whats_new_535_custom_headers_auth": "Niestandardowe nagłówki żądań dodane dla bramy są teraz wysyłane także podczas odświeżania tokenu logowania, awaryjnego sprawdzania stanu oraz logowania hasłem.",
-  "whats_new_536_context_meter_default": "Wskaźnik kontekstu znów jest domyślnie widoczny. Nadal możesz go ukryć w Status w menu +, a Ares zapamięta Twój wybór.",
+  "whats_new_536_context_meter_default": "Wskaźnik kontekstu znów jest domyślnie widoczny. Nadal możesz go ukryć w Status w menu +, a Odin zapamięta Twój wybór.",
   "whats_new_536_status_chips_keyboard": "Etykiety stanu nad polem wiadomości nie są już ucinane przy otwartej klawiaturze. Gdy brakuje miejsca, wiersz jest ukrywany do czasu zamknięcia klawiatury.",
-  "whats_new_536_server_update_ssh": "Aktualizacja serwera nie wymaga już odcisku SSH: Ares potwierdza serwer przez bramkę albo pyta Cię raz. Każdy krok wyjaśnia, co robi, a postęp pokazuje ten sam pasek co wskaźnik kontekstu.",
+  "whats_new_536_server_update_ssh": "Aktualizacja serwera nie wymaga już odcisku SSH: Odin potwierdza serwer przez bramkę albo pyta Cię raz. Każdy krok wyjaśnia, co robi, a postęp pokazuje ten sam pasek co wskaźnik kontekstu.",
   "whats_new_537_enter_sends": "Enter wysyła teraz wiadomość za każdym razem, także w czatach grupowych, a Shift+Enter dodaje nowy wiersz. Aby Enter dodawał nowy wiersz, włącz to w Ustawieniach, w sekcji Skróty klawiszowe.",
   "whats_new_537_send_button_spacing": "Przycisk wysyłania nie dotyka już krawędzi pola wiadomości.",
   "ng_booster_title": "Wzmacniacz limitów",
@@ -17032,7 +17032,7 @@
   "ng_boosterhost_installed": "Zainstalowano: {version}",
   "ng_boosterhost_not_installed": "Nie zainstalowano",
   "ng_boosterhost_update_available": "Dostępna jest aktualizacja ({version}).",
-  "ng_boosterhost_unmanaged": "Jest tu kopia zainstalowana poza Ares. Instalacja ją zastąpi, a starą kopię zostawi na serwerze.",
+  "ng_boosterhost_unmanaged": "Jest tu kopia zainstalowana poza Odin. Instalacja ją zastąpi, a starą kopię zostawi na serwerze.",
   "ng_boosterhost_schedule": "Harmonogram: {state}",
   "ng_boosterhost_sched_loaded": "działa co 5 minut",
   "ng_boosterhost_sched_stopped": "zainstalowany, ale nie działa",
@@ -17061,7 +17061,7 @@
   "maint_queue_cta_run_when_idle": "Uruchom, gdy serwer będzie bezczynny",
   "maint_queue_cta_cancel": "Anuluj zaplanowaną aktualizację",
   "maint_queue_confirm_title": "Uruchomić aktualizację w bezczynności?",
-  "maint_queue_confirm_body": "Ares będzie sprawdzać serwer co 5 minut i zainstaluje aktualizację, gdy nic nie będzie działać (brama uruchomi się krótko ponownie). Jeśli aktualizacja nie przejdzie weryfikacji, zostanie automatycznie cofnięta. Kolejka wygasa po 7 dniach i usuwa się po zakończeniu.",
+  "maint_queue_confirm_body": "Odin będzie sprawdzać serwer co 5 minut i zainstaluje aktualizację, gdy nic nie będzie działać (brama uruchomi się krótko ponownie). Jeśli aktualizacja nie przejdzie weryfikacji, zostanie automatycznie cofnięta. Kolejka wygasa po 7 dniach i usuwa się po zakończeniu.",
   "maint_queue_confirm_cancel_title": "Anulować zaplanowaną aktualizację?",
   "maint_queue_confirm_cancel_body": "Usunąć zaplanowane zadanie aktualizacji z serwera? Nic nie zostało zatrzymane ani zmienione.",
   "maint_queue_voice_checkbox": "Wstrzymaj także bezczynną usługę Voice podczas aktualizacji, a potem uruchom ją ponownie",
@@ -17109,8 +17109,8 @@
   "whats_new_540_render": "Odpowiedzi zawierające tylko [SILENT] są ukrywane. Nowe przełączniki dla składu wzorów matematycznych i dla linków do sesji w czacie (Ustawienia › Czat).",
   "whats_new_540_look": "Nowy akcent Jak w systemie, większe obszary dotyku, opcja skalowania ikon razem z rozmiarem tekstu, a zapisanym bramom można teraz zmieniać nazwy.",
   "whats_new_540_tailnet": "Połączenia korzystające z wbudowanego Tailscale działają teraz dla czatu i głosu, a komunikat o niedostępności Kanban można zamknąć lub wyłączyć.",
-  "whats_new_540_car": "Gdy samochód jest połączony, odpowiedzi trafiają do niego i są czytane na głos, nawet gdy Ares jest otwarty na telefonie (Ustawienia › Powiadomienia).",
-  "whats_new_541_server_update_retry": "Aktualizacja serwera: jeśli serwer stanie się zajęty tuż przed instalacją aktualizacji, Ares teraz czeka i próbuje ponownie, zamiast kończyć błędem.",
+  "whats_new_540_car": "Gdy samochód jest połączony, odpowiedzi trafiają do niego i są czytane na głos, nawet gdy Odin jest otwarty na telefonie (Ustawienia › Powiadomienia).",
+  "whats_new_541_server_update_retry": "Aktualizacja serwera: jeśli serwer stanie się zajęty tuż przed instalacją aktualizacji, Odin teraz czeka i próbuje ponownie, zamiast kończyć błędem.",
   "room_tasks_open": "Zadania grupy",
   "room_tasks_title": "Zadania w tej grupie",
   "room_tasks_section_open": "W toku",
@@ -17139,12 +17139,12 @@
   "room_tasks_no_longer_blocked": "To zadanie nie jest już zablokowane. Niczego nie wysłano.",
   "room_tasks_action_failed": "Nie udało się. Niczego nie zmieniono.",
   "whats_new_550_group_tasks": "Zadania grupy: stuknij przycisk zadań u góry czatu grupowego, aby zobaczyć każde zadanie i to, kto się nim zajmuje. Zablokowane zadania są oznaczone na czerwono i możesz od razu na nie odpowiedzieć oraz je odblokować. Możesz też przypisywać agentów lub zmieniać przypisanie.",
-  "whats_new_551_tailscale": "Wbudowany Tailscale: jeśli pierwsze sprawdzenie serwera się nie powiedzie, Ares zachowuje miejsce tego urządzenia w Twoim tailnecie, więc ponowna próba nie wymaga już nowego klucza uwierzytelniającego. Połączenie działa też, gdy Ares jest w tle, a odrzucony klucz jest teraz wyraźnie zgłaszany.",
-  "whats_new_559_menu_bar": "Pisz z paska menu lub zasobnika systemowego: włącz tę opcję w Ustawienia → Integracja z pulpitem, a potem kliknij ikonę Aresa i pisz. Małe pole powiększa się, aby pokazać odpowiedź, a jeden przycisk otwiera pełne okno.",
-  "whats_new_559_connections": "Aktualizacja połączeń: połączenia SSH i rozmowa głosowa na żywo korzystają teraz z nowszych wersji używanych przez Ares komponentów.",
+  "whats_new_551_tailscale": "Wbudowany Tailscale: jeśli pierwsze sprawdzenie serwera się nie powiedzie, Odin zachowuje miejsce tego urządzenia w Twoim tailnecie, więc ponowna próba nie wymaga już nowego klucza uwierzytelniającego. Połączenie działa też, gdy Odin jest w tle, a odrzucony klucz jest teraz wyraźnie zgłaszany.",
+  "whats_new_559_menu_bar": "Pisz z paska menu lub zasobnika systemowego: włącz tę opcję w Ustawienia → Integracja z pulpitem, a potem kliknij ikonę Odina i pisz. Małe pole powiększa się, aby pokazać odpowiedź, a jeden przycisk otwiera pełne okno.",
+  "whats_new_559_connections": "Aktualizacja połączeń: połączenia SSH i rozmowa głosowa na żywo korzystają teraz z nowszych wersji używanych przez Odin komponentów.",
   "whats_new_558_task_refresh": "Odświeżanie zadań pokoju: tablice i listy zadań w pokojach odzyskują stan czysto po ponownym połączeniu, nadrabiają pominięte aktualizacje zadań i pokazują dokładną liczbę zablokowanych zadań bez nieaktualnych starych migawek.",
   "whats_new_557_polish_history": "Dopracowanie czatu i historii: przyciski odpowiedzi Clarify pozostają widoczne na niskich ekranach, liczby tokenów mają separatory tysięcy, kopiowany tekst pomija znaczniki list, suwak historii jest zgrabniejszy bez banera wcześniejszej historii, a grupy narzędzi i karty podsumowań pozostają przejrzyste.",
-  "whats_new_557_assistant_launch": "Skrót asystenta cyfrowego: możesz ustawić Ares jako domyślną aplikację asystenta cyfrowego urządzenia, aby gest systemowy otwierał Ares. Otwiera tylko aplikację, bez automatycznego nasłuchiwania ani odczytywania ekranu.",
+  "whats_new_557_assistant_launch": "Skrót asystenta cyfrowego: możesz ustawić Odin jako domyślną aplikację asystenta cyfrowego urządzenia, aby gest systemowy otwierał Odin. Otwiera tylko aplikację, bez automatycznego nasłuchiwania ani odczytywania ekranu.",
   "whats_new_556_groups_models": "Czaty grupowe otwierają się bez czekania na opcjonalne szczegóły, a przyjęte wiadomości pojawiają się od razu. W obu selektorach można wpisać własny ID modelu. Także czaty według projektu, załączniki w kolejce i kopia ustawień.",
   "whats_new_555_reliability": "Wysyłaj wiadomości i od razu przygotowuj kolejny szkic, z bezpieczniejszym przywracaniem po odmowie. Dyskretniejsze raporty procesów, przyrostowe wyświetlanie czatu i mniej powtarzanych powiadomień; wcześniejsze funkcje pozostają.",
   "whats_new_554_commands": "Polecenia ze ukośnikiem: /discard rozwiązuje tury utracone podczas ponownego uruchomienia Hermes bez ponownego wysyłania, /queue używa współdzielonej kolejki serwera, a kolejne skróty edytora otwierają Clear, Retry, Compress, History, Export, Branch, Rewind i Checkpoints.",
@@ -17152,8 +17152,8 @@
     "description": "What's New 5.5.4: slash-command recovery and app-backed composer shortcuts. Keep command names and Hermes untranslated; do not name an operating system or store."
   },
   "whats_new_552_first_run": "Pierwsze uruchomienie z przewodnikiem: wybierz, gdzie działa Hermes, zainstaluj go na komputerze przez SSH, polecenie lub kod QR, a następnie połącz Nous Portal i skonfiguruj pierwszego agenta.",
-  "whats_new_552_existing": "Bezpieczna konfiguracja: jeśli Hermes jest już zainstalowany, Ares pozostawia go bez zmian — bez ponownej instalacji, zmiany hasła i restartu. Istniejący SOUL agenta również zostaje zachowany.",
-  "whats_new_552_nous": "Logowanie do Nous odświeża się po powrocie z przeglądarki bez restartowania Ares. Na komputerze konfiguracja używa przeglądarki systemowej i przycisku Kopiuj zamiast mobilnego arkusza udostępniania.",
+  "whats_new_552_existing": "Bezpieczna konfiguracja: jeśli Hermes jest już zainstalowany, Odin pozostawia go bez zmian — bez ponownej instalacji, zmiany hasła i restartu. Istniejący SOUL agenta również zostaje zachowany.",
+  "whats_new_552_nous": "Logowanie do Nous odświeża się po powrocie z przeglądarki bez restartowania Odin. Na komputerze konfiguracja używa przeglądarki systemowej i przycisku Kopiuj zamiast mobilnego arkusza udostępniania.",
   "whats_new_552_delete_tasks": "Zadania grupy: usuń zadanie z jego menu, z potwierdzeniem i ostrzeżeniem, jeśli nadal jest uruchomione.",
   "whats_new_550_asks_you": "Wzmianki: @nazwy agentów są wyróżniane w czacie, a odpowiedź, która o coś Cię pyta lub czeka na Twoją decyzję, dostaje oznaczenie „Pyta Cię”. Oznaczenie można wyłączyć w Ustawieniach.",
   "whats_new_550_groups_profiles": "Grupy: grupa należąca do innego profilu na Twoim serwerze, na przykład utworzona w aplikacji Hermes na komputer, pojawia się teraz na liście grup.",
@@ -17173,24 +17173,24 @@
   "ng_fr_tagline": "Twój agent Hermes — na tym urządzeniu i wszędzie, gdzie pracujesz.",
   "ng_fr_get_started": "Rozpocznij",
   "ng_fr_existing": "Już korzystam z Hermes",
-  "ng_fr_welcome_footnote": "Ares to niezależna aplikacja dla Hermes Agent od Nous Research.",
+  "ng_fr_welcome_footnote": "Odin to niezależna aplikacja dla Hermes Agent od Nous Research.",
   "ng_fr_where_title": "Gdzie ma działać Hermes?",
-  "ng_fr_where_body": "Hermes to agent, a Ares pozwala Ci z nim rozmawiać. Więcej miejsc dodasz później.",
+  "ng_fr_where_body": "Hermes to agent, a Odin pozwala Ci z nim rozmawiać. Więcej miejsc dodasz później.",
   "ng_fr_where_phone": "Na tym telefonie",
   "ng_fr_where_phone_body": "Prywatnie i offline. Dodaj Nous Portal, aby korzystać z narzędzi i większych modeli.",
   "ng_fr_where_computer": "Na moim komputerze",
-  "ng_fr_where_computer_body": "Zainstaluj Hermes na komputerze Mac, Linux lub Windows. Ares może to zrobić przez SSH.",
+  "ng_fr_where_computer_body": "Zainstaluj Hermes na komputerze Mac, Linux lub Windows. Odin może to zrobić przez SSH.",
   "ng_fr_where_server": "Już działa",
   "ng_fr_where_server_body": "Połącz się z Hermes na serwerze, przez Tailscale lub adres HTTPS.",
   "ng_fr_install_title": "Zainstaluj Hermes na komputerze",
   "ng_fr_tab_ssh": "Zainstaluj za mnie",
   "ng_fr_tab_command": "Polecenie",
   "ng_fr_tab_qr": "Kod QR",
-  "ng_fr_ssh_body": "Ares zaloguje się na Twój komputer Mac lub Linux przez SSH, uruchomi oficjalny instalator Hermes i skonfiguruje logowanie dla tego telefonu. Potrwa to około pięciu minut.",
+  "ng_fr_ssh_body": "Odin zaloguje się na Twój komputer Mac lub Linux przez SSH, uruchomi oficjalny instalator Hermes i skonfiguruje logowanie dla tego telefonu. Potrwa to około pięciu minut.",
   "ng_fr_ssh_mac": "Mac: włącz „Zdalne logowanie” w Ustawienia systemowe, Ogólne, Udostępnianie.",
   "ng_fr_ssh_linux": "Linux: serwer SSH musi być uruchomiony. Windows: użyj zamiast tego polecenia.",
   "ng_fr_ssh_button": "Zainstaluj przez SSH",
-  "ng_fr_ssh_dialog_body": "Zaloguj się nazwą użytkownika i hasłem z tego komputera. Ares używa hasła raz i nigdy go nie zapisuje.",
+  "ng_fr_ssh_dialog_body": "Zaloguj się nazwą użytkownika i hasłem z tego komputera. Odin używa hasła raz i nigdy go nie zapisuje.",
   "ng_fr_ssh_host_helper": "Nazwa lub lokalny adres komputera, np. 192.168.1.20 albo my-mac.local.",
   "ng_fr_step_connecting": "Łączenie przez SSH",
   "ng_fr_step_checking": "Sprawdzanie instalacji Hermes",
@@ -17200,7 +17200,7 @@
   "ng_fr_ssh_done": "Hermes jest zainstalowany i działa na {host}.",
   "ng_fr_ssh_connect": "Połącz",
   "ng_fr_ssh_log": "Szczegóły znajdziesz w ~/.hermes/logs/ares-install.log na tym komputerze.",
-  "ng_fr_err_unsupported_os": "Ares może instalować przez SSH na Mac lub Linux. Na Windows użyj polecenia.",
+  "ng_fr_err_unsupported_os": "Odin może instalować przez SSH na Mac lub Linux. Na Windows użyj polecenia.",
   "ng_fr_err_no_git": "Ten komputer potrzebuje najpierw Git. Na Mac uruchom xcode-select --install. Na Linux zainstaluj pakiet git.",
   "ng_fr_err_no_curl": "Ten komputer potrzebuje najpierw curl.",
   "ng_fr_err_download": "Nie udało się pobrać instalatora Hermes. Sprawdź połączenie tego komputera z internetem.",
@@ -17212,7 +17212,7 @@
   "ng_fr_cmd_step1_terminal": "1. Otwórz Terminal i uruchom:",
   "ng_fr_cmd_step1_powershell": "1. Otwórz PowerShell i uruchom:",
   "ng_fr_cmd_step2": "2. Udostępnij go temu telefonowi:",
-  "ng_fr_cmd_step3": "3. Zostaw ten ekran otwarty. Ares szuka Hermes w Twoim Wi-Fi.",
+  "ng_fr_cmd_step3": "3. Zostaw ten ekran otwarty. Odin szuka Hermes w Twoim Wi-Fi.",
   "ng_fr_cmd_share": "Wyślij na mój komputer",
   "ng_fr_share_text": "Zainstaluj Hermes Agent:\n{command}\n\nNastępnie udostępnij go telefonowi:\n{expose}\n\nInstrukcja: {url}",
   "ng_fr_qr_body": "Zeskanuj ten kod komputerem lub tabletem, który chcesz skonfigurować. Otworzy się instrukcja instalacji Hermes.",
@@ -17245,13 +17245,13 @@
   "ng_fr_done_notifications_on": "Powiadomienia są włączone",
   "ng_fr_done_start": "Rozpocznij czat",
   "ng_fr_err_library": "Na tym komputerze brakuje biblioteki systemowej, której potrzebuje Hermes. Dziennik na tym komputerze podaje pakiet do zainstalowania. Potem spróbuj ponownie.",
-  "ng_fr_nous_on_computer": "Ten komputer jest dostępny w Twojej sieci bez HTTPS, więc Ares nie może stąd uruchomić logowania do Nous. Uruchom to na tym komputerze, a potem sprawdź ponownie:",
+  "ng_fr_nous_on_computer": "Ten komputer jest dostępny w Twojej sieci bez HTTPS, więc Odin nie może stąd uruchomić logowania do Nous. Uruchom to na tym komputerze, a potem sprawdź ponownie:",
   "ng_fr_nous_check_again": "Sprawdź ponownie",
   "ng_fr_highlight_chat": "Czatuj, rozmawiaj i ustawiaj rutyny z tego urządzenia",
   "ng_fr_highlight_places": "Hermes na tym urządzeniu, komputerze lub serwerze",
   "ng_fr_highlight_models": "Modele Nous Portal albo własny dostawca",
-  "ng_fr_ssh_existing": "Hermes jest już na {host}. Ares niczego nie zmienił: zaloguj się danymi, których ten komputer już używa.",
-  "ng_fr_err_existing_unreachable": "Hermes jest już na tym komputerze, ale ten telefon nie może się z nim połączyć. Ares nie zmienia istniejącego Hermesa: uruchom na nim samodzielnie hermes webapp --host 0.0.0.0 albo użyj karty Polecenie.",
+  "ng_fr_ssh_existing": "Hermes jest już na {host}. Odin niczego nie zmienił: zaloguj się danymi, których ten komputer już używa.",
+  "ng_fr_err_existing_unreachable": "Hermes jest już na tym komputerze, ale ten telefon nie może się z nim połączyć. Odin nie zmienia istniejącego Hermesa: uruchom na nim samodzielnie hermes webapp --host 0.0.0.0 albo użyj karty Polecenie.",
   "ng_no_project": "Brak projektu",
   "ng_custom_model": "Własny model",
   "ng_custom_model_hint": "Użyj identyfikatora modelu, którego nie ma na liście.",
