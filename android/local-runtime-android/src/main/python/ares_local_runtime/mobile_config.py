@@ -184,6 +184,9 @@ def merge_managed_config(cfg: MutableMapping[str, Any] | None, *, local_base_url
 
     _ensure_map(cfg, "terminal", map_factory)["cwd"] = str(workspace)
     _ensure_map(cfg, "dashboard", map_factory)["turn_isolation"] = False
+    # Stock Hermes defaults dashboard.sessions to a separate gateway daemon;
+    # embedded Odin serves chat in-process (legacy), no daemon on Android.
+    _ensure_map(cfg, "dashboard", map_factory)["sessions"] = "legacy"
     _ensure_map(cfg, "local_runtime", map_factory)["enabled"] = False
     if local_model_available:
         _merge_local_model_gate(cfg, model_id=model_id, context_length=context_length,

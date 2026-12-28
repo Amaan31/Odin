@@ -47,6 +47,8 @@ HERMES_RUNTIME_PACKAGES: frozenset[str] = frozenset({
     "providers",
     "hermes_platform",
     "hermes_agent",
+    "hermes_sdk",
+    "hermes_secret_port",
     "pm",
     "persistence",
     "session_rules",

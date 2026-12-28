@@ -69,11 +69,11 @@ data class PinnedLocalModel(
 }
 
 object LocalRuntimeCatalog {
-    const val HERMES_FORK_COMMIT = "dc723f2eb5654229d6c9c0cbd9a4ce9f709bfcc9"
-    const val HERMES_FORK_SHORT = "dc723f2e"
-    const val HERMES_UPSTREAM_BASE_COMMIT = "13bed071c448c7b2d63a89cc1db1eae2005aaf35"
-    const val HERMES_UPSTREAM_BASE_SHORT = "13bed071"
-    const val HERMES_FORK_BRANCH = "feat/ares-mobile-full"
+    const val HERMES_FORK_COMMIT = "4f19896848cf7d09d934ec99c12f1c2e6c7de6ec"
+    const val HERMES_FORK_SHORT = "4f198968"
+    const val HERMES_UPSTREAM_BASE_COMMIT = "4f19896848cf7d09d934ec99c12f1c2e6c7de6ec"
+    const val HERMES_UPSTREAM_BASE_SHORT = "4f198968"
+    const val HERMES_FORK_BRANCH = "odin-hermes-kita"
     const val LLAMA_CPP_COMMIT = "1579b02545274244eb159d204218d8dfab37baf0"
 
     const val DEFAULT_MODEL_ID = "qwen3-0.6b-q8_0"

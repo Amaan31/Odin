@@ -616,6 +616,15 @@ def start_local_hermes(
                 from ares_local_runtime.ios_policy import install
                 install(home, Path(source_dir))
 
+            # Fresh profile: stock Hermes expects a gateway daemon to create
+            # state.db; embedded Odin initializes it in-process instead.
+            try:
+                from persistence_assembly import open_persistence, profile_scope
+
+                open_persistence(profile_scope(home=home), eager=True).close()
+            except Exception:
+                pass
+
             import uvicorn
             import hermes_cli.web_server as web_server
 
