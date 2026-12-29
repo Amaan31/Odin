@@ -15,15 +15,15 @@ const ngBrandMarkAsset = 'assets/icon/icon.png';
 /// Classic's ODIN: Cinzel w700, letter spacing 6 at 22 px (0.27 em).
 const double ngBrandTracking = 6 / 22;
 
-/// Silver-white on dark themes; graphite-silver on light ones (silver-white
+/// Cream-to-old-gold on dark themes; ink-to-old-gold on light ones (cream
 /// would vanish on NextGen's near-white background).
-const ngBrandSilver = [Color(0xFFFFFFFF), Color(0xFFC3C7CE)];
-const ngBrandGraphite = [Color(0xFF3A3D44), Color(0xFF7D828C)];
+const ngBrandSilver = [Color(0xFFF3E7D3), Color(0xFFC2A15C)];
+const ngBrandGraphite = [Color(0xFF332D21), Color(0xFF8F7640)];
 
 bool _dark(BuildContext context) =>
     Theme.of(context).brightness == Brightness.dark;
 
-/// The full logo on its own cream rounded tile. Dark themes get a silver hairline
+/// The full logo on its own cream rounded tile. Dark themes get an old-gold hairline
 /// ring a few pixels outside the tile; light themes a hairline border.
 class NgBrandLogo extends StatelessWidget {
   const NgBrandLogo({super.key, required this.size});
@@ -85,7 +85,7 @@ class NgBrandLogo extends StatelessWidget {
   }
 }
 
-/// ODIN in Classic's Cinzel, filled with a vertical silver gradient.
+/// ODIN in Classic's Cinzel, filled with a vertical cream-to-old-gold gradient.
 class NgBrandWordmark extends StatelessWidget {
   const NgBrandWordmark({super.key, required this.size});
 
